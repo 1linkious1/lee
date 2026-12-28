@@ -21,3 +21,8 @@
 ## 渲染复刻
 
 - **[渲染复现规范](public/rendering/README.md)**、[一键 Blender 渲染脚本](public/rendering/NJFU_render_public.py)、[真实复刻检查报告](public/rendering/REPRO_CHECK.json)。同一公开工程可复刻雨夜和日景画面；已在 4070 实测，与原始画面极接近。
+
+## 增量版本
+
+- [最新 v0.2.2 CampusFast 小补丁（10.4KB）](public/patches/v0.2.2/README.md)，已有 v0.2.1 的同学可直接使用。原始完整高模渲染层不改，不重复上传总工程。
+- [补丁版本索引](public/patches/index.json)，按 base → patch 顺序运行。
