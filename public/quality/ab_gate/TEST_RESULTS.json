@@ -1,0 +1,18 @@
+{
+  "tests_passed": 5,
+  "baseline_unchanged_real_metrics": {
+    "passed": 15,
+    "failed": 8,
+    "asset_approval": "NOT_EVALUATED"
+  },
+  "synthetic_logic_fixture_not_a_render": {
+    "passed": 23,
+    "failed": 0,
+    "asset_approval": "NOT_EVALUATED"
+  },
+  "invalid_roi_rejected": true,
+  "invalid_size_rejected": true,
+  "one_real_frame_all_metrics_reference_match": true,
+  "frame_166_sha256": "3026c9e8157431eb97dfcf0e006deea4a13fcb6ccb6ed9c0f5960e164ce751dd",
+  "other_frames_not_independently_measured_in_cloud": true
+}
