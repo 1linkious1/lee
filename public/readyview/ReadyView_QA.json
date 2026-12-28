@@ -1,0 +1,22 @@
+{
+  "source_original_objects": 5736,
+  "original_mesh_data_hashed": 340,
+  "original_matrices_identical": true,
+  "original_render_and_viewport_flags_identical": true,
+  "original_full_detail_hidden_state_identical": true,
+  "original_camera_matrices_lens_action_curves_markers_identical": true,
+  "original_full_detail_visible_faces": 194041317,
+  "interactive_overview_visible_faces": 10456843,
+  "visibility_reduction_pct": 94.61102245559383,
+  "proxy_objects": 399,
+  "proxy_shared_meshes": 11,
+  "overview_hidden_objects": 509,
+  "proxy_collection_render_hidden": true,
+  "full_detail_render_enabled": true,
+  "overview_render_enabled": false,
+  "full_render_proxies_excluded": true,
+  "initial_workspace": "Layout",
+  "initial_view_layer": "01 Interactive Overview",
+  "packed_file_images": 94,
+  "missing_file_images": []
+}
