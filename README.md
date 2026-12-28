@@ -13,3 +13,5 @@
 先选择任务，实拍或建模，附上依据、版本和许可；审核通过后展示/合并。未核实部分不作为精确测绘成果。本站为学生自发技术实践，不代表学校。
 
 地图来源：© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，原始地理数据遵循 ODbL；任务编号与名称源自项目的初始任务目录，尚待人工核实。
+
+- **[ReadyView 流畅打开补丁（9KB）](https://njfu-campus-cobuild.pages.dev/readyview/NJFU_ReadyView_Patch.py)**：已下载公开工程的同学不必重新下载，见 [使用说明](1linkious1/lee/blob/main/public/readyview/READYVIEW_README.md)；另存交互概览，完整高模渲染仍可切换。
