@@ -856,6 +856,55 @@
   ],
   "renders": [
     {
+      "url": "assets/gallery_yifu_facade.webp",
+      "title": "逸夫楼弧形立面",
+      "category": "日景",
+      "description": "ArchvizDepth · 原公开基底的玻璃幕墙深化",
+      "media": "actual_blender_render"
+    },
+    {
+      "url": "assets/gallery_library_entry.webp",
+      "title": "老图书馆入口与树木",
+      "category": "日景",
+      "description": "DetailReality · 门厅尺度与局部植物校样",
+      "media": "actual_blender_render"
+    },
+    {
+      "url": "assets/gallery_teach_front.webp",
+      "title": "教五楼正面体量",
+      "category": "日景",
+      "description": "ArchitectureReality · 教学楼外立面分层",
+      "media": "actual_blender_render"
+    },
+    {
+      "url": "assets/gallery_cherry_canopy.webp",
+      "title": "林荫道树冠近景",
+      "category": "日景",
+      "description": "TreeReality · 树干、分枝、冠幅细节样图",
+      "media": "actual_blender_render"
+    },
+    {
+      "url": "assets/gallery_west_gate_day.webp",
+      "title": "西门门柱与入口",
+      "category": "日景",
+      "description": "PhotoMatch · 实景比例匹配阶段",
+      "media": "actual_blender_render"
+    },
+    {
+      "url": "assets/gallery_west_gate_night.webp",
+      "title": "西门雨夜",
+      "category": "雨夜",
+      "description": "RealNight · 夜景灯光与入口环境试渲",
+      "media": "actual_blender_render"
+    },
+    {
+      "url": "assets/gallery_readyview_globe.webp",
+      "title": "地球仪夜景与环形道路",
+      "category": "雨夜",
+      "description": "公开 v0.2 基础工程 · 实际完整材质预览",
+      "media": "actual_blender_render"
+    },
+    {
       "url": "assets/new_avenue_night.webp",
       "title": "老图书馆与林荫道",
       "category": "雨夜",
