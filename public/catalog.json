@@ -1091,7 +1091,19 @@
         "name": "manifest.json",
         "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/manifest.json"
       }
-    ]
+    ],
+    "readyview": {
+      "status": "verified_reopen",
+      "script_url": "readyview/NJFU_ReadyView_Patch.py",
+      "instructions": "readyview/READYVIEW_README.md",
+      "qa": "readyview/ReadyView_QA.json",
+      "original_full_detail_faces": 194041317,
+      "interactive_overview_faces": 10456843,
+      "reduction_pct": 94.61102245559383,
+      "tree_proxies": 399,
+      "retains_original_geometry": true,
+      "notes": "Lightweight initial viewport, original complete high-detail remains; no second full download required. Hardware performance varies."
+    }
   },
   "ai": {
     "task_index": "tasks/index.json",
