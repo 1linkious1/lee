@@ -685,5 +685,11 @@
       "spec_url": "/tasks/B625887630.json",
       "task_page": "/task?id=B625887630"
     }
-  ]
+  ],
+  "recommended_download_version": "v0.2.1",
+  "compatible_versions": [
+    "v0.2.0",
+    "v0.2.1"
+  ],
+  "readyview_download": "https://github.com/1linkious1/lee/releases/download/v0.2.1/NJFU_Community_ReadyView_v0.2.1.zip"
 }
