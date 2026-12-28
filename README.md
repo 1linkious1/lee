@@ -26,3 +26,7 @@
 
 - [最新 v0.2.2 CampusFast 小补丁（10.4KB）](public/patches/v0.2.2/README.md)，已有 v0.2.1 的同学可直接使用。原始完整高模渲染层不改，不重复上传总工程。
 - [补丁版本索引](public/patches/index.json)，按 base → patch 顺序运行。
+
+## 资产精修与审美验收
+
+- [逐项审核与审美测试规范](public/quality/README.md)，[85 项任务及 10 类公用资产待审清单](public/quality/asset-review.json)。仅通过有证据、有真实前后图的审核，不虚报合格。
