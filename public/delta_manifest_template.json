@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "base_version": "v0.2.0",
+  "schema_version": 2,
+  "base_version": "v0.2.1",
   "task_id": "",
   "nickname": "",
   "title": "",
@@ -41,5 +41,10 @@
     "status": "not_run",
     "log": ""
   },
-  "known_unverified": []
+  "known_unverified": [],
+  "base_file_name": "NJFU_Community_Base_v0.2_ReadyView.blend",
+  "base_file_sha256": "",
+  "prerequisite_patches": [],
+  "render_recipe": "",
+  "input_fingerprint_notes": "Record actual locally opened .blend SHA256; include each prerequisite patch version and hash in order. Before importing, verify file hash or documented geometry-equivalent base; do not apply blindly."
 }
