@@ -1,0 +1,1515 @@
+{
+  "schema_version": 1,
+  "base_version": "v0.2.2",
+  "purpose": "从未声称所有资产已通过审核：逐个任务独立检查并可追溯更新。",
+  "dimensions": [
+    "evidence_and_position",
+    "geometry_and_scale",
+    "material_and_weathering",
+    "lighting_and_contact",
+    "aesthetic_review",
+    "integration_and_performance"
+  ],
+  "status_values": [
+    "pending",
+    "changes_needed",
+    "awaiting_evidence",
+    "candidate",
+    "pass"
+  ],
+  "tasks": [
+    {
+      "id": "B335163146",
+      "name": "新体育馆",
+      "priority": "优先",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B335163146.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B335163185",
+      "name": "教五楼",
+      "priority": "优先",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B335163185.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297728",
+      "name": "教学主楼",
+      "priority": "优先",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297728.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298081",
+      "name": "逸夫楼",
+      "priority": "优先",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298081.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126646",
+      "name": "老图书馆",
+      "priority": "优先",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126646.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598673",
+      "name": "南林教八楼（图书馆A馆）",
+      "priority": "优先",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B624598673.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598675",
+      "name": "南林教八楼（图书馆B馆）",
+      "priority": "优先",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B624598675.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "L1273296484",
+      "name": "地球仪绿篱及一坪",
+      "priority": "优先",
+      "category": "景观",
+      "spec_url": "/tasks/L1273296484.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "N3874180552",
+      "name": "地球仪雕塑",
+      "priority": "优先",
+      "category": "景观",
+      "spec_url": "/tasks/N3874180552.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "P_AVENUE",
+      "name": "樱花大道",
+      "priority": "优先",
+      "category": "景观",
+      "spec_url": "/tasks/P_AVENUE.json",
+      "status": "changes_needed",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "changes_needed",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
+        "integration_and_performance": "pending"
+      },
+      "review_note": "当前 1080p 雨夜真渲染第166帧：地面反射过均匀；灯具周围亮点过强；道路边草地与树下地面过单调。待同机位实拍对照与修正。"
+    },
+    {
+      "id": "P_CAMPUS",
+      "name": "公共景观补充",
+      "priority": "优先",
+      "category": "景观",
+      "spec_url": "/tasks/P_CAMPUS.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "P_GATE",
+      "name": "西门",
+      "priority": "优先",
+      "category": "景观",
+      "spec_url": "/tasks/P_GATE.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1041014628",
+      "name": "学生公寓1栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1041014628.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1041014629",
+      "name": "学生公寓2栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1041014629.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1078235624",
+      "name": "实验楼",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1078235624.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1205709533",
+      "name": "学生公寓八栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1205709533.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1205709534",
+      "name": "学生公寓7栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1205709534.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1205709535",
+      "name": "学生公寓7栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1205709535.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1205709932",
+      "name": "未核实建筑 1205709932",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1205709932.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1205715835",
+      "name": "NJFU大学生活动中心",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B1205715835.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B160735228",
+      "name": "文科楼",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B160735228.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B160773491",
+      "name": "南林大厦",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B160773491.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339293932",
+      "name": "未核实建筑 339293932",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339293932.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296867",
+      "name": "学生公寓3栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296867.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296868",
+      "name": "学生公寓4栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296868.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296869",
+      "name": "学生公寓5栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296869.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296870",
+      "name": "学生公寓6栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296870.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296873",
+      "name": "学生公寓8栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296873.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296880",
+      "name": "研究生大楼A",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296880.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296881",
+      "name": "研究生大楼B",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296881.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339296897",
+      "name": "一食堂",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339296897.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297503",
+      "name": "未核实建筑 339297503",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297503.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297504",
+      "name": "未核实建筑 339297504",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297504.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297506",
+      "name": "未核实建筑 339297506",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297506.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297723",
+      "name": "未核实建筑 339297723",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297723.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297729",
+      "name": "未核实建筑 339297729",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297729.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297730",
+      "name": "未核实建筑 339297730",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297730.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339297731",
+      "name": "未核实建筑 339297731",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339297731.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298071",
+      "name": "第二食堂",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298071.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298072",
+      "name": "南林超市",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298072.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298073",
+      "name": "宿舍10栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298073.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298074",
+      "name": "未核实建筑 339298074",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298074.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298075",
+      "name": "宿舍12栋",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298075.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298076",
+      "name": "未核实建筑 339298076",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298076.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298077",
+      "name": "未核实建筑 339298077",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298077.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298078",
+      "name": "未核实建筑 339298078",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298078.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298079",
+      "name": "羽毛球馆（南林）",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298079.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298080",
+      "name": "未核实建筑 339298080",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298080.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298082",
+      "name": "未核实建筑 339298082",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298082.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298083",
+      "name": "北大山",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298083.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298387",
+      "name": "未核实建筑 339298387",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298387.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298388",
+      "name": "未核实建筑 339298388",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298388.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298389",
+      "name": "未核实建筑 339298389",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298389.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298390",
+      "name": "未核实建筑 339298390",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298390.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B339298391",
+      "name": "未核实建筑 339298391",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B339298391.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126619",
+      "name": "二村餐厅",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126619.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126620",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126620.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126621",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126621.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126622",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126622.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126623",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126623.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126624",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126624.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126625",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126625.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126626",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126626.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126627",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126627.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126628",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126628.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126629",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126629.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126630",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126630.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126631",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126631.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126632",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126632.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126633",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126633.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126634",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126634.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126635",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126635.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126636",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126636.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126637",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126637.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126638",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126638.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126639",
+      "name": "南林二村",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126639.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126641",
+      "name": "园林实验室",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126641.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126643",
+      "name": "新操场",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126643.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126659",
+      "name": "未核实建筑 384126659",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126659.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126660",
+      "name": "未核实建筑 384126660",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126660.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126661",
+      "name": "未核实建筑 384126661",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126661.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B384126662",
+      "name": "老操场",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B384126662.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B625887626",
+      "name": "未核实建筑 625887626",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B625887626.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B625887628",
+      "name": "未核实建筑 625887628",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B625887628.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B625887630",
+      "name": "未核实建筑 625887630",
+      "priority": "待补",
+      "category": "建筑或场地",
+      "spec_url": "/tasks/B625887630.json",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    }
+  ],
+  "cross_cutting_assets": [
+    {
+      "id": "X_TREE",
+      "name": "乔木、树冠与树干",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_SHRUB",
+      "name": "灌木、绿篱与草地",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_ROAD",
+      "name": "道路、路缘、人行铺装与标线",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_WET",
+      "name": "雨夜湿度、积水与反射",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_FIXTURES",
+      "name": "路灯、标识、栏杆、台阶及排水配件",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_GLAZING",
+      "name": "窗框、玻璃、遮阳和建筑小构件",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_TEXTURE",
+      "name": "材质贴图与表面风化",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_LIGHT",
+      "name": "日夜照明、环境、雾与曝光",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_CAM",
+      "name": "机位、构图、剪辑与镜头运动",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "X_LOD",
+      "name": "交互层、完整渲染层与资源复用",
+      "status": "pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    }
+  ]
+}
