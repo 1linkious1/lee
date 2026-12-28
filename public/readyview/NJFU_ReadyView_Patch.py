@@ -4,6 +4,7 @@ from mathutils import Vector
 parser=argparse.ArgumentParser(description="Create an independent fast initial view for NJFU community base v0.2.0")
 parser.add_argument("--output",type=Path,help="New .blend path; default next to the opened source. Existing files never overwritten.")
 parser.add_argument("--preview",type=Path,help="Optional checked overview render PNG/JPG to pack in the Rendered Preview workspace.")
+parser.add_argument("--detail-preview",type=Path,help="Optional actual core-area preview image to pack in the same file.")
 args=parser.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 source=Path(b.data.filepath).resolve()
 assert source.is_file() and source.suffix.lower()==".blend", "Open the downloaded public base first"
@@ -82,7 +83,7 @@ for ws in b.data.workspaces:
    for sp in area.spaces:
     if sp.type=='VIEW_3D':
      sp.shading.type='SOLID';sp.shading.color_type='MATERIAL';sp.shading.light='STUDIO';sp.shading.show_shadows=True;sp.shading.show_cavity=True;sp.shading.cavity_type='BOTH';sp.shading.cavity_ridge_factor=1.12;sp.shading.cavity_valley_factor=.95;sp.shading.curvature_ridge_factor=.7;sp.shading.curvature_valley_factor=.7;sp.shading.background_type='VIEWPORT';sp.shading.background_color=(.12,.145,.17);sp.clip_start=.2;sp.clip_end=5000
-     sp.overlay.show_overlays=False;sp.show_gizmo=False;sp.region_3d.view_location=target;sp.region_3d.view_rotation=rotation;sp.region_3d.view_distance=1500;sp.region_3d.view_perspective='ORTHO'
+     sp.overlay.show_overlays=False;sp.show_gizmo=False;sp.region_3d.view_location=target;sp.region_3d.view_rotation=rotation;sp.region_3d.view_distance=1650;sp.region_3d.view_perspective='ORTHO'
 for o in original:
  try:o.select_set(False,view_layer=overview)
  except RuntimeError:pass
@@ -102,6 +103,11 @@ if args.preview:
    for area in screen.areas:
     if area.type=="IMAGE_EDITOR":area.spaces.active.image=im
   q["embedded_actual_overview_preview"]=True
+  if args.detail_preview:
+   detail=args.detail_preview.expanduser().resolve()
+   assert detail.is_file() and detail.suffix.lower() in ('.png','.jpg','.jpeg')
+   core=b.data.images.load(str(detail),check_existing=True);core.name="Actual rendered campus core | interaction preview";core.pack();core.filepath="//"+detail.name;core.use_fake_user=True
+   q["embedded_actual_core_preview"]=True
   q["packed_file_images"]=sum(bool(i.packed_file) for i in b.data.images)
 b.context.preferences.filepaths.save_version=0;b.ops.wm.save_as_mainfile(filepath=str(out),compress=True)
 (out.with_suffix(".qa.json")).write_text(json.dumps(q,ensure_ascii=False,indent=2),encoding="utf8");print(json.dumps(q,ensure_ascii=False),flush=True)
