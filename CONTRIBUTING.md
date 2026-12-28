@@ -19,6 +19,6 @@ Blender 4.2+，米制，Z 向上，独立对象按任务编号命名。保持项
 
 
 ## 提出问题与互审
-- 发现建筑错位、缺失、材质不实或性能问题，可以直接 [提交问题](https://github.com/1linkious1/lee/issues/new)；不用提供模型。附任务编号、地点或截图、问题及预期结果。
-- [打开待审核投稿](https://github.com/1linkious1/lee/issues?q=is%3Aissue+is%3Aopen)；所有具备 GitHub 账户的参与者都可以在对应 Issue 下留下独立意见。作者不能自审；至少两名不同参与者同意后由维护者登记，不等同于自动授予合并权限。
+- 发现建筑错位、缺失、材质不实或性能问题，可以直接 [提交问题](https://github.com/1linkious1/njfu-campus-digital-twin/issues/new)；不用提供模型。附任务编号、地点或截图、问题及预期结果。
+- [打开待审核投稿](https://github.com/1linkious1/njfu-campus-digital-twin/issues?q=is%3Aissue+is%3Aopen)；所有具备 GitHub 账户的参与者都可以在对应 Issue 下留下独立意见。作者不能自审；至少两名不同参与者同意后由维护者登记，不等同于自动授予合并权限。
 - 审核意见建议格式：`审核：通过／需修改`；`证据／坐标／材质／许可检查：...`；`待修改问题：...`。通过后，维护者在隔离副本运行实际检查（PASS/FAIL/未运行），记录贡献和结果，失败不覆盖主工程。

@@ -3,10 +3,10 @@
 南京林业大学新庄校区学生自发共建项目（非校方官方项目）。从实际建筑与公共景观出发，以实拍证据持续迭代可编辑三维校园。
 
 - [成果展厅、认领与投稿](https://njfu-campus-cobuild.pages.dev/)
-- **[下载完整 ReadyView v0.2.1（推荐，单个 ZIP，约 886 MB）](https://github.com/1linkious1/lee/releases/download/v0.2.1/NJFU_Community_ReadyView_v0.2.1.zip)** — 云端重开验证通过，默认轻量校园全景，完整高模保留。
-- [最新版 Release 与 SHA256 / QA](https://github.com/1linkious1/lee/releases/tag/v0.2.1) · [真实几何预览](https://njfu-campus-cobuild.pages.dev/readyview/preview.html)
+- **[下载完整 ReadyView v0.2.1（推荐，单个 ZIP，约 886 MB）](https://github.com/1linkious1/njfu-campus-digital-twin/releases/download/v0.2.1/NJFU_Community_ReadyView_v0.2.1.zip)** — 云端重开验证通过，默认轻量校园全景，完整高模保留。
+- [最新版 Release 与 SHA256 / QA](https://github.com/1linkious1/njfu-campus-digital-twin/releases/tag/v0.2.1) · [真实几何预览](https://njfu-campus-cobuild.pages.dev/readyview/preview.html)
 - [旧版 v0.2.0（928 MB，19卷），补丁及下载说明](https://njfu-campus-cobuild.pages.dev/download.html)
-- [旧版 GitHub Release](https://github.com/1linkious1/lee/releases/tag/v0.2.0) — 19卷全部下载至同一文件夹，7-Zip 打开 .001 即可解压。
+- [旧版 GitHub Release](https://github.com/1linkious1/njfu-campus-digital-twin/releases/tag/v0.2.0) — 19卷全部下载至同一文件夹，7-Zip 打开 .001 即可解压。
 - [任务清单](tasks.csv)（85 项初始任务，建筑名称及位置待现场确认）
 - [拍摄与建模规范](CONTRIBUTING.md)
 - [提交信息模板](submission-template.json)

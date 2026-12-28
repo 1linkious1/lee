@@ -4,7 +4,7 @@
 
 ## 1. 下载和准备
 
-- 推荐 [公开 v0.2.1 完整工程](https://github.com/1linkious1/lee/releases/tag/v0.2.1)，ZIP SHA256 `6812bebe533e4095088034fe2fb9993fb61f145e327701e84fd4448ebbaa70da`。解压打开 `NJFU_Community_Base_v0.2_ReadyView.blend`。旧版 v0.2.0（19卷）亦兼容；其原始 blend SHA256 为 `af6fad5635f0b9493b1f6d9fee1630e8432526a05fbebcce80292eea7dbea9b4`。
+- 推荐 [公开 v0.2.1 完整工程](https://github.com/1linkious1/njfu-campus-digital-twin/releases/tag/v0.2.1)，ZIP SHA256 `6812bebe533e4095088034fe2fb9993fb61f145e327701e84fd4448ebbaa70da`。解压打开 `NJFU_Community_Base_v0.2_ReadyView.blend`。旧版 v0.2.0（19卷）亦兼容；其原始 blend SHA256 为 `af6fad5635f0b9493b1f6d9fee1630e8432526a05fbebcce80292eea7dbea9b4`。
 - 使用 [Blender 5.3.1 官方发行版](https://download.blender.org/release/Blender5.3/)，不要用低版本重存工程。原工程 94 张材质图（含 4K HDRI）已内嵌，ReadyView 中还含两张浏览预览。打开文件后，默认是低成本交互层；**最终渲染使用 `02 Full Detail + Render`**。不要将浏览替身参与渲染。
 - RTX40 系列推荐 OptiX；其他 NVIDIA GPU 可以 CUDA。非 NVIDIA 可指定 HIP、Metal、OneAPI（需本机驱动和 Blender 支持，未逐一实测）。CPU 可用但完整高模可能较慢、吃内存。脚本不会偷偷回退 CPU。
 - 下载同目录的 [NJFU_render_public.py](NJFU_render_public.py)。脚本仅修改运行中的临时场景、输出 PNG 与 JSON，不保存原 blend、不执行项目自动脚本、不联网。
@@ -79,4 +79,4 @@ ffmpeg -framerate 24 -start_number 1 -i ".\frames\frame_%04d.png" -frames:v 240 
 
 ## 7. 同学自己的改动如何交付复现
 
-同机位修改前后各渲染一张，注明基准版本、具体任务编号、变化对象/集合、真实证据来源、许可与未核验信息。提交独立修改文件与 `render_report_*.json`，不要覆盖总工程。更多见 [共建规范](https://github.com/1linkious1/lee/blob/main/CONTRIBUTING.md) 与 [任务目录](https://njfu-campus-cobuild.pages.dev/task)。学校名称仅用于学生自发艺术重建，不代表学校官方或测绘成果。
+同机位修改前后各渲染一张，注明基准版本、具体任务编号、变化对象/集合、真实证据来源、许可与未核验信息。提交独立修改文件与 `render_report_*.json`，不要覆盖总工程。更多见 [共建规范](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/CONTRIBUTING.md) 与 [任务目录](https://njfu-campus-cobuild.pages.dev/task)。学校名称仅用于学生自发艺术重建，不代表学校官方或测绘成果。

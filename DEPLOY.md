@@ -1,7 +1,7 @@
 # Cloudflare Pages 部署
 
 1. 登录 Cloudflare，Workers & Pages → Create → Pages → Connect to Git。
-2. 授权 GitHub 仓库 `1linkious1/lee`（只选该仓库），production branch: `main`。
+2. 授权 GitHub 仓库 `1linkious1/njfu-campus-digital-twin`（只选该仓库），production branch: `main`。
 3. Framework preset: None；build command 留空；build output directory: `public`。
 4. 发布后使用项目实际 `pages.dev` 域名；大陆不同运营商可达性需实测。免费 Pages 不等同中国大陆节点，正式大陆节点与备案资格需另确认。
 

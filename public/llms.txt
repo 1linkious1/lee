@@ -6,5 +6,5 @@
 - [差分模板](/delta_manifest_template.json)
 - [公开成果及下载地址](/catalog.json)
 - [基础工程下载](/download.html)
-- [GitHub](https://github.com/1linkious1/lee)
+- [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin)
 - QQ群 1135618616
