@@ -1093,7 +1093,7 @@
       }
     ],
     "readyview": {
-      "status": "verified_reopen",
+      "status": "published_verified_reopen",
       "script_url": "readyview/NJFU_ReadyView_Patch.py",
       "instructions": "readyview/READYVIEW_README.md",
       "qa": "readyview/ReadyView_QA.json",
@@ -1102,7 +1102,18 @@
       "reduction_pct": 94.61102245559383,
       "tree_proxies": 399,
       "retains_original_geometry": true,
-      "notes": "Lightweight initial viewport, original complete high-detail remains; no second full download required. Hardware performance varies."
+      "notes": "Lightweight initial viewport, original complete high-detail remains; no second full download required. Hardware performance varies.",
+      "version": "v0.2.1",
+      "compatible_base_version": "v0.2.0",
+      "release": "https://github.com/1linkious1/lee/releases/tag/v0.2.1",
+      "download_url": "https://github.com/1linkious1/lee/releases/download/v0.2.1/NJFU_Community_ReadyView_v0.2.1.zip",
+      "archive": "NJFU_Community_ReadyView_v0.2.1.zip",
+      "archive_size_display": "886 MB",
+      "archive_sha256": "6812bebe533e4095088034fe2fb9993fb61f145e327701e84fd4448ebbaa70da",
+      "checksums_url": "https://github.com/1linkious1/lee/releases/download/v0.2.1/SHA256SUMS.txt",
+      "release_qa_url": "https://github.com/1linkious1/lee/releases/download/v0.2.1/NJFU_Community_Base_v0.2_ReadyView.qa.json",
+      "preview_gallery": "readyview/preview.html",
+      "recommended_for_new_contributors": true
     }
   },
   "ai": {
