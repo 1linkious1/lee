@@ -2,7 +2,9 @@
 
 南京林业大学新庄校区学生自发共建项目（非校方官方项目）。从实际建筑与公共景观出发，以实拍证据持续迭代可编辑三维校园。
 
-- [成果展厅、认领与投稿](https://njfu-campus-cobuild.luxegoat16.chatgpt.site)
+- [成果展厅、认领与投稿](https://njfu-campus-cobuild.pages.dev/)
+- **[下载可编辑校园基础工程 v0.2.0（928MB，19卷）](https://njfu-campus-cobuild.pages.dev/download.html)**
+- [GitHub Releases](https://github.com/1linkious1/lee/releases/tag/v0.2.0) — 19卷全部下载至同一文件夹，7-Zip 打开 .001 即可解压。
 - [任务清单](tasks.csv)（85 项初始任务，建筑名称及位置待现场确认）
 - [拍摄与建模规范](CONTRIBUTING.md)
 - [提交信息模板](submission-template.json)

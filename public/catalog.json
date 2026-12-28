@@ -780,5 +780,147 @@
       "failed"
     ]
   },
-  "license_notes": "第三方材质及待许可资产不公开；OSM © OpenStreetMap contributors, ODbL"
+  "license_notes": "第三方材质及待许可资产不公开；OSM © OpenStreetMap contributors, ODbL",
+  "base_model": {
+    "version": "v0.2.0",
+    "release": "https://github.com/1linkious1/lee/releases/tag/v0.2.0",
+    "download_page": "download.html",
+    "archive": "NJFU_Community_Base_v0.2.zip",
+    "bytes": 928023788,
+    "sha256": "4da42132298bad27dde856e06ddb26c6316af533e26a2c2adb41388e7781ac3e",
+    "blender": "5.3.1",
+    "objects": 5736,
+    "mesh_objects": 2853,
+    "textures": 94,
+    "parts": [
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.001",
+        "bytes": 50331648,
+        "sha256": "sha256:e240df980c2d39ec9c0d76602d6bea81329430c14f1f15441a7d5b6a4cdffe4f",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.001"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.002",
+        "bytes": 50331648,
+        "sha256": "sha256:98d445c06fcfeb110ab6b4068f7d6e9f80f04811e2bef0edb63e68874ab020b2",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.002"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.003",
+        "bytes": 50331648,
+        "sha256": "sha256:a9de34e4196706666629887eee7ae8994663d6a99214d7f0c45edd9c24c40313",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.003"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.004",
+        "bytes": 50331648,
+        "sha256": "sha256:b35f582e57dc3dfb14ffa1d2f529b04038d74b052ed167f7f01a5def776f3f75",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.004"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.005",
+        "bytes": 50331648,
+        "sha256": "sha256:31e65b4286fcc66a20b730272b0aef0ae1bdf1884f5621aaa407a2a26bedcd5c",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.005"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.006",
+        "bytes": 50331648,
+        "sha256": "sha256:cd1151f4cec223e58d66b1c4fd0481a88eb561b9f8ece4047362be6e7cfd6487",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.006"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.007",
+        "bytes": 50331648,
+        "sha256": "sha256:74552c814c6d3320a8d8f5c9a94d9b5efdbd3f2e72300d8f59dcc5ca6410c605",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.007"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.008",
+        "bytes": 50331648,
+        "sha256": "sha256:3f4daf3965ad40ddc5b11509a23e9b53a4b8975596f182ae2e929b9e90405749",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.008"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.009",
+        "bytes": 50331648,
+        "sha256": "sha256:f30a6ccc32dfb98199893d4994ac53f9986282b3f92d77e11f2d5314b0137da4",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.009"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.010",
+        "bytes": 50331648,
+        "sha256": "sha256:3179abcea33d481e0ce3ce324e3e384b0e8ba7903498c2bbcf3c6b4d18fbd887",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.010"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.011",
+        "bytes": 50331648,
+        "sha256": "sha256:988dc00158298d1e133bd7921bf12a1098f499929751750be7a8ca7a65cabb4e",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.011"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.012",
+        "bytes": 50331648,
+        "sha256": "sha256:68a16dbd2c61fedec98b5a980eff92fddb6ed5119d9d28c45d03863dff258213",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.012"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.013",
+        "bytes": 50331648,
+        "sha256": "sha256:0223d766227c64199a7f4635e6d457af7db00c7c7948d8551a660de5310086d0",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.013"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.014",
+        "bytes": 50331648,
+        "sha256": "sha256:32c389c7f1dcacc27791dbc4992bfb21f3003bcb2724a82eaad56d98cfe0d565",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.014"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.015",
+        "bytes": 50331648,
+        "sha256": "sha256:a3313f4450dcb57911a5e225790bf57c16842cc653eff6eaee14c8c808b810b1",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.015"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.016",
+        "bytes": 50331648,
+        "sha256": "sha256:bc30f04832c258fb71eb314e0b1e869761846066e6601242dd37f595c057eee1",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.016"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.017",
+        "bytes": 50331648,
+        "sha256": "sha256:b02fd55d22bd996bf7ef58a1f38b76144b2f8f62f615d172078b0bfce98632cc",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.017"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.018",
+        "bytes": 50331648,
+        "sha256": "sha256:8f787be63868e25652d78de7dbcd5819d9aea19edaff7d19a481a315fb4ec2ff",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.018"
+      },
+      {
+        "name": "NJFU_Community_Base_v0.2.zip.019",
+        "bytes": 22054124,
+        "sha256": "sha256:ecfa94b54c5f44971aa8273af90fbf29b6ac752695df2fcddd9270ea849cba22",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/NJFU_Community_Base_v0.2.zip.019"
+      }
+    ],
+    "other_assets": [
+      {
+        "name": "DOWNLOAD_README.txt",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/DOWNLOAD_README.txt"
+      },
+      {
+        "name": "join_and_verify.py",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/join_and_verify.py"
+      },
+      {
+        "name": "manifest.json",
+        "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/manifest.json"
+      }
+    ]
+  }
 }
