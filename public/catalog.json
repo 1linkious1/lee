@@ -1174,5 +1174,19 @@
     "prompt_generator": "task.html",
     "delta_manifest": "delta_manifest_template.json",
     "base_version": "v0.2.0"
+  },
+  "rendering": {
+    "guide": "https://github.com/1linkious1/lee/blob/main/public/rendering/README.md",
+    "script": "rendering/NJFU_render_public.py",
+    "repro_check": "rendering/REPRO_CHECK.json",
+    "tested_presets": [
+      "globe-quick",
+      "library-center"
+    ],
+    "blender": "5.3.1",
+    "base_versions": [
+      "v0.2.0",
+      "v0.2.1"
+    ]
   }
 }
