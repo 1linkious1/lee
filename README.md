@@ -17,3 +17,7 @@
 地图来源：© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，原始地理数据遵循 ODbL；任务编号与名称源自项目的初始任务目录，尚待人工核实。
 
 - **[ReadyView 流畅打开补丁（9KB）](https://njfu-campus-cobuild.pages.dev/readyview/NJFU_ReadyView_Patch.py)**：已下载公开工程的同学不必重新下载，见 [使用说明](public/readyview/READYVIEW_README.md)；另存交互概览，完整高模渲染仍可切换。
+
+## 渲染复刻
+
+- **[渲染复现规范](public/rendering/README.md)**、[一键 Blender 渲染脚本](public/rendering/NJFU_render_public.py)、[真实复刻检查报告](public/rendering/REPRO_CHECK.json)。同一公开工程可复刻雨夜和日景画面；已在 4070 实测，与原始画面极接近。
