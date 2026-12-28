@@ -1,0 +1,37 @@
+{
+  "residual_mall_meshes_hidden_after_visual_review": [
+    "Retail real room partitions and ceiling behind translucent curtainwall",
+    "Actual source photo mall cantilever white angular entrance canopy",
+    "Observed mall entry local hardstanding over verified context terrain"
+  ],
+  "source": "NJFU_Community_Base_v0.2_ReadyView.blend",
+  "source_objects": 6135,
+  "full_faces": 194041317,
+  "interactive_faces": 10456843,
+  "fast_nav_faces": 2078552,
+  "reduction_vs_full_pct": 98.92880957925058,
+  "reduction_vs_interactive_pct": 80.12256662933545,
+  "trees_in_nav": 1562,
+  "external_trees_excluded": 14,
+  "proxy_mesh_faces": 276,
+  "tree_batches": 84,
+  "removed_visible_tree_faces": 7045698,
+  "lion_full_faces_hidden_in_nav": 1671170,
+  "excluded_nav_collections": [
+    "07 | Dusk lighting",
+    "08 | Cameras",
+    "13 | HD2D lights and practicals",
+    "17 | Real DEM terrain and OSM city surroundings",
+    "22 | Rain-night lights",
+    "26 | Animated 3D rain",
+    "27 | Local scattering fog",
+    "91 | Verified retail context deep curtain wall / Gaoli Hexagon Plaza",
+    "VIEWPORT ONLY | simplified trees (originals in Full Detail)"
+  ],
+  "full_detail_and_original_interactive_unchanged": true,
+  "original_matrices_unchanged": true,
+  "packed_images": 96,
+  "missing_images": [],
+  "default_view_layer": "00 Campus Fast Navigation",
+  "default_workspace": "Layout"
+}
