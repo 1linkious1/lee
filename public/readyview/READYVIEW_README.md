@@ -10,7 +10,7 @@ Linux/macOS (Blender 命令已经可用):
 ```bash
 blender -b NJFU_Community_Base_v0.2.blend --disable-autoexec --python NJFU_ReadyView_Patch.py -- --output NJFU_Community_Base_v0.2_ReadyView.blend
 ```
-也可以添加 `--preview ReadyView_actual_overview.png` 将真实校园概览渲染嵌入独立 Rendered Preview 工作区（如已提供此图片）。输入必须是未应用过补丁的公开 v0.2 基础版。输出路径不存在时才写入，输出概览旁另有 QA JSON。
+也可以添加 `--preview ReadyView_actual_overview.png --detail-preview ReadyView_actual_core.png` 将真实校园概览渲染嵌入独立 Rendered Preview 工作区（如已提供图片；核心区图可在 Image Editor 图像下拉框选择）。输入必须是未应用过补丁的公开 v0.2 基础版。输出路径不存在时才写入，输出概览旁另有 QA JSON。
 
 打开 ReadyView 文件，Layout 默认彩色实体/正交校园全景，不展示辅助相机/灯光线/网格。右上角 View Layer 下拉框：
 - 01 Interactive Overview：默认流畅概览。仅此层隐藏近景微小植被细节，原位置使用共享轻量树冠代理。代理不参与正式渲染；适合浏览定位、建筑建模。
