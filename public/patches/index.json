@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "current_full_release": "v0.2.1",
+  "current_incremental_version": "v0.2.2",
+  "patches": [
+    {
+      "version": "v0.2.1",
+      "base": "v0.2.0",
+      "title": "ReadyView 初始交互视图",
+      "script": "/readyview/NJFU_ReadyView_Patch.py",
+      "guide": "/readyview/READYVIEW_README.md",
+      "qa": "/readyview/ReadyView_QA.json"
+    },
+    {
+      "version": "v0.2.2",
+      "base": "v0.2.1",
+      "title": "校园专用极速视图",
+      "script": "/patches/v0.2.2/NJFU_CampusFast_Patch_v0.2.2.py",
+      "guide": "/patches/v0.2.2/README.md",
+      "manifest": "/patches/v0.2.2/manifest.json",
+      "qa": "/patches/v0.2.2/QA.json"
+    }
+  ],
+  "policy": "New contributors download current full release; existing contributors apply versioned patches in order. Private or unverified model deltas are not published."
+}
