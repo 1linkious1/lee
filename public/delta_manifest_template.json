@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "base_version": "v0.2.0",
+  "task_id": "",
+  "nickname": "",
+  "title": "",
+  "change_type": "small_delta",
+  "source_reference": [],
+  "coordinate_system": {
+    "unit": "meter",
+    "x": "east",
+    "y": "north",
+    "z": "up",
+    "preserve_original_world_transforms": true
+  },
+  "changes": [
+    {
+      "action": "add | replace | request_remove",
+      "original_object_or_collection": "",
+      "new_object_or_collection": "",
+      "coordinate_change_reason": "",
+      "details": ""
+    }
+  ],
+  "files": [
+    {
+      "file": "",
+      "format": "blend / glb / zip",
+      "sha256": "",
+      "license": ""
+    }
+  ],
+  "preview_before": "",
+  "preview_after": "",
+  "licenses": [],
+  "privacy_checked": false,
+  "public_preview": false,
+  "public_download": false,
+  "independent_reviewers": [],
+  "actual_validation": {
+    "status": "not_run",
+    "log": ""
+  },
+  "known_unverified": []
+}

@@ -1,10 +1,10 @@
-# 南京林业大学新庄校区 · 学生自发共建
-
-公开成果、任务和资源均可匿名访问。
-- [任务与成果 JSON](catalog.json)
-- [完整 85 项任务 CSV](tasks.csv)
-- [贡献者名录](contributors.json)
-- [GitHub 资料与投稿](https://github.com/1linkious1/lee)
-- 共建 QQ 群：1135618616
-
-所有效果图是 Blender 工程渲染而非实拍。只使用获得授权的文件。
+# 南林共建 · 非官方学生校园3D项目
+- [全部85项AI任务索引](/tasks/index.json)
+- [任务规格](/tasks/<TASK_ID>.json)（从索引取具体ID）
+- [提示词选择器](/task.html)
+- [协作指南](/AGENTS.md)
+- [差分模板](/delta_manifest_template.json)
+- [公开成果及下载地址](/catalog.json)
+- [基础工程下载](/download.html)
+- [GitHub](https://github.com/1linkious1/lee)
+- QQ群 1135618616

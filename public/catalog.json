@@ -9,7 +9,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/B335163146.json",
+      "agent_page": "task.html?id=B335163146"
     },
     {
       "id": "B335163185",
@@ -17,7 +19,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/B335163185.json",
+      "agent_page": "task.html?id=B335163185"
     },
     {
       "id": "B339297728",
@@ -25,7 +29,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/B339297728.json",
+      "agent_page": "task.html?id=B339297728"
     },
     {
       "id": "B339298081",
@@ -33,7 +39,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/B339298081.json",
+      "agent_page": "task.html?id=B339298081"
     },
     {
       "id": "B384126646",
@@ -41,7 +49,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/B384126646.json",
+      "agent_page": "task.html?id=B384126646"
     },
     {
       "id": "B624598673",
@@ -49,7 +59,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/B624598673.json",
+      "agent_page": "task.html?id=B624598673"
     },
     {
       "id": "B624598675",
@@ -57,7 +69,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/B624598675.json",
+      "agent_page": "task.html?id=B624598675"
     },
     {
       "id": "L1273296484",
@@ -65,7 +79,9 @@
       "category": "景观",
       "zone": "新庄校区",
       "deliverable": "绿篱字形、草坪、路缘和排水",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/L1273296484.json",
+      "agent_page": "task.html?id=L1273296484"
     },
     {
       "id": "N3874180552",
@@ -73,7 +89,9 @@
       "category": "景观",
       "zone": "新庄校区",
       "deliverable": "雕塑几何、铭文、尺寸、底座和周边照明",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/N3874180552.json",
+      "agent_page": "task.html?id=N3874180552"
     },
     {
       "id": "P_AVENUE",
@@ -81,7 +99,9 @@
       "category": "景观",
       "zone": "新庄校区",
       "deliverable": "树干、冠幅、铺装、井盖、路灯",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/P_AVENUE.json",
+      "agent_page": "task.html?id=P_AVENUE"
     },
     {
       "id": "P_CAMPUS",
@@ -89,7 +109,9 @@
       "category": "景观",
       "zone": "新庄校区",
       "deliverable": "优先提交位置及实景照片",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/P_CAMPUS.json",
+      "agent_page": "task.html?id=P_CAMPUS"
     },
     {
       "id": "P_GATE",
@@ -97,7 +119,9 @@
       "category": "景观",
       "zone": "新庄校区",
       "deliverable": "门柱、牌匾、栏杆、绿化和道路",
-      "priority": "优先"
+      "priority": "优先",
+      "spec_url": "tasks/P_GATE.json",
+      "agent_page": "task.html?id=P_GATE"
     },
     {
       "id": "B1041014628",
@@ -105,7 +129,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1041014628.json",
+      "agent_page": "task.html?id=B1041014628"
     },
     {
       "id": "B1041014629",
@@ -113,7 +139,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1041014629.json",
+      "agent_page": "task.html?id=B1041014629"
     },
     {
       "id": "B1078235624",
@@ -121,7 +149,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1078235624.json",
+      "agent_page": "task.html?id=B1078235624"
     },
     {
       "id": "B1205709533",
@@ -129,7 +159,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1205709533.json",
+      "agent_page": "task.html?id=B1205709533"
     },
     {
       "id": "B1205709534",
@@ -137,7 +169,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1205709534.json",
+      "agent_page": "task.html?id=B1205709534"
     },
     {
       "id": "B1205709535",
@@ -145,7 +179,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1205709535.json",
+      "agent_page": "task.html?id=B1205709535"
     },
     {
       "id": "B1205709932",
@@ -153,7 +189,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1205709932.json",
+      "agent_page": "task.html?id=B1205709932"
     },
     {
       "id": "B1205715835",
@@ -161,7 +199,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B1205715835.json",
+      "agent_page": "task.html?id=B1205715835"
     },
     {
       "id": "B160735228",
@@ -169,7 +209,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B160735228.json",
+      "agent_page": "task.html?id=B160735228"
     },
     {
       "id": "B160773491",
@@ -177,7 +219,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B160773491.json",
+      "agent_page": "task.html?id=B160773491"
     },
     {
       "id": "B339293932",
@@ -185,7 +229,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339293932.json",
+      "agent_page": "task.html?id=B339293932"
     },
     {
       "id": "B339296867",
@@ -193,7 +239,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296867.json",
+      "agent_page": "task.html?id=B339296867"
     },
     {
       "id": "B339296868",
@@ -201,7 +249,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296868.json",
+      "agent_page": "task.html?id=B339296868"
     },
     {
       "id": "B339296869",
@@ -209,7 +259,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296869.json",
+      "agent_page": "task.html?id=B339296869"
     },
     {
       "id": "B339296870",
@@ -217,7 +269,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296870.json",
+      "agent_page": "task.html?id=B339296870"
     },
     {
       "id": "B339296873",
@@ -225,7 +279,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296873.json",
+      "agent_page": "task.html?id=B339296873"
     },
     {
       "id": "B339296880",
@@ -233,7 +289,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296880.json",
+      "agent_page": "task.html?id=B339296880"
     },
     {
       "id": "B339296881",
@@ -241,7 +299,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296881.json",
+      "agent_page": "task.html?id=B339296881"
     },
     {
       "id": "B339296897",
@@ -249,7 +309,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339296897.json",
+      "agent_page": "task.html?id=B339296897"
     },
     {
       "id": "B339297503",
@@ -257,7 +319,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339297503.json",
+      "agent_page": "task.html?id=B339297503"
     },
     {
       "id": "B339297504",
@@ -265,7 +329,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339297504.json",
+      "agent_page": "task.html?id=B339297504"
     },
     {
       "id": "B339297506",
@@ -273,7 +339,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339297506.json",
+      "agent_page": "task.html?id=B339297506"
     },
     {
       "id": "B339297723",
@@ -281,7 +349,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339297723.json",
+      "agent_page": "task.html?id=B339297723"
     },
     {
       "id": "B339297729",
@@ -289,7 +359,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339297729.json",
+      "agent_page": "task.html?id=B339297729"
     },
     {
       "id": "B339297730",
@@ -297,7 +369,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339297730.json",
+      "agent_page": "task.html?id=B339297730"
     },
     {
       "id": "B339297731",
@@ -305,7 +379,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339297731.json",
+      "agent_page": "task.html?id=B339297731"
     },
     {
       "id": "B339298071",
@@ -313,7 +389,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298071.json",
+      "agent_page": "task.html?id=B339298071"
     },
     {
       "id": "B339298072",
@@ -321,7 +399,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298072.json",
+      "agent_page": "task.html?id=B339298072"
     },
     {
       "id": "B339298073",
@@ -329,7 +409,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298073.json",
+      "agent_page": "task.html?id=B339298073"
     },
     {
       "id": "B339298074",
@@ -337,7 +419,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298074.json",
+      "agent_page": "task.html?id=B339298074"
     },
     {
       "id": "B339298075",
@@ -345,7 +429,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298075.json",
+      "agent_page": "task.html?id=B339298075"
     },
     {
       "id": "B339298076",
@@ -353,7 +439,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298076.json",
+      "agent_page": "task.html?id=B339298076"
     },
     {
       "id": "B339298077",
@@ -361,7 +449,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298077.json",
+      "agent_page": "task.html?id=B339298077"
     },
     {
       "id": "B339298078",
@@ -369,7 +459,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298078.json",
+      "agent_page": "task.html?id=B339298078"
     },
     {
       "id": "B339298079",
@@ -377,7 +469,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298079.json",
+      "agent_page": "task.html?id=B339298079"
     },
     {
       "id": "B339298080",
@@ -385,7 +479,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298080.json",
+      "agent_page": "task.html?id=B339298080"
     },
     {
       "id": "B339298082",
@@ -393,7 +489,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298082.json",
+      "agent_page": "task.html?id=B339298082"
     },
     {
       "id": "B339298083",
@@ -401,7 +499,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298083.json",
+      "agent_page": "task.html?id=B339298083"
     },
     {
       "id": "B339298387",
@@ -409,7 +509,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298387.json",
+      "agent_page": "task.html?id=B339298387"
     },
     {
       "id": "B339298388",
@@ -417,7 +519,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298388.json",
+      "agent_page": "task.html?id=B339298388"
     },
     {
       "id": "B339298389",
@@ -425,7 +529,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298389.json",
+      "agent_page": "task.html?id=B339298389"
     },
     {
       "id": "B339298390",
@@ -433,7 +539,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298390.json",
+      "agent_page": "task.html?id=B339298390"
     },
     {
       "id": "B339298391",
@@ -441,7 +549,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B339298391.json",
+      "agent_page": "task.html?id=B339298391"
     },
     {
       "id": "B384126619",
@@ -449,7 +559,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126619.json",
+      "agent_page": "task.html?id=B384126619"
     },
     {
       "id": "B384126620",
@@ -457,7 +569,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126620.json",
+      "agent_page": "task.html?id=B384126620"
     },
     {
       "id": "B384126621",
@@ -465,7 +579,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126621.json",
+      "agent_page": "task.html?id=B384126621"
     },
     {
       "id": "B384126622",
@@ -473,7 +589,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126622.json",
+      "agent_page": "task.html?id=B384126622"
     },
     {
       "id": "B384126623",
@@ -481,7 +599,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126623.json",
+      "agent_page": "task.html?id=B384126623"
     },
     {
       "id": "B384126624",
@@ -489,7 +609,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126624.json",
+      "agent_page": "task.html?id=B384126624"
     },
     {
       "id": "B384126625",
@@ -497,7 +619,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126625.json",
+      "agent_page": "task.html?id=B384126625"
     },
     {
       "id": "B384126626",
@@ -505,7 +629,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126626.json",
+      "agent_page": "task.html?id=B384126626"
     },
     {
       "id": "B384126627",
@@ -513,7 +639,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126627.json",
+      "agent_page": "task.html?id=B384126627"
     },
     {
       "id": "B384126628",
@@ -521,7 +649,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126628.json",
+      "agent_page": "task.html?id=B384126628"
     },
     {
       "id": "B384126629",
@@ -529,7 +659,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126629.json",
+      "agent_page": "task.html?id=B384126629"
     },
     {
       "id": "B384126630",
@@ -537,7 +669,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126630.json",
+      "agent_page": "task.html?id=B384126630"
     },
     {
       "id": "B384126631",
@@ -545,7 +679,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126631.json",
+      "agent_page": "task.html?id=B384126631"
     },
     {
       "id": "B384126632",
@@ -553,7 +689,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126632.json",
+      "agent_page": "task.html?id=B384126632"
     },
     {
       "id": "B384126633",
@@ -561,7 +699,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126633.json",
+      "agent_page": "task.html?id=B384126633"
     },
     {
       "id": "B384126634",
@@ -569,7 +709,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126634.json",
+      "agent_page": "task.html?id=B384126634"
     },
     {
       "id": "B384126635",
@@ -577,7 +719,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126635.json",
+      "agent_page": "task.html?id=B384126635"
     },
     {
       "id": "B384126636",
@@ -585,7 +729,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126636.json",
+      "agent_page": "task.html?id=B384126636"
     },
     {
       "id": "B384126637",
@@ -593,7 +739,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126637.json",
+      "agent_page": "task.html?id=B384126637"
     },
     {
       "id": "B384126638",
@@ -601,7 +749,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126638.json",
+      "agent_page": "task.html?id=B384126638"
     },
     {
       "id": "B384126639",
@@ -609,7 +759,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126639.json",
+      "agent_page": "task.html?id=B384126639"
     },
     {
       "id": "B384126641",
@@ -617,7 +769,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126641.json",
+      "agent_page": "task.html?id=B384126641"
     },
     {
       "id": "B384126643",
@@ -625,7 +779,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126643.json",
+      "agent_page": "task.html?id=B384126643"
     },
     {
       "id": "B384126659",
@@ -633,7 +789,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126659.json",
+      "agent_page": "task.html?id=B384126659"
     },
     {
       "id": "B384126660",
@@ -641,7 +799,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126660.json",
+      "agent_page": "task.html?id=B384126660"
     },
     {
       "id": "B384126661",
@@ -649,7 +809,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126661.json",
+      "agent_page": "task.html?id=B384126661"
     },
     {
       "id": "B384126662",
@@ -657,7 +819,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B384126662.json",
+      "agent_page": "task.html?id=B384126662"
     },
     {
       "id": "B625887626",
@@ -665,7 +829,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B625887626.json",
+      "agent_page": "task.html?id=B625887626"
     },
     {
       "id": "B625887628",
@@ -673,7 +839,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B625887628.json",
+      "agent_page": "task.html?id=B625887628"
     },
     {
       "id": "B625887630",
@@ -681,7 +849,9 @@
       "category": "建筑或场地",
       "zone": "新庄校区",
       "deliverable": "多角度照片 + 可编辑模型",
-      "priority": "待补"
+      "priority": "待补",
+      "spec_url": "tasks/B625887630.json",
+      "agent_page": "task.html?id=B625887630"
     }
   ],
   "renders": [
@@ -922,5 +1092,12 @@
         "url": "https://github.com/1linkious1/lee/releases/download/v0.2.0/manifest.json"
       }
     ]
+  },
+  "ai": {
+    "task_index": "tasks/index.json",
+    "agent_instructions": "AGENTS.md",
+    "prompt_generator": "task.html",
+    "delta_manifest": "delta_manifest_template.json",
+    "base_version": "v0.2.0"
   }
 }

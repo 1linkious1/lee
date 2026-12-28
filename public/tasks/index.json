@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "base_version": "v0.2.0",
+  "base_download": "https://njfu-campus-cobuild.pages.dev/download",
+  "task_count": 85,
+  "task_specification_root": "/tasks/",
+  "tasks": [
+    {
+      "id": "B335163146",
+      "name": "新体育馆",
+      "category": "建筑或场地",
+      "priority": "优先",
+      "spec_url": "/tasks/B335163146.json",
+      "task_page": "/task?id=B335163146"
+    },
+    {
+      "id": "B335163185",
+      "name": "教五楼",
+      "category": "建筑或场地",
+      "priority": "优先",
+      "spec_url": "/tasks/B335163185.json",
+      "task_page": "/task?id=B335163185"
+    },
+    {
+      "id": "B339297728",
+      "name": "教学主楼",
+      "category": "建筑或场地",
+      "priority": "优先",
+      "spec_url": "/tasks/B339297728.json",
+      "task_page": "/task?id=B339297728"
+    },
+    {
+      "id": "B339298081",
+      "name": "逸夫楼",
+      "category": "建筑或场地",
+      "priority": "优先",
+      "spec_url": "/tasks/B339298081.json",
+      "task_page": "/task?id=B339298081"
+    },
+    {
+      "id": "B384126646",
+      "name": "老图书馆",
+      "category": "建筑或场地",
+      "priority": "优先",
+      "spec_url": "/tasks/B384126646.json",
+      "task_page": "/task?id=B384126646"
+    },
+    {
+      "id": "B624598673",
+      "name": "南林教八楼（图书馆A馆）",
+      "category": "建筑或场地",
+      "priority": "优先",
+      "spec_url": "/tasks/B624598673.json",
+      "task_page": "/task?id=B624598673"
+    },
+    {
+      "id": "B624598675",
+      "name": "南林教八楼（图书馆B馆）",
+      "category": "建筑或场地",
+      "priority": "优先",
+      "spec_url": "/tasks/B624598675.json",
+      "task_page": "/task?id=B624598675"
+    },
+    {
+      "id": "L1273296484",
+      "name": "地球仪绿篱及一坪",
+      "category": "景观",
+      "priority": "优先",
+      "spec_url": "/tasks/L1273296484.json",
+      "task_page": "/task?id=L1273296484"
+    },
+    {
+      "id": "N3874180552",
+      "name": "地球仪雕塑",
+      "category": "景观",
+      "priority": "优先",
+      "spec_url": "/tasks/N3874180552.json",
+      "task_page": "/task?id=N3874180552"
+    },
+    {
+      "id": "P_AVENUE",
+      "name": "樱花大道",
+      "category": "景观",
+      "priority": "优先",
+      "spec_url": "/tasks/P_AVENUE.json",
+      "task_page": "/task?id=P_AVENUE"
+    },
+    {
+      "id": "P_CAMPUS",
+      "name": "公共景观补充",
+      "category": "景观",
+      "priority": "优先",
+      "spec_url": "/tasks/P_CAMPUS.json",
+      "task_page": "/task?id=P_CAMPUS"
+    },
+    {
+      "id": "P_GATE",
+      "name": "西门",
+      "category": "景观",
+      "priority": "优先",
+      "spec_url": "/tasks/P_GATE.json",
+      "task_page": "/task?id=P_GATE"
+    },
+    {
+      "id": "B1041014628",
+      "name": "学生公寓1栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1041014628.json",
+      "task_page": "/task?id=B1041014628"
+    },
+    {
+      "id": "B1041014629",
+      "name": "学生公寓2栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1041014629.json",
+      "task_page": "/task?id=B1041014629"
+    },
+    {
+      "id": "B1078235624",
+      "name": "实验楼",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1078235624.json",
+      "task_page": "/task?id=B1078235624"
+    },
+    {
+      "id": "B1205709533",
+      "name": "学生公寓八栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1205709533.json",
+      "task_page": "/task?id=B1205709533"
+    },
+    {
+      "id": "B1205709534",
+      "name": "学生公寓7栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1205709534.json",
+      "task_page": "/task?id=B1205709534"
+    },
+    {
+      "id": "B1205709535",
+      "name": "学生公寓7栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1205709535.json",
+      "task_page": "/task?id=B1205709535"
+    },
+    {
+      "id": "B1205709932",
+      "name": "未核实建筑 1205709932",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1205709932.json",
+      "task_page": "/task?id=B1205709932"
+    },
+    {
+      "id": "B1205715835",
+      "name": "NJFU大学生活动中心",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B1205715835.json",
+      "task_page": "/task?id=B1205715835"
+    },
+    {
+      "id": "B160735228",
+      "name": "文科楼",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B160735228.json",
+      "task_page": "/task?id=B160735228"
+    },
+    {
+      "id": "B160773491",
+      "name": "南林大厦",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B160773491.json",
+      "task_page": "/task?id=B160773491"
+    },
+    {
+      "id": "B339293932",
+      "name": "未核实建筑 339293932",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339293932.json",
+      "task_page": "/task?id=B339293932"
+    },
+    {
+      "id": "B339296867",
+      "name": "学生公寓3栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296867.json",
+      "task_page": "/task?id=B339296867"
+    },
+    {
+      "id": "B339296868",
+      "name": "学生公寓4栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296868.json",
+      "task_page": "/task?id=B339296868"
+    },
+    {
+      "id": "B339296869",
+      "name": "学生公寓5栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296869.json",
+      "task_page": "/task?id=B339296869"
+    },
+    {
+      "id": "B339296870",
+      "name": "学生公寓6栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296870.json",
+      "task_page": "/task?id=B339296870"
+    },
+    {
+      "id": "B339296873",
+      "name": "学生公寓8栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296873.json",
+      "task_page": "/task?id=B339296873"
+    },
+    {
+      "id": "B339296880",
+      "name": "研究生大楼A",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296880.json",
+      "task_page": "/task?id=B339296880"
+    },
+    {
+      "id": "B339296881",
+      "name": "研究生大楼B",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296881.json",
+      "task_page": "/task?id=B339296881"
+    },
+    {
+      "id": "B339296897",
+      "name": "一食堂",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339296897.json",
+      "task_page": "/task?id=B339296897"
+    },
+    {
+      "id": "B339297503",
+      "name": "未核实建筑 339297503",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339297503.json",
+      "task_page": "/task?id=B339297503"
+    },
+    {
+      "id": "B339297504",
+      "name": "未核实建筑 339297504",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339297504.json",
+      "task_page": "/task?id=B339297504"
+    },
+    {
+      "id": "B339297506",
+      "name": "未核实建筑 339297506",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339297506.json",
+      "task_page": "/task?id=B339297506"
+    },
+    {
+      "id": "B339297723",
+      "name": "未核实建筑 339297723",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339297723.json",
+      "task_page": "/task?id=B339297723"
+    },
+    {
+      "id": "B339297729",
+      "name": "未核实建筑 339297729",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339297729.json",
+      "task_page": "/task?id=B339297729"
+    },
+    {
+      "id": "B339297730",
+      "name": "未核实建筑 339297730",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339297730.json",
+      "task_page": "/task?id=B339297730"
+    },
+    {
+      "id": "B339297731",
+      "name": "未核实建筑 339297731",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339297731.json",
+      "task_page": "/task?id=B339297731"
+    },
+    {
+      "id": "B339298071",
+      "name": "第二食堂",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298071.json",
+      "task_page": "/task?id=B339298071"
+    },
+    {
+      "id": "B339298072",
+      "name": "南林超市",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298072.json",
+      "task_page": "/task?id=B339298072"
+    },
+    {
+      "id": "B339298073",
+      "name": "宿舍10栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298073.json",
+      "task_page": "/task?id=B339298073"
+    },
+    {
+      "id": "B339298074",
+      "name": "未核实建筑 339298074",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298074.json",
+      "task_page": "/task?id=B339298074"
+    },
+    {
+      "id": "B339298075",
+      "name": "宿舍12栋",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298075.json",
+      "task_page": "/task?id=B339298075"
+    },
+    {
+      "id": "B339298076",
+      "name": "未核实建筑 339298076",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298076.json",
+      "task_page": "/task?id=B339298076"
+    },
+    {
+      "id": "B339298077",
+      "name": "未核实建筑 339298077",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298077.json",
+      "task_page": "/task?id=B339298077"
+    },
+    {
+      "id": "B339298078",
+      "name": "未核实建筑 339298078",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298078.json",
+      "task_page": "/task?id=B339298078"
+    },
+    {
+      "id": "B339298079",
+      "name": "羽毛球馆（南林）",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298079.json",
+      "task_page": "/task?id=B339298079"
+    },
+    {
+      "id": "B339298080",
+      "name": "未核实建筑 339298080",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298080.json",
+      "task_page": "/task?id=B339298080"
+    },
+    {
+      "id": "B339298082",
+      "name": "未核实建筑 339298082",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298082.json",
+      "task_page": "/task?id=B339298082"
+    },
+    {
+      "id": "B339298083",
+      "name": "北大山",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298083.json",
+      "task_page": "/task?id=B339298083"
+    },
+    {
+      "id": "B339298387",
+      "name": "未核实建筑 339298387",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298387.json",
+      "task_page": "/task?id=B339298387"
+    },
+    {
+      "id": "B339298388",
+      "name": "未核实建筑 339298388",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298388.json",
+      "task_page": "/task?id=B339298388"
+    },
+    {
+      "id": "B339298389",
+      "name": "未核实建筑 339298389",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298389.json",
+      "task_page": "/task?id=B339298389"
+    },
+    {
+      "id": "B339298390",
+      "name": "未核实建筑 339298390",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298390.json",
+      "task_page": "/task?id=B339298390"
+    },
+    {
+      "id": "B339298391",
+      "name": "未核实建筑 339298391",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B339298391.json",
+      "task_page": "/task?id=B339298391"
+    },
+    {
+      "id": "B384126619",
+      "name": "二村餐厅",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126619.json",
+      "task_page": "/task?id=B384126619"
+    },
+    {
+      "id": "B384126620",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126620.json",
+      "task_page": "/task?id=B384126620"
+    },
+    {
+      "id": "B384126621",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126621.json",
+      "task_page": "/task?id=B384126621"
+    },
+    {
+      "id": "B384126622",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126622.json",
+      "task_page": "/task?id=B384126622"
+    },
+    {
+      "id": "B384126623",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126623.json",
+      "task_page": "/task?id=B384126623"
+    },
+    {
+      "id": "B384126624",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126624.json",
+      "task_page": "/task?id=B384126624"
+    },
+    {
+      "id": "B384126625",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126625.json",
+      "task_page": "/task?id=B384126625"
+    },
+    {
+      "id": "B384126626",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126626.json",
+      "task_page": "/task?id=B384126626"
+    },
+    {
+      "id": "B384126627",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126627.json",
+      "task_page": "/task?id=B384126627"
+    },
+    {
+      "id": "B384126628",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126628.json",
+      "task_page": "/task?id=B384126628"
+    },
+    {
+      "id": "B384126629",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126629.json",
+      "task_page": "/task?id=B384126629"
+    },
+    {
+      "id": "B384126630",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126630.json",
+      "task_page": "/task?id=B384126630"
+    },
+    {
+      "id": "B384126631",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126631.json",
+      "task_page": "/task?id=B384126631"
+    },
+    {
+      "id": "B384126632",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126632.json",
+      "task_page": "/task?id=B384126632"
+    },
+    {
+      "id": "B384126633",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126633.json",
+      "task_page": "/task?id=B384126633"
+    },
+    {
+      "id": "B384126634",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126634.json",
+      "task_page": "/task?id=B384126634"
+    },
+    {
+      "id": "B384126635",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126635.json",
+      "task_page": "/task?id=B384126635"
+    },
+    {
+      "id": "B384126636",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126636.json",
+      "task_page": "/task?id=B384126636"
+    },
+    {
+      "id": "B384126637",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126637.json",
+      "task_page": "/task?id=B384126637"
+    },
+    {
+      "id": "B384126638",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126638.json",
+      "task_page": "/task?id=B384126638"
+    },
+    {
+      "id": "B384126639",
+      "name": "南林二村",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126639.json",
+      "task_page": "/task?id=B384126639"
+    },
+    {
+      "id": "B384126641",
+      "name": "园林实验室",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126641.json",
+      "task_page": "/task?id=B384126641"
+    },
+    {
+      "id": "B384126643",
+      "name": "新操场",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126643.json",
+      "task_page": "/task?id=B384126643"
+    },
+    {
+      "id": "B384126659",
+      "name": "未核实建筑 384126659",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126659.json",
+      "task_page": "/task?id=B384126659"
+    },
+    {
+      "id": "B384126660",
+      "name": "未核实建筑 384126660",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126660.json",
+      "task_page": "/task?id=B384126660"
+    },
+    {
+      "id": "B384126661",
+      "name": "未核实建筑 384126661",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126661.json",
+      "task_page": "/task?id=B384126661"
+    },
+    {
+      "id": "B384126662",
+      "name": "老操场",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B384126662.json",
+      "task_page": "/task?id=B384126662"
+    },
+    {
+      "id": "B625887626",
+      "name": "未核实建筑 625887626",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B625887626.json",
+      "task_page": "/task?id=B625887626"
+    },
+    {
+      "id": "B625887628",
+      "name": "未核实建筑 625887628",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B625887628.json",
+      "task_page": "/task?id=B625887628"
+    },
+    {
+      "id": "B625887630",
+      "name": "未核实建筑 625887630",
+      "category": "建筑或场地",
+      "priority": "待补",
+      "spec_url": "/tasks/B625887630.json",
+      "task_page": "/task?id=B625887630"
+    }
+  ]
+}
