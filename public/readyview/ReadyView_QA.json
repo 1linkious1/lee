@@ -17,6 +17,8 @@
   "full_render_proxies_excluded": true,
   "initial_workspace": "Layout",
   "initial_view_layer": "01 Interactive Overview",
-  "packed_file_images": 94,
-  "missing_file_images": []
+  "packed_file_images": 96,
+  "missing_file_images": [],
+  "embedded_actual_overview_preview": true,
+  "embedded_actual_core_preview": true
 }
