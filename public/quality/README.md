@@ -22,3 +22,20 @@
 ## 第一轮实际观察（最新版雨夜第166帧，樱花大道）
 优点：道路形成明确视线，引向建筑入口；树冠前后叠层、冷暖灯光和路面反射已经建立。
 仍未通过：路面反射分布趋同，地面显得平整；树下草地与边缘缺少自然混杂和湿土过渡；个别灯具亮点非常强，建筑窗与墙面依然偏干净。下一步改材质分区和边缘细节、调试实际灯具照度及曝光，保持整体地理坐标，并在同机位比较日夜结果。
+
+
+## 固定机位数值筛查（A/B，v0.2.2 雨夜动画）
+此工具仅适用于同一套 1920×1080、固定机位、曝光、色彩管理、渲染种子的第 30/100/151/166/210 帧。请按 [渲染复刻规范](../rendering/README.md) 分别出原始 A 和候选 B；不得用后期改色图片替代真实候选。A、B 使用不同目录，但 PNG 名称相同（`frame_0030.png` 等）。其他相机/分辨率须重新设定 ROI，不得直接套用。
+   
+```sh
+python -m pip install pillow numpy
+python ab_gate/measure_ab_frames.py /path/to/A A_metrics.json
+python ab_gate/measure_ab_frames.py /path/to/B B_metrics.json
+python ab_gate/check_ab_gate.py A_metrics.json B_metrics.json AB_report.json
+```
+   
+脚本自动量化灯芯、墙灯剪白是否下降，同时限制非目标墙面中间调和道路亮度、反差变化，保留灯具存在感与球面的浅色。共 23 个数值门限，输出 JSON，退出码 0/1/2 分别是门限满足/未满足/输入错误。原始基准不修改；输出文件已存在则拒绝覆盖。相同帧哈希会被列出。
+   
+- [测量脚本](ab_gate/measure_ab_frames.py) · [门限检查器](ab_gate/check_ab_gate.py) · [测试结果](ab_gate/TEST_RESULTS.json)。
+- 真实原始第166帧的6个区域全部测量值和SHA256与独立基线一致；用真实基线作为“不改动”的候选时，23关中8关未通过，说明不会把原图自动判为改善。合成数值测试仅测试程序逻辑，不是渲染成果；无效ROI与分辨率会被拒绝。
+- `asset_approval` 始终是 `NOT_EVALUATED`。通过数值门限不等于审美或测绘通过；依旧要人工对实拍、看接地与几何、检查连续帧、独立试装和两人复核。
