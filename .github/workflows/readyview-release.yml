@@ -1,0 +1,126 @@
+name: Release verified ReadyView v0.2.1
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/readyview-release.yml']
+permissions:
+  contents: write
+concurrency:
+  group: readyview-v021-release
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_ZIP_SHA: 4da42132298bad27dde856e06ddb26c6316af533e26a2c2adb41388e7781ac3e
+      SOURCE_BLEND_SHA: af6fad5635f0b9493b1f6d9fee1630e8432526a05fbebcce80292eea7dbea9b4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Download and verify public source release
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/parts build/source build/dist
+          gh release download v0.2.0 --repo "$GITHUB_REPOSITORY" --pattern 'NJFU_Community_Base_v0.2.zip.*' --pattern manifest.json --dir build/parts
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, shutil, zipfile
+          p=pathlib.Path('build/parts')
+          m=json.loads((p/'manifest.json').read_text(encoding='utf-8-sig'))
+          assert len(m['parts'])==19
+          def sha(path):
+              with path.open('rb') as f: return hashlib.file_digest(f,'sha256').hexdigest()
+          archive=pathlib.Path('build/source.zip')
+          with archive.open('wb') as out:
+              for item in m['parts']:
+                  part=p/item['name']
+                  assert part.stat().st_size==item['size'] and sha(part)==item['sha256'],item['name']
+                  with part.open('rb') as src: shutil.copyfileobj(src,out)
+          assert sha(archive)==os.environ['SOURCE_ZIP_SHA']
+          with zipfile.ZipFile(archive) as z:
+              models=[n for n in z.namelist() if n.endswith('NJFU_Community_Base_v0.2.blend')]
+              assert len(models)==1,models
+              original=pathlib.Path('build/source/NJFU_Community_Base_v0.2.blend')
+              with z.open(models[0]) as src, original.open('wb') as dst: shutil.copyfileobj(src,dst)
+              assert sha(original)==os.environ['SOURCE_BLEND_SHA']
+          PY
+          rm build/parts/NJFU_Community_Base_v0.2.zip.*
+      - name: Install verified official Blender 5.3.1
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 4 -o build/blender.tar.xz https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+          echo '32949925325bb85ee4273ea4c05841aa7abad81c5549c1543409f6824bc182fe  build/blender.tar.xz' | sha256sum -c -
+          tar -xJf build/blender.tar.xz -C build
+          rm build/blender.tar.xz
+          build/blender-5.3.1-linux-x64/blender --version
+      - name: Rebuild the published ready view and verify reopen
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum public/readyview/NJFU_ReadyView_Patch.py
+          echo 'dfb43cad37345e7e20fd75d948cc4ca364d94e5aefef5ddcb0732f9874bd25ef  public/readyview/NJFU_ReadyView_Patch.py' | sha256sum -c -
+          for kind in overview core; do
+            base64 -d "public/readyview/ReadyView_actual_${kind}.jpg.b64" > "build/ReadyView_actual_${kind}.jpg"
+          done
+          B=build/blender-5.3.1-linux-x64/blender
+          OUT=build/dist/NJFU_Community_Base_v0.2_ReadyView.blend
+          "$B" -b build/source/NJFU_Community_Base_v0.2.blend --disable-autoexec --python-exit-code 1 --python public/readyview/NJFU_ReadyView_Patch.py -- --output "$OUT" --preview build/ReadyView_actual_overview.jpg --detail-preview build/ReadyView_actual_core.jpg
+          python3 - <<'PY'
+          import json
+          q=json.load(open('build/dist/NJFU_Community_Base_v0.2_ReadyView.qa.json'))
+          assert q['source_original_objects']==5736 and q['original_mesh_data_hashed']==340
+          assert q['original_full_detail_visible_faces']==194041317 and q['interactive_overview_visible_faces']==10456843
+          assert q['original_matrices_identical'] and q['original_camera_matrices_lens_action_curves_markers_identical']
+          assert q['original_render_and_viewport_flags_identical'] and q['original_full_detail_hidden_state_identical']
+          assert q['packed_file_images']==96 and not q['missing_file_images']
+          assert q['embedded_actual_overview_preview'] and q['embedded_actual_core_preview']
+          assert q['full_render_proxies_excluded'] and not q['overview_render_enabled'] and q['full_detail_render_enabled']
+          PY
+          "$B" -b "$OUT" --disable-autoexec --python-exit-code 1 --python-expr "import bpy as b; s=b.context.scene; assert b.context.window.workspace.name=='Layout'; assert b.context.window.view_layer.name=='01 Interactive Overview'; assert s.view_layers['02 Full Detail + Render'].use; assert not s.view_layers['01 Interactive Overview'].use; assert len([i for i in b.data.images if i.packed_file])==96; assert not [i for i in b.data.images if i.source=='FILE' and i.users and not i.packed_file]; assert b.data.workspaces.get('Rendered Preview'); print('READYVIEW_REOPEN_OK')"
+      - name: Package the new blend with original license and resource files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, zipfile, shutil, hashlib
+          dist=pathlib.Path('build/dist')
+          out=dist/'NJFU_Community_ReadyView_v0.2.1.zip'
+          blend=dist/'NJFU_Community_Base_v0.2_ReadyView.blend'
+          with zipfile.ZipFile('build/source.zip') as src, zipfile.ZipFile(out,'w',allowZip64=True,compression=zipfile.ZIP_DEFLATED,compresslevel=3) as dst:
+              base=[n for n in src.namelist() if n.endswith('NJFU_Community_Base_v0.2.blend')]
+              assert len(base)==1
+              root=base[0].removesuffix('NJFU_Community_Base_v0.2.blend')
+              for entry in src.infolist():
+                  if entry.filename==base[0]: continue
+                  with src.open(entry) as a, dst.open(entry,'w',force_zip64=True) as b: shutil.copyfileobj(a,b)
+              dst.write(blend,root+blend.name,compress_type=zipfile.ZIP_STORED)
+              for file in ['build/dist/NJFU_Community_Base_v0.2_ReadyView.qa.json','public/readyview/READYVIEW_README.md','public/readyview/NJFU_ReadyView_Patch.py','build/ReadyView_actual_overview.jpg','build/ReadyView_actual_core.jpg']:
+                  dst.write(file,root+'ReadyView/'+pathlib.Path(file).name)
+              dst.writestr(root+'OPEN_FIRST.txt','Open NJFU_Community_Base_v0.2_ReadyView.blend with Blender 5.3.1. Layout starts with lightweight overview; choose Full Detail + Render for complete geometry and final render. Original license and attribution files are included. This is a student-led non-official campus model.')
+          with zipfile.ZipFile(out) as check: assert check.testzip() is None
+          with out.open('rb') as f: archive_sha=hashlib.file_digest(f,'sha256').hexdigest()
+          with blend.open('rb') as f: blend_sha=hashlib.file_digest(f,'sha256').hexdigest()
+          (dist/'SHA256SUMS.txt').write_text(f'{archive_sha}  {out.name}\n{blend_sha}  {blend.name}\n')
+          print(out.name,out.stat().st_size,archive_sha,blend_sha)
+          PY
+      - name: Publish release only after verified build and reopen
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG=v0.2.1
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft > build/release.json 2>/dev/null; then
+            if [ "$(python3 -c 'import json; print(json.load(open("build/release.json"))["isDraft"])')" != True ]; then
+              echo "Release is already published; not modifying it."
+              exit 0
+            fi
+          else
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --title 'v0.2.1 · ReadyView 流畅校园基础工程' --notes '完整独立工程，保留 v0.2.0 的高模、坐标、材质与镜头。默认轻量交互层，94.6% 可见面数降低，完整渲染层仍在。含原素材许可、两张真实几何预览及 Blender 重新打开校验报告。已下载 v0.2.0 的用户仍可使用仓库中的轻量补丁，无需再次下载完整包。'
+          fi
+          gh release upload "$TAG" build/dist/NJFU_Community_ReadyView_v0.2.1.zip build/dist/SHA256SUMS.txt build/dist/NJFU_Community_Base_v0.2_ReadyView.qa.json build/ReadyView_actual_overview.jpg build/ReadyView_actual_core.jpg --repo "$GITHUB_REPOSITORY" --clobber
+          gh release edit "$TAG" --draft=false --latest --repo "$GITHUB_REPOSITORY"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url,isDraft,assets
