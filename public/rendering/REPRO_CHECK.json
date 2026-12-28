@@ -1,0 +1,52 @@
+{
+  "version": "v0.2.1 compatible reference",
+  "blender": "5.3.1",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "backend": "OPTIX",
+  "source_base_blend_sha256": "af6fad5635f0b9493b1f6d9fee1630e8432526a05fbebcce80292eea7dbea9b4",
+  "script_sha256": "b3335255140dca0bc34513d18e0835435b2db579c7df5dc06378ca1941f0ee94",
+  "checks": [
+    {
+      "preset": "globe-quick",
+      "frame": 100,
+      "camera": "RAIN 02 | Globe road after Zihu creek",
+      "lens_mm": 40,
+      "resolution": [
+        1600,
+        900
+      ],
+      "samples": 48,
+      "adaptive_threshold": 0.035,
+      "seconds": 14.38,
+      "original_png_sha256": "ee34e6248897c9ac5796639e62d935cc91eb74a983cea6194097526f0fded470",
+      "reproduced_png_sha256": "fee69d037b00480ce8cfee7d6bf099f584971db362578261940feae8987b44b4",
+      "rgb_mae_0_255": [
+        0.010397222222222223,
+        0.01173263888888889,
+        0.010097916666666666
+      ],
+      "result": "PASS near-identical visual output; not byte-identical"
+    },
+    {
+      "preset": "library-center",
+      "frame": 210,
+      "lens_mm": 105,
+      "resolution": [
+        1080,
+        1620
+      ],
+      "samples": 56,
+      "adaptive_threshold": 0.025,
+      "seconds": 13.64,
+      "original_png_sha256": "16f691871ae65d64ce54ec4be406a542cfb1608add65cc43448e3f0a0cd6d886",
+      "reproduced_png_sha256": "9e85f5bda624309b4a761e02ff85aaa96b33688486becf3df21ea2412553c813",
+      "rgb_mae_0_255": [
+        0.04581390032007316,
+        0.04561328303612254,
+        0.04270461819844536
+      ],
+      "result": "PASS near-identical visual output; not byte-identical"
+    }
+  ],
+  "notes": "Measured on local ReadyView generated from exact public v0.2.0 source. Other presets not individually rendered in this review; older gallery project versions differ."
+}
