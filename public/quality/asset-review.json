@@ -88,15 +88,16 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126646.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "material_and_weathering": "changes_needed",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "夜景老馆墙灯局部剪白、题字及窗组对比不足；待同机位日夜 A/B，不能凭夜景推断建筑结构缺失。"
     },
     {
       "id": "B624598673",
@@ -152,15 +153,16 @@
       "priority": "优先",
       "category": "景观",
       "spec_url": "/tasks/N3874180552.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "球面陆地浮雕辨识弱，但中景球面未剪白；待日景近照复核陆地浮雕、单独材质对比。"
     },
     {
       "id": "P_AVENUE",
@@ -177,7 +179,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "当前 1080p 雨夜真渲染第166帧：地面反射过均匀；灯具周围亮点过强；道路边草地与树下地面过单调。待同机位实拍对照与修正。"
+      "review_note": "第166帧独立测得道路左/中/右显示亮度中位33.43/51.86/35.93，中央湿亮带断续模式过于相似；草边太整齐、灯芯与墙面过亮。"
     },
     {
       "id": "P_CAMPUS",
@@ -201,15 +203,16 @@
       "priority": "优先",
       "category": "景观",
       "spec_url": "/tasks/P_GATE.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "门顶灯芯剪白、铭牌对比不足；白天实拍只能支持形态，夜景亮度待验证，不补无法读清的文字。"
     },
     {
       "id": "B1041014628",
@@ -1384,106 +1387,114 @@
     {
       "id": "X_TREE",
       "name": "乔木、树冠与树干",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "树下根际接地及草土过渡单调；不以无意义增加面数代替地面细节。"
     },
     {
       "id": "X_SHRUB",
       "name": "灌木、绿篱与草地",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "草地与硬铺装边缘像连续切边，试局部断续遮罩，不能侵入硬铺装。"
     },
     {
       "id": "X_ROAD",
       "name": "道路、路缘、人行铺装与标线",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "局部路面湿润变化和草土界线；保留实际道路坐标和路缘。"
     },
     {
       "id": "X_WET",
       "name": "雨夜湿度、积水与反射",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "樱花大道反射形态趋同；尝试局部世界坐标湿度噪声并检查邻帧稳定，不改全校共享材质。"
     },
     {
       "id": "X_FIXTURES",
       "name": "路灯、标识、栏杆、台阶及排水配件",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "门顶、树间灯芯剪白，门牌反差不足，先确认灯罩及标识实际材质槽。"
     },
     {
       "id": "X_GLAZING",
       "name": "窗框、玻璃、遮阳和建筑小构件",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "老馆玻璃反差趋同；先用日景判断遮挡或反射，再隔离材质槽试验。"
     },
     {
       "id": "X_TEXTURE",
       "name": "材质贴图与表面风化",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "浮雕和题字可辨识度不足，需独立材质和实际比例核对。"
     },
     {
       "id": "X_LIGHT",
       "name": "日夜照明、环境、雾与曝光",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "先隔离确认灯具与洗墙灯贡献，减少高光剪白同时保留墙面中间调，禁止整场降亮。"
     },
     {
       "id": "X_CAM",
@@ -1511,5 +1522,19 @@
         "integration_and_performance": "pending"
       }
     }
-  ]
+  ],
+  "latest_review": {
+    "base_version": "v0.2.2",
+    "date": "2026-12-28",
+    "frames": [
+      30,
+      100,
+      151,
+      166,
+      210
+    ],
+    "status": "changes_needed",
+    "source": "真实当前模型渲染的技术美术审核；第166帧原始文件 SHA256 和六个 ROI 基线数值已独立复核一致。",
+    "limitations": "尚未实际试装或渲染修正候选；逐项状态不是通过认证。"
+  }
 }
