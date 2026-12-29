@@ -1812,6 +1812,32 @@
       "date": "2026-12-29",
       "status": "changes_needed",
       "check": "109路段10821中心线采样均命中，6254校界内，3段服务路4个校内横向偏移点需补证；32路段完全校界外作为背景。"
+    },
+    "bridge_parapet": {
+      "status": "independent_candidate_not_approved",
+      "date": "2026-12-29",
+      "revision": "R3",
+      "historical_reference": "NJFU official campus scenery gallery; exact bridge location and current state unconfirmed",
+      "verified": {
+        "panels": 4,
+        "manifold_panels": 4,
+        "hole_and_solid_ray_checks_passed": 12,
+        "hole_and_solid_ray_checks_total": 12,
+        "evaluated_faces": 12660,
+        "unpacked_images": 0,
+        "source_unchanged": true
+      },
+      "changes": [
+        "actual pierced stone panels",
+        "square post heads, trim, lower clearance",
+        "neutral pale mineral color, restrained local weathering"
+      ],
+      "limitations": [
+        "not a surveyed or geo-matched reconstruction",
+        "stone species, dimensions, paving, carving and current scene unresolved",
+        "not merged and not aesthetic-approved"
+      ],
+      "candidate_count": 15
     }
   }
 }
