@@ -57,15 +57,16 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339297728.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "changes_needed",
+        "material_and_weathering": "changes_needed",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "2026-12-29 教学主楼独立 R5，R3 原始参考的两个几何件与冻结 v0.2.2 顶点/面逐项一致；地图边20长52.528m。真实正面与航拍照片观察中央屋顶房体、厚压顶、实体下凹窗格。利用旧6.3审查估计屋顶位置，重建924片独立8mm玻璃（三段立面），实体框、密封、深1.3m试验内腔、窗台；真实CC0混凝土扫描三张4K及HDR，实拍深灰屋面另材质。实际新旧10张16位PNG复核SHA，重开188/188首击真实玻璃，屋顶9/9原屋面支撑抽样，新几何零面积/退化UV均0；45301候选基面。窗口、中央屋顶房体和覆面细节未实测；未重建翼楼仍是源代理，实际立面光泽、内窗、入口、朝向与后面待现场证实。不是整栋审美通过，不合并或公开候选。"
     },
     {
       "id": "B339298081",
