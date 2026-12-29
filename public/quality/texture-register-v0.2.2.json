@@ -1,0 +1,2218 @@
+{
+  "source": "NJFU_CampusFast_v0.2.2_Checked.blend",
+  "source_sha256": "4303396869d494b2295b59f172be164d850daf4cbf215f5b271afee25084c663",
+  "version": "v0.2.2",
+  "status": "baseline_rejected_as_final_visual_quality",
+  "count": 96,
+  "source_description": "Actual Blender image datablocks with users, audited 2026-12-29. Includes render preview images and HDR environment; those are not material maps.",
+  "textures": [
+    {
+      "id": "T001",
+      "name": "Actual rendered campus core | interaction preview",
+      "dimensions": [
+        1200,
+        750
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "manual",
+      "colorspace_static_screen": "manual",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T002",
+      "name": "Actual rendered campus overview | interaction preview",
+      "dimensions": [
+        1200,
+        750
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "manual",
+      "colorspace_static_screen": "manual",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T003",
+      "name": "asphalt_01_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T004",
+      "name": "asphalt_01_disp_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T005",
+      "name": "asphalt_01_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T006",
+      "name": "asphalt_01_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T007",
+      "name": "bark_platanus_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T008",
+      "name": "bark_platanus_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T009",
+      "name": "bark_platanus_rough_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T010",
+      "name": "beige_wall_002_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T011",
+      "name": "beige_wall_002_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T012",
+      "name": "beige_wall_002_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T013",
+      "name": "concrete_pavement_02_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T014",
+      "name": "concrete_pavement_02_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T015",
+      "name": "concrete_pavement_02_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T016",
+      "name": "concrete_wall_005_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T017",
+      "name": "concrete_wall_005_disp_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T018",
+      "name": "concrete_wall_005_rough_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T019",
+      "name": "concrete_wall_009_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T020",
+      "name": "concrete_wall_009_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T021",
+      "name": "concrete_wall_009_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T022",
+      "name": "fir_tree_01_bark_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T023",
+      "name": "fir_tree_01_bark_disp.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T024",
+      "name": "fir_tree_01_bark_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T025",
+      "name": "fir_tree_01_bark_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T026",
+      "name": "fir_tree_01_trunk_a_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T027",
+      "name": "fir_tree_01_trunk_a_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T028",
+      "name": "fir_tree_01_trunk_a_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T029",
+      "name": "fir_tree_01_trunk_b_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T030",
+      "name": "fir_tree_01_trunk_b_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T031",
+      "name": "fir_tree_01_trunk_b_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T032",
+      "name": "fir_tree_01_trunk_c_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T033",
+      "name": "fir_tree_01_trunk_c_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T034",
+      "name": "fir_tree_01_trunk_c_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T035",
+      "name": "fir_tree_01_twig_alpha.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T036",
+      "name": "fir_tree_01_twig_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T037",
+      "name": "fir_tree_01_twig_mask.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T038",
+      "name": "fir_tree_01_twig_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T039",
+      "name": "fir_tree_01_twig_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T040",
+      "name": "Grass005_2K-JPG_AmbientOcclusion.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "manual",
+      "colorspace_static_screen": "manual",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T041",
+      "name": "Grass005_2K-JPG_Color.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "manual",
+      "colorspace_static_screen": "manual",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T042",
+      "name": "Grass005_2K-JPG_NormalGL.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T043",
+      "name": "Grass005_2K-JPG_Roughness.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T044",
+      "name": "grass_bermuda_01_alpha.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T045",
+      "name": "grass_bermuda_01_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T046",
+      "name": "grass_bermuda_01_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T047",
+      "name": "grass_bermuda_01_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T048",
+      "name": "grey_roof_tiles_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T049",
+      "name": "grey_roof_tiles_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T050",
+      "name": "grey_roof_tiles_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T051",
+      "name": "island_tree_02_branches_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T052",
+      "name": "island_tree_02_branches_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T053",
+      "name": "island_tree_02_branches_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T054",
+      "name": "island_tree_02_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T055",
+      "name": "island_tree_02_leaves_alpha.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T056",
+      "name": "island_tree_02_leaves_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T057",
+      "name": "island_tree_02_leaves_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T058",
+      "name": "island_tree_02_leaves_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T059",
+      "name": "island_tree_02_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T060",
+      "name": "island_tree_02_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T061",
+      "name": "jacaranda_tree_branches_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T062",
+      "name": "jacaranda_tree_branches_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T063",
+      "name": "jacaranda_tree_branches_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T064",
+      "name": "jacaranda_tree_leaves_alpha.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "data",
+      "colorspace_static_screen": "check_needed",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T065",
+      "name": "jacaranda_tree_leaves_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T066",
+      "name": "jacaranda_tree_leaves_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T067",
+      "name": "jacaranda_tree_leaves_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T068",
+      "name": "jacaranda_tree_trunk_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T069",
+      "name": "jacaranda_tree_trunk_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T070",
+      "name": "jacaranda_tree_trunk_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T071",
+      "name": "leafy_grass_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T072",
+      "name": "leafy_grass_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T073",
+      "name": "leafy_grass_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T074",
+      "name": "overcast_soil_puresky_4k.hdr",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Linear Rec.709",
+      "likely_role": "manual",
+      "colorspace_static_screen": "manual",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T075",
+      "name": "rock_01_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T076",
+      "name": "rock_01_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T077",
+      "name": "rock_01_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T078",
+      "name": "sakura_bark_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T079",
+      "name": "sakura_bark_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T080",
+      "name": "sakura_bark_rough_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T081",
+      "name": "stony_dirt_path_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T082",
+      "name": "tree_bark_03_diff_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T083",
+      "name": "tree_bark_03_nor_gl_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T084",
+      "name": "tree_bark_03_rough_4k.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T085",
+      "name": "tree_small_02_branch_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T086",
+      "name": "tree_small_02_branch_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T087",
+      "name": "tree_small_02_branch_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T088",
+      "name": "tree_small_02_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T089",
+      "name": "tree_small_02_leaves_alpha.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "data",
+      "colorspace_static_screen": "check_needed",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T090",
+      "name": "tree_small_02_leaves_diff.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T091",
+      "name": "tree_small_02_leaves_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T092",
+      "name": "tree_small_02_leaves_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T093",
+      "name": "tree_small_02_nor_gl.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T094",
+      "name": "tree_small_02_rough.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T095",
+      "name": "worn_asphalt_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "sRGB",
+      "likely_role": "color",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    },
+    {
+      "id": "T096",
+      "name": "worn_asphalt_disp_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "packed": true,
+      "source_colorspace": "Non-Color",
+      "likely_role": "data",
+      "colorspace_static_screen": "name_based_match",
+      "individual_visual_status": "pending",
+      "required_checks": [
+        "license_and_source",
+        "actual_material_link",
+        "UV_or_object_scale",
+        "close_up_no_repeating_seams",
+        "roughness_normal_color_role",
+        "day_and_night_render",
+        "independent_review"
+      ],
+      "note": "File existence and color-space labels do not certify actual material use or appearance."
+    }
+  ]
+}
