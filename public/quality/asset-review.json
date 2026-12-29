@@ -1838,6 +1838,28 @@
         "not merged and not aesthetic-approved"
       ],
       "candidate_count": 15
+    },
+    "bridge_network": {
+      "status": "changes_needed",
+      "source": "frozen v0.2.2 evaluated mesh and OSM bridge=yes service/steps ways",
+      "bridge_count": 6,
+      "center_samples": 193,
+      "road_hits": 193,
+      "with_selected_dedicated_deck": 1,
+      "without_selected_dedicated_deck": 5,
+      "model_water_clearance_m": {
+        "existing": 0.507,
+        "other_five": -0.03
+      },
+      "missing_or_below_water_way_ids": [
+        763482823,
+        763482828,
+        763482830,
+        763482834,
+        763482836
+      ],
+      "existing_deck_way": 763482825,
+      "limitations": "Model-only relative elevations, selected visible meshes; not actual bridge safety or water levels. Photos, bridge abutments, current dimensions and appearance required. Source unchanged."
     }
   }
 }
