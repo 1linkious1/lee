@@ -40,15 +40,16 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B335163185.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "12.29 独立三跨三层样件，保留原 GIS 临池边坐标：连续梁柱、真实窗洞及矿物 PBR、板缝、实体栏杆连接。模型重开与72个玻璃窗洞光线检测通过；不含实地测绘尺寸或整栋审核，尚未合入。需要同学补拍临池立面正面、侧面、楼层近距与窗框实际尺寸。"
     },
     {
       "id": "B339297728",
@@ -90,14 +91,14 @@
       "spec_url": "/tasks/B384126646.json",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
         "material_and_weathering": "changes_needed",
         "lighting_and_contact": "changes_needed",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "夜景老馆墙灯局部剪白、题字及窗组对比不足；待同机位日夜 A/B，不能凭夜景推断建筑结构缺失。"
+      "review_note": "12.29 独立立面及单窗样件实际重建、日光正斜近景实渲及重开验证；真实扫描墙、木材、凹入窗洞和实体玻璃。屋檐、玻璃反射及真实立面尺寸仍待实拍补证，整栋未通过、未合入。"
     },
     {
       "id": "B624598673",
@@ -137,15 +138,16 @@
       "priority": "优先",
       "category": "景观",
       "spec_url": "/tasks/L1273296484.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "12.29 独立4.74m绿篱草缘样件实渲五轮，重建9.2万片带照片纹理的弯曲叶片，修正冠形、根部接地和草坪。真实物种、尺寸和侧面色彩仍待现场核查；未合并。"
     },
     {
       "id": "N3874180552",
@@ -1389,42 +1391,42 @@
       "name": "乔木、树冠与树干",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "changes_needed",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "树下根际接地及草土过渡单调；不以无意义增加面数代替地面细节。"
+      "review_note": "现有两个树叶真实遮罩接线验证：遮罩是数据而非颜色，独立样件修正色彩空间并以实际渲染核查。树种与树形仍待现场照片，不代表整株通过；未合入。"
     },
     {
       "id": "X_SHRUB",
       "name": "灌木、绿篱与草地",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
         "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "草地与硬铺装边缘像连续切边，试局部断续遮罩，不能侵入硬铺装。"
+      "review_note": "已实渲地球仪附近4.74m独立绿篱草缘样件，真实扫描叶材、弯曲叶片、短草和接地过渡；需核查现场物种、冠形和季节。仅样件，整区未通过。"
     },
     {
       "id": "X_ROAD",
       "name": "道路、路缘、人行铺装与标线",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
         "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "局部路面湿润变化和草土界线；保留实际道路坐标和路缘。"
+      "review_note": "地球仪西北侧独立4.74m样段保留原GIS位置，286块实体错缝砖、8个路缘段及真实扫描路面，五轮实际干湿试渲。实际砖尺寸和雨天积水照片仍待补证，不代表全道路通过。"
     },
     {
       "id": "X_WET",
@@ -1459,28 +1461,28 @@
       "name": "窗框、玻璃、遮阳和建筑小构件",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
         "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "老馆玻璃反差趋同；先用日景判断遮挡或反射，再隔离材质槽试验。"
+      "review_note": "独立老馆单窗、教五楼三跨三层已实际重建玻璃与实体窗洞；教五楼72个窗洞近视线检测证明玻璃后无实心封墙。实际各栋玻璃规格、窗框尺寸和反射仍需现场审核；未合入。"
     },
     {
       "id": "X_TEXTURE",
       "name": "材质贴图与表面风化",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
         "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "浮雕和题字可辨识度不足，需独立材质和实际比例核对。"
+      "review_note": "已完成独立老馆窗、道路、绿篱及教五楼面材真实PBR与贴图色彩空间核验。教五楼试件修正414个退化UV面为0并实渲对照；全校材质未验收。"
     },
     {
       "id": "X_LIGHT",
@@ -1535,6 +1537,6 @@
     ],
     "status": "changes_needed",
     "source": "真实当前模型渲染的技术美术审核；第166帧原始文件 SHA256 和六个 ROI 基线数值已独立复核一致。",
-    "limitations": "尚未实际试装或渲染修正候选；逐项状态不是通过认证。"
+    "limitations": "基线审核仍为v0.2.2。12.29新增若干独立样件，技术验证不等于整资产审美通过；均未合并至公开基础工程。"
   }
 }
