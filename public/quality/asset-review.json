@@ -157,14 +157,14 @@
       "spec_url": "/tasks/N3874180552.json",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
         "material_and_weathering": "changes_needed",
-        "lighting_and_contact": "pending",
+        "lighting_and_contact": "changes_needed",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "球面陆地浮雕辨识弱，但中景球面未剪白；待日景近照复核陆地浮雕、单独材质对比。"
+      "review_note": "12.29 整座地球雕塑独立五轮实渲，保留原GIS球心与底座平面：Natural Earth实际大陆实体浮雕、物理浅分缝、连续曲面手托及单体飞翼、红石基座和真实扫描白石材。技术重开：手托与鸟各1连通闭合体、实际球面法线全向外，托球9/9取样接触，鸟底中心及7/9取样接触。按球体宽度归一照片的近似边框误差，手托12.69→1.88px，鸟翼4.45→2.47px（非测绘精度）。真实背面、现场尺寸、石材与雨夜效果仍待同学补图和独立审美审核，未合入。"
     },
     {
       "id": "P_AVENUE",
