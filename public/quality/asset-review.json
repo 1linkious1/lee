@@ -1963,6 +1963,25 @@
         "model-only relative elevations; bridge shape and dimensions unverified in field",
         "context cut preview only; no merge"
       ]
+    },
+    "bridge_763482830_steps_r1": {
+      "status": "independent_geometry_trial_not_merged",
+      "verified": {
+        "walk_hits": 14900,
+        "walk_expected": 14900,
+        "random_walk_hits": 5000,
+        "random_walk_expected": 5000,
+        "original_source_water_hits": 8691,
+        "min_walk_clearance_m": 0.527992,
+        "min_soffit_clearance_m": 0.239986,
+        "source_seam_hits": 50,
+        "support_samples": 80
+      },
+      "limitations": [
+        "real bridge form, railings, step count, width and height unmeasured; geometry trial based on GIS steps tag",
+        "relative source mesh elevations, not actual water or bridge safety",
+        "not merged"
+      ]
     }
   }
 }
