@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "asset_id": "REQUIRED",
+  "asset_type": "building|mesh_variant|road_segment|landscape|material|texture|prop",
+  "version": "",
+  "source_baseline": {
+    "version": "v0.2.2",
+    "sha256": "",
+    "original_coordinates_preserved": null
+  },
+  "asset_scope": {
+    "object_names": [],
+    "collection_names": [],
+    "material_names": [],
+    "texture_ids": []
+  },
+  "evidence": {
+    "real_reference_urls": [],
+    "capture_date": null,
+    "view_directions": [],
+    "verified_dimensions": [],
+    "unknowns": [],
+    "license": ""
+  },
+  "geometry_review": {
+    "matched_outline": null,
+    "physical_depth": null,
+    "openings_recesses": null,
+    "contact_and_overlap": null
+  },
+  "pbr_review": {
+    "uv_meter_scale": null,
+    "basecolor": null,
+    "normal_or_bump": null,
+    "roughness": null,
+    "weathering": null,
+    "texture_repeat": null,
+    "glass_transparency": null
+  },
+  "render_evidence": {
+    "day_front": "",
+    "day_oblique": "",
+    "day_side_or_rear": "",
+    "detail_1to1_before": "",
+    "detail_1to1_after": "",
+    "night_ab": "",
+    "render_recipe": ""
+  },
+  "reviewers": [
+    {
+      "public_nickname": "",
+      "independent": true,
+      "decision": "pending",
+      "concrete_reasons": []
+    }
+  ],
+  "integration": {
+    "delta_manifest": "",
+    "reopen_test": null,
+    "coordinate_check": null,
+    "performance_test": null,
+    "remaining_issues": []
+  },
+  "status": "pending",
+  "rule": "Never set pass without actual evidence, two independent reviews and successful integration checks."
+}
