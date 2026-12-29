@@ -1932,6 +1932,37 @@
         "6 opaque proxy glass meshes transmission zero; mineral material requires revision",
         "temporary event lantern layer; inferred surrounding geometry; not merged"
       ]
+    },
+    "forestry_portal_r3": {
+      "status": "independent_local_study_not_georeferenced",
+      "verified": {
+        "glass_count": 6,
+        "glass_thickness_m": 0.008,
+        "transmission": 1,
+        "lanterns_hidden": true,
+        "core_evaluated_faces": 74240,
+        "zero_area_faces": 0
+      },
+      "limitations": [
+        "site identity, orientation, dimensions and doorway interior unverified",
+        "not merged"
+      ]
+    },
+    "bridge_763482823_r2": {
+      "status": "independent_geometry_trial_not_merged",
+      "verified": {
+        "road_hits": 6215,
+        "road_expected": 6215,
+        "original_source_water_hits": 1586,
+        "min_soffit_clearance_m": 0.314987,
+        "source_seam_hits": 110,
+        "max_source_seam_m": 0.000103,
+        "source_water_fill_intersection_samples": 0
+      },
+      "limitations": [
+        "model-only relative elevations; bridge shape and dimensions unverified in field",
+        "context cut preview only; no merge"
+      ]
     }
   }
 }
