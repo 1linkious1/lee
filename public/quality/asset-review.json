@@ -1566,6 +1566,25 @@
               "https://iam.njupt.edu.cn/2024/1230/c10534a277410/page.htm"
             ],
             "observations": "2023校友照片图注明确为林工楼，且有材料科学与工程学院门牌；与2024校际访问照片互证。实体台阶、柱、门框、金属牌和入口顶线脚，完整长立面仍待航拍/视频。"
+          },
+          "independent_candidate": {
+            "version": "R3",
+            "scope": "双源实拍支持的中央入口；北侧长边试位，朝向、尺寸及完整楼体未核；未复制活动人物、横幅或不可辨识铭牌文字。",
+            "status": "changes_needed",
+            "actual_base_faces": 32106,
+            "objects": 21,
+            "reopen_window_ray_hits": 11,
+            "reopen_window_ray_total": 11,
+            "zero_area_faces": 0,
+            "packed_images": 10,
+            "color_review": {
+              "method": "六个对应材质区域人工选定范围，取RGB中值平均逐通道绝对差，0-255。普通照片未经色卡标定，光照/白平衡不同，仅当作相对校正参考。AgX保持，全局曝光不变，独立调整门柱阴影、石材、灯顶、LED、金属牌及花岗岩。",
+              "R1": 32.61,
+              "R2": 16.78,
+              "R3": 8.89
+            },
+            "not_merged": true,
+            "public_model": false
           }
         },
         {
@@ -1696,6 +1715,11 @@
       "source_sha_unchanged": true,
       "method": "冻结v0.2.2真实可见建筑网格，GIS闭合建筑范围2m网格；从z=100m射线检测至z>2m，排除地形道路植被。通用/代理名称只是优先审查指标，不证明实际建筑形状或位置准确；另4处college范围实测覆盖明显不足。",
       "aesthetic_passes": 0
+    },
+    "material_color_standard": {
+      "date": "2026-12-29",
+      "status": "changes_needed",
+      "method": "优先实拍同向同光照材质局部参考，保留原始线性PBR，独立材质色调/反射/粗糙度与露天照明；每一版检查颜色相对关系，不靠全局滤镜；未标定照片的RGB比对仅相对，不证明实际物理反射率。"
     }
   }
 }
