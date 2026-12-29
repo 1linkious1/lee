@@ -1538,6 +1538,51 @@
     ],
     "status": "changes_needed",
     "source": "真实当前模型渲染的技术美术审核；第166帧原始文件 SHA256 和六个 ROI 基线数值已独立复核一致。",
-    "limitations": "基线审核仍为v0.2.2。12.29新增若干独立样件，技术验证不等于整资产审美通过；均未合并至公开基础工程。"
+    "limitations": "基线审核仍为v0.2.2。12.29新增若干独立样件，技术验证不等于整资产审美通过；均未合并至公开基础工程。",
+    "coverage_gaps": {
+      "date": "2026-12-29",
+      "status": "changes_needed",
+      "source": "冻结v0.2.2建筑清单与原OSM闭合way逐项对照，部分实际校园楼宇为amenity=college而不含building标签，未被for-building清单摄入。以下不等于全部无几何，需逐项空间复核。",
+      "omitted_college_ways": [
+        {
+          "osm_way": 339297724,
+          "name": "材料与工程学院院楼",
+          "status": "awaiting_evidence"
+        },
+        {
+          "osm_way": 339297725,
+          "name": "林学院",
+          "status": "awaiting_evidence"
+        },
+        {
+          "osm_way": 339297726,
+          "name": "林机楼",
+          "status": "awaiting_evidence"
+        },
+        {
+          "osm_way": 339297727,
+          "name": "生物科技大楼（徐平炬生物技术大楼）",
+          "status": "changes_needed",
+          "official_sources": [
+            "https://www.njfu.edu.cn/nltpxw/lswh/20210517/i220187.html",
+            "https://dag.njfu.edu.cn/1711/list.htm"
+          ],
+          "source_architecture_rays": {
+            "grid_spacing_m": 4,
+            "total": 184,
+            "empty": 167,
+            "old_teaching_6_approximate_proxy": 17,
+            "central_21_occupied": 0
+          },
+          "review_note": "源建筑层抽样排除植物；闭合地理轮廓西缘与已有教6楼近似代理空间相交，需核查实际归属，不删除旧模型。已独立试作中央上部R3，实际GIS中央边长40.83m，不是测绘；四层凹窗及上部柱廊、两侧塔、实体屋瓦、6张4K真实扫描贴图。16张真实16-bit PNG逐SHA核验，32825基面、24/24玻璃、32/32屋面射线、新构件零面积及退化UV为0。下部、翼楼、实际材质、层高、屋面白色矩形件用途待现场补证，不整栋验收，不合并或公开试样。"
+        },
+        {
+          "osm_way": 380371969,
+          "name": "化工楼",
+          "status": "awaiting_evidence"
+        }
+      ],
+      "next": "先补充官方图与现场对应、核查源有无重复体量，之后补入独立共建任务；不改变现有85个Task ID和审核门槛。"
+    }
   }
 }
