@@ -1559,7 +1559,14 @@
             "notes": "冻结v0.2.2中选定可见建筑层，垂直射线从z=100m检测至z>2m；排除道路、地形和植被。采样比例不是实际测绘面积。"
           },
           "official_history": "https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm",
-          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。"
+          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。",
+          "online_reference": {
+            "pages": [
+              "https://www.meipian.cn/4piko9hx",
+              "https://iam.njupt.edu.cn/2024/1230/c10534a277410/page.htm"
+            ],
+            "observations": "2023校友照片图注明确为林工楼，且有材料科学与工程学院门牌；与2024校际访问照片互证。实体台阶、柱、门框、金属牌和入口顶线脚，完整长立面仍待航拍/视频。"
+          }
         },
         {
           "osm_way": 339297725,
@@ -1589,7 +1596,16 @@
             "notes": "冻结v0.2.2中选定可见建筑层，垂直射线从z=100m检测至z>2m；排除道路、地形和植被。采样比例不是实际测绘面积。"
           },
           "official_history": "https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm",
-          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。"
+          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。",
+          "online_reference": {
+            "page": "https://eng.njfu.edu.cn/Admissions/CollegesandDepartments/CollegeofCivilEngineering/index.html",
+            "image": "https://eng.njfu.edu.cn/DFS/file/2020/05/12/20200512164218277kd49fd.jpg",
+            "actual_size": [
+              3968,
+              2976
+            ],
+            "observations": "原图实见机电和土木学院门牌、浅灰墙面接缝、窗框、菱形浮雕、空调与管线、门口实体压顶和阶梯；可用于林机楼入口局部重建，正面朝向和实际尺度仍需地图/视频复核。"
+          }
         },
         {
           "osm_way": 339297727,
@@ -1614,6 +1630,10 @@
             "occupied": 57,
             "occupied_source": "教6近似代理",
             "notes": "冻结v0.2.2中选定可见建筑层，垂直射线从z=100m检测至z>2m；排除道路、地形和植被。采样比例不是实际测绘面积。"
+          },
+          "online_reference": {
+            "page": "https://www.bilibili.com/opus/908233146147799042",
+            "observations": "新增绿叶季节生物楼正面实际照片：可比对额外下层窗和前景鼎；不证明被遮挡的下部/两翼。"
           }
         },
         {
@@ -1634,6 +1654,22 @@
         }
       ],
       "next": "已核验五处原模型建筑覆盖。教1、教3、教4及生物技术楼存在明显覆盖不足；化工楼同轮廓已建模，不重复建楼。保持85个Task ID，先补现场照片及尺寸，按单独候选处理，不自动合并。"
+    },
+    "online_reference": {
+      "date": "2026-12-29",
+      "reference_gallery": "https://www.njfu.edu.cn/xywh/xyfg/index.html",
+      "verified": "14份实际参考图已本地逐SHA保存：林机入口、林工入口双源、生物楼绿叶季，校方桥梁栏杆、池塘亭桥、教楼立面与叶片图库。校方旧图需与当前状况核验，引用仅作来源追踪。",
+      "video_leads": [
+        {
+          "page": "https://kandian.sina.cn/article_7879922979_1d5ae152301901qru8.html?from=edu",
+          "note": "公开4K60漫步章节，08:31生物楼、11:52老馆、15:14教5、16:07百年鼎、36:04教9；尚未逐帧核对。"
+        },
+        {
+          "page": "https://www.bilibili.com/video/BV1CuaV6xE32/",
+          "note": "新庄2026航拍，尚未逐帧核对。"
+        }
+      ],
+      "limitations": "已有站点照片不一定有公开再发布许可；没有发布图片或未经核验候选模型。"
     }
   }
 }
