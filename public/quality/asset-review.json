@@ -1482,7 +1482,41 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "地球仪西北侧独立4.74m样段保留原GIS位置，286块实体错缝砖、8个路缘段及真实扫描路面，五轮实际干湿试渲。实际砖尺寸和雨天积水照片仍待补证，不代表全道路通过。"
+      "review_note": "地球仪西北侧独立4.74m样段保留原GIS位置，286块实体错缝砖、8个路缘段及真实扫描路面，五轮实际干湿试渲。实际砖尺寸和雨天积水照片仍待补证，不代表全道路通过。",
+      "road_network_coverage": {
+        "date": "2026-12-29",
+        "status": "changes_needed",
+        "gis_road_ways": 109,
+        "total_centerline_samples": 10821,
+        "actual_road_geometry_hits": 10821,
+        "campus_boundary_inside_samples": 6254,
+        "outside_samples": 4567,
+        "ways_entirely_inside": 67,
+        "ways_mixed": 10,
+        "ways_entirely_outside": 32,
+        "selected_actual_road_objects": 117,
+        "dem_terrain_occlusion_over_5cm": 0,
+        "inside_service_road_side_offset_exceptions": [
+          {
+            "osm_way": 763482827,
+            "name": "园丁路",
+            "sample_count": 1
+          },
+          {
+            "osm_way": 967555839,
+            "name": "未命名服务路",
+            "sample_count": 2
+          },
+          {
+            "osm_way": 624602291,
+            "name": "未命名服务路",
+            "sample_count": 1
+          }
+        ],
+        "method": "每条GIS中心线等弧长<=2m中点，实际可见原Blender网格垂直射线；单独区分背景、硬地和DEM，横向±1m诊断不是路宽实测。353个校内窄path偏移不命中不是中心线缺失；3段服务路4个点需要实拍、路宽与转角核验。32整段在校界外，仅背景并不盲删。",
+        "source_sha_unchanged": true,
+        "limitations": "不等于实地路面、真实坡度、通行或材质审美验收。"
+      }
     },
     {
       "id": "X_WET",
@@ -1773,6 +1807,11 @@
       "date": "2026-12-29",
       "status": "changes_needed",
       "method": "优先实拍同向同光照材质局部参考，保留原始线性PBR，独立材质色调/反射/粗糙度与露天照明；每一版检查颜色相对关系，不靠全局滤镜；未标定照片的RGB比对仅相对，不证明实际物理反射率。"
+    },
+    "road_network": {
+      "date": "2026-12-29",
+      "status": "changes_needed",
+      "check": "109路段10821中心线采样均命中，6254校界内，3段服务路4个校内横向偏移点需补证；32路段完全校界外作为背景。"
     }
   }
 }
