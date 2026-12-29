@@ -1879,6 +1879,41 @@
         "glass and world illumination both changed, not controlled comparison",
         "not merged, full building and dimensions not verified"
       ]
+    },
+    "teach3_codex_r7_receipt": {
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "revision": "R7",
+      "verified": {
+        "unchanged_r6_world_vertex_meshes": 33,
+        "existing_meshes": 33,
+        "added_base_faces": 4800,
+        "added_evaluated_faces": 19300,
+        "glass_first_hits": 28,
+        "total_rays": 28,
+        "zero_area_faces": 0
+      },
+      "limitations": [
+        "controlled A/B/C same illumination improves reflection and curtained windows",
+        "curtain layouts inferred, generic environmental reflection",
+        "full facade site dimensions unverified, not merged"
+      ]
+    },
+    "bridge_763482823_codex_receipt": {
+      "status": "experimental_candidate_technical_recheck_passed_aesthetic_pending",
+      "verified": {
+        "road_hits": 1455,
+        "road_expected": 1455,
+        "source_water_samples": 361,
+        "min_deck_above_model_water_m": 0.69,
+        "min_soffit_above_model_water_m": 0.315,
+        "max_end_seam_error_m": 0.000088,
+        "abutment_samples": 30
+      },
+      "limitations": [
+        "geometry trial, NOT actual bridge surveying or engineering safety",
+        "bridge shape, rail, approach dimensions and transitions require site evidence",
+        "not merged; source unchanged"
+      ]
     }
   }
 }
