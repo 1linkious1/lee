@@ -1401,7 +1401,60 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "现有两个树叶真实遮罩接线验证：遮罩是数据而非颜色，独立样件修正色彩空间并以实际渲染核查。树种与树形仍待现场照片，不代表整株通过；未合入。"
+      "review_note": "现有两个树叶真实遮罩接线验证：遮罩是数据而非颜色，独立样件修正色彩空间并以实际渲染核查。树种与树形仍待现场照片，不代表整株通过；未合入。",
+      "independent_conifer_candidate": {
+        "date": "2026-12-29",
+        "version": "R5",
+        "status": "changes_needed",
+        "reference": "https://youimg1.c-ctrip.com/target/100613000000tqeub7395.jpg",
+        "scope": "地球后侧层叠针叶树形局部参考，保留冻结原树锚点作为试位，实际单株对应、树种和测绘高度仍未确认。",
+        "actual_geometry": {
+          "primary_branches": 81,
+          "secondary_branches": 1296,
+          "twig_sprays": 15900,
+          "physical_needles": 601692,
+          "wood_faces": 315704,
+          "needle_faces": 2406768,
+          "supplemental_real_atlas_faces": 78310,
+          "objects": 3,
+          "packed_images": 20
+        },
+        "verified_reopen": {
+          "needle_attachment_sample": "256/256最近木枝<0.015m",
+          "frond_midpoint_sample": "255/256最近木枝<0.05m；最大0.05167m（近似中点）",
+          "zero_area_faces": 0,
+          "original_sha_unchanged": true
+        },
+        "color_reference": {
+          "method": "局部未标定照片RGB中值，仅相对比较",
+          "photo": [
+            71,
+            81,
+            70
+          ],
+          "R2": [
+            8,
+            10,
+            2
+          ],
+          "R3": [
+            45,
+            52,
+            31
+          ],
+          "R4": [
+            56,
+            61,
+            46
+          ],
+          "R5": [
+            61,
+            69,
+            56
+          ]
+        },
+        "limitations": "600k物理针叶及补充真实CC0枝叶atlas构成近/中距样件；不可直接全校重复，以LOD/实例性能门槛及实拍树种/比例/位置复核为必需，未合并或发布。"
+      }
     },
     {
       "id": "X_SHRUB",
