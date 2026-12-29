@@ -1860,6 +1860,25 @@
       ],
       "existing_deck_way": 763482825,
       "limitations": "Model-only relative elevations, selected visible meshes; not actual bridge safety or water levels. Photos, bridge abutments, current dimensions and appearance required. Source unchanged."
+    },
+    "teach3_codex_r6_receipt": {
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "revision": "R6",
+      "source_r5_sha256": "db21ece6a1dd46fd1846124edafec4624b57ddda501608e605fe34269aa84d22",
+      "verified": {
+        "unchanged_existing_world_vertex_meshes": 32,
+        "existing_meshes": 32,
+        "added_faces": 8208,
+        "candidate_faces": 82912,
+        "glass_first_hit": 28,
+        "total_rays": 28,
+        "zero_area_faces": 0
+      },
+      "limitations": [
+        "partly too-dark glazing compared with real photographs",
+        "glass and world illumination both changed, not controlled comparison",
+        "not merged, full building and dimensions not verified"
+      ]
     }
   }
 }
