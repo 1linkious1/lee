@@ -1914,6 +1914,24 @@
         "bridge shape, rail, approach dimensions and transitions require site evidence",
         "not merged; source unchanged"
       ]
+    },
+    "forestry_college_portal_codex_r2": {
+      "status": "independent_local_study_not_georeferenced",
+      "candidate_building": "B339297725 unconfirmed",
+      "reference": "https://linxue.njfu.edu.cn/xyxw/20250902/i343105.html",
+      "verified": {
+        "core_evaluated_faces": 74240,
+        "core_mesh_objects": 242,
+        "vertical_piers_sampled": 2,
+        "canopy_samples": 3,
+        "degenerate_evaluated_faces": 0,
+        "source_unchanged": true
+      },
+      "limitations": [
+        "building identity, site orientation and actual dimensions not confirmed",
+        "6 opaque proxy glass meshes transmission zero; mineral material requires revision",
+        "temporary event lantern layer; inferred surrounding geometry; not merged"
+      ]
     }
   }
 }
