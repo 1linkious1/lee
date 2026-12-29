@@ -207,14 +207,14 @@
       "spec_url": "/tasks/P_GATE.json",
       "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "changes_needed",
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "门顶灯芯剪白、铭牌对比不足；白天实拍只能支持形态，夜景亮度待验证，不补无法读清的文字。"
+      "review_note": "12.29 中文校名侧门柱独立重建五轮实渲：保留原门柱位置，6640块实体细砖、2040段实体搭接瓦、连续檐下承托及真实扫描花岗岩。81个屋面覆盖抽样点技术检测通过，真实题字轮廓按照片核对（未公开参考照片或候选文件）。另一门柱、灯柱、狮座、实际构件尺寸、屋面材质与夜景仍需现场证据和审美复核，未合入。"
     },
     {
       "id": "B1041014628",
@@ -1482,7 +1482,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "已完成独立老馆窗、道路、绿篱及教五楼面材真实PBR与贴图色彩空间核验。教五楼试件修正414个退化UV面为0并实渲对照；全校材质未验收。"
+      "review_note": "已完成独立老馆窗、道路、绿篱及教五楼面材真实PBR与贴图色彩空间核验。教五楼试件修正414个退化UV面为0并实渲对照；全校材质未验收。 西门单柱独立技术复核中修复53554个有面积几何的退化UV面至0，处理131个无面积字形面，并使用合法花岗岩扫描；整资产仍待审核。"
     },
     {
       "id": "X_LIGHT",
