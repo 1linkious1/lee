@@ -1605,6 +1605,21 @@
               2976
             ],
             "observations": "原图实见机电和土木学院门牌、浅灰墙面接缝、窗框、菱形浮雕、空调与管线、门口实体压顶和阶梯；可用于林机楼入口局部重建，正面朝向和实际尺度仍需地图/视频复核。"
+          },
+          "independent_candidate": {
+            "version": "R5",
+            "scope": "校方实拍支持的中央入口与可见四排上层窗，不是整栋建筑。GIS南侧长边试位、入口朝向未现场验证；原模型未改。",
+            "status": "changes_needed",
+            "source": "https://eng.njfu.edu.cn/DFS/file/2020/05/12/20200512164218277kd49fd.jpg",
+            "actual_base_faces": 74704,
+            "objects": 46,
+            "reopen_window_ray_hits": 28,
+            "reopen_window_ray_total": 28,
+            "zero_area_faces": 0,
+            "packed_images": 7,
+            "codex63_review": "R2审美未通过，入口、雕纹、窗、石材、光照；R3-R5已按反馈迭代，仍待现场尺寸、花纹与侧背证据及新审美复核。",
+            "not_merged": true,
+            "public_model": false
           }
         },
         {
@@ -1670,6 +1685,17 @@
         }
       ],
       "limitations": "已有站点照片不一定有公开再发布许可；没有发布图片或未经核验候选模型。"
+    },
+    "mapped_buildings_coverage": {
+      "date": "2026-12-29",
+      "status": "changes_needed",
+      "mapped_buildings": 78,
+      "real_vertical_ray_samples": 27050,
+      "empty": 0,
+      "dominant_generic_or_proxy_label": 36,
+      "source_sha_unchanged": true,
+      "method": "冻结v0.2.2真实可见建筑网格，GIS闭合建筑范围2m网格；从z=100m射线检测至z>2m，排除地形道路植被。通用/代理名称只是优先审查指标，不证明实际建筑形状或位置准确；另4处college范围实测覆盖明显不足。",
+      "aesthetic_passes": 0
     }
   }
 }
