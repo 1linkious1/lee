@@ -1687,7 +1687,38 @@
             "notes": "冻结v0.2.2中选定可见建筑层，垂直射线从z=100m检测至z>2m；排除道路、地形和植被。采样比例不是实际测绘面积。"
           },
           "official_history": "https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm",
-          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。"
+          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。",
+          "identity_evidence": {
+            "status": "strong_building_identity_support_not_exact_georeference",
+            "building": "林学楼（教1）",
+            "candidate_osm_way": 339297725,
+            "sources": [
+              {
+                "url": "https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm",
+                "note": "档案馆记录林学楼与现教1对应，1956年竣工，后期加层和屋顶改建。"
+              },
+              {
+                "url": "https://yz.njfu.edu.cn/lxfs/index.html",
+                "note": "现林草学院、水土保持学院位于林学楼。"
+              },
+              {
+                "url": "https://linxue.njfu.edu.cn/xyxw/20250902/i343105.html",
+                "note": "2025学院新闻的林学楼走访及双学院门牌入口照片支持身份；并非精确位置测绘。"
+              }
+            ],
+            "historical_photo": "https://linxue.njfu.edu.cn/DFS/file/2025/09/02/202509020949239508qm8t5.png",
+            "field_check": [
+              "正面含整个门廊和两翼、左右45度及侧背面照片",
+              "把门廊定位在GIS具体边；核对台阶、柱间距、层高、玻璃和石材",
+              "剔除临时活动陈设，未标定照片仅作局部颜色相对参考"
+            ]
+          },
+          "independent_candidate": {
+            "revision": "R3",
+            "status": "changes_needed",
+            "scope": "入口局部试样，坐标归位待核",
+            "not_merged": true
+          }
         },
         {
           "osm_way": 339297726,
@@ -1790,7 +1821,47 @@
           "note": "新庄2026航拍，尚未逐帧核对。"
         }
       ],
-      "limitations": "已有站点照片不一定有公开再发布许可；没有发布图片或未经核验候选模型。"
+      "limitations": "已有站点照片不一定有公开再发布许可；没有发布图片或未经核验候选模型。",
+      "licensed_photo_sources": {
+        "verified_date": "2026-12-29",
+        "status": "historical_reference_only",
+        "notes": "来源作者和授权来自Commons文件页，参考照片年份早，不证明当前样貌；引用链接即可，照片再发布须署名、许可链接及修改声明，改编遵守相同或兼容许可证。雕塑本体权利仍需另审。",
+        "files": [
+          {
+            "asset": "老图书馆",
+            "url": "https://commons.wikimedia.org/wiki/File:NFU_old_library.png",
+            "author": "TAMAAAA",
+            "date": "2016-05-09",
+            "size": [
+              2028,
+              1352
+            ],
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "asset": "樱花大道",
+            "url": "https://commons.wikimedia.org/wiki/File:NFU_sakura_avenue.jpg",
+            "author": "TAMAAAA",
+            "date": "2016-05-09",
+            "size": [
+              2028,
+              1354
+            ],
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "asset": "地球仪雕塑",
+            "url": "https://commons.wikimedia.org/wiki/File:Sculpture_in_Nanjing_Forestry_University.jpg",
+            "author": "FukaiNashi",
+            "date": "2012-11-26",
+            "size": [
+              3264,
+              2448
+            ],
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      }
     },
     "mapped_buildings_coverage": {
       "date": "2026-12-29",
@@ -1944,9 +2015,34 @@
         "zero_area_faces": 0
       },
       "limitations": [
-        "site identity, orientation, dimensions and doorway interior unverified",
-        "not merged"
-      ]
+        "林学楼/教1身份有较强证据；具体GIS边、朝向、尺寸及门厅内部未核",
+        "未合并、未通过两名独立审美审核"
+      ],
+      "identity_evidence": {
+        "status": "strong_building_identity_support_not_exact_georeference",
+        "building": "林学楼（教1）",
+        "candidate_osm_way": 339297725,
+        "sources": [
+          {
+            "url": "https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm",
+            "note": "档案馆记录林学楼与现教1对应，1956年竣工，后期加层和屋顶改建。"
+          },
+          {
+            "url": "https://yz.njfu.edu.cn/lxfs/index.html",
+            "note": "现林草学院、水土保持学院位于林学楼。"
+          },
+          {
+            "url": "https://linxue.njfu.edu.cn/xyxw/20250902/i343105.html",
+            "note": "2025学院新闻的林学楼走访及双学院门牌入口照片支持身份；并非精确位置测绘。"
+          }
+        ],
+        "historical_photo": "https://linxue.njfu.edu.cn/DFS/file/2025/09/02/202509020949239508qm8t5.png",
+        "field_check": [
+          "正面含整个门廊和两翼、左右45度及侧背面照片",
+          "把门廊定位在GIS具体边；核对台阶、柱间距、层高、玻璃和石材",
+          "剔除临时活动陈设，未标定照片仅作局部颜色相对参考"
+        ]
+      }
     },
     "bridge_763482823_r2": {
       "status": "independent_geometry_trial_not_merged",
