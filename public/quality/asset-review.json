@@ -73,15 +73,16 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298081.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "2026-12-29：独立中央入口与幕墙样件R3，原冻结源SHA复核不变，基于现有GIS弧段和真实低分辨率正面照片，调整原整段通长玻璃为约24.8m试样凸弧幕墙、三层密排横百叶、厚实楼层带、真实玻璃、四根独立圆柱、翼墙独立矿物面板/凹窗、红方饰和双屋顶小体量；试样尺寸和凸出非现场测绘。真实16张1440×1000 16-bit PNG逐SHA核验；R3重开92,037基面，3张4K CC0矿物扫描贴图packed，21/21采样射线先触实际玻璃，新独立构件零面积和退化UV为0。低清照片不足以确定开窗细节、真实石种、左侧遮挡及地面和背面；仍需正侧实景、近照和尺寸、独立审美与整合性能审查。未合并或公开试件。"
     },
     {
       "id": "B384126646",
