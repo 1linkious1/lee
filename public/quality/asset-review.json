@@ -2270,6 +2270,50 @@
         "Photo is historical; exact photographed wall correspondence to GIS edge1, dimensions and interior construction unverified.",
         "Individual specimen, no final aesthetic approval or master merge."
       ]
+    },
+    "biotech_roof_r4": {
+      "date": "2026-12-30",
+      "task": "B339297727",
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "verified": {
+        "photo_size_px": [
+          571,
+          407
+        ],
+        "visible_bright_runs_per_row": 16,
+        "old_groups": 6,
+        "old_rows_per_group": 1,
+        "old_rectangles": 24,
+        "new_groups": 4,
+        "new_cols": 4,
+        "new_rows": 2,
+        "new_rectangles": 32,
+        "closed_components": 64,
+        "unchanged_prior_meshes": 19,
+        "new_meshes": 1,
+        "new_evaluated_faces": 3456,
+        "cap_ray_hits": 288,
+        "cap_clearance_to_model_roof_m": [
+          0.0621891,
+          0.1240025
+        ],
+        "original_glass_ray_hits": 24,
+        "original_roof_grid_hits": 32,
+        "zero_area_faces": 0,
+        "nonmanifold_edges": 0,
+        "packed_images": 50,
+        "missing_external_images": 0
+      },
+      "evidence": [
+        "Existing local photo; two pixel rows have 16 distinct bright intervals clustered in four groups. Original photo provenance/license unverified; no photo re-publication.",
+        "https://www.njfu.edu.cn/nltpxw/lswh/20210517/i220187.html confirms historic building and axis.",
+        "https://www.njfu.edu.cn/nltpxw/xysh/20220324/i249551.html official search result references school history museum floor 10; direct open unavailable."
+      ],
+      "notes": "Approximate four-corner relative roof projection; dark mounting bases seated on existing roof and pale caps. Same camera A/B, R3 original geometry/materials retained; old erroneous rectangle object hidden.",
+      "limitations": [
+        "Function, present-day arrangement and actual dimensions not measured.",
+        "Only central upper facade, real lower floors and wings still incomplete; no final aesthetic pass or master merge."
+      ]
     }
   }
 }
