@@ -24,15 +24,20 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B335163146.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
-        "evidence_and_position": "pending",
+        "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "现有校方体育场馆照片可确认室内木色地面与蓝座位，但尚未证实新体育馆外部屋顶和入口现状；不可直接套用室内或网球场背景照片。",
+      "photo_needs": [
+        "外门入口斜拍，尽量同时包含屋顶边缘和台阶",
+        "从另一端拍摄屋顶轮廓、外立面和入口关系；使用公共区域照片即可"
+      ]
     },
     {
       "id": "B335163185",
@@ -49,7 +54,15 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "12.29 独立三跨三层样件，保留原 GIS 临池边坐标：连续梁柱、真实窗洞及矿物 PBR、板缝、实体栏杆连接。模型重开与72个玻璃窗洞光线检测通过；不含实地测绘尺寸或整栋审核，尚未合入。需要同学补拍临池立面正面、侧面、楼层近距与窗框实际尺寸。"
+      "review_note": "12.29 独立三跨三层样件，保留原 GIS 临池边坐标：连续梁柱、真实窗洞及矿物 PBR、板缝、实体栏杆连接。模型重开与72个玻璃窗洞光线检测通过；不含实地测绘尺寸或整栋审核，尚未合入。需要同学补拍临池立面正面、侧面、楼层近距与窗框实际尺寸。",
+      "current_evidence_caution": {
+        "source": "https://gsnfu.njfu.edu.cn/DFS/file/2025/04/07/20250407171502390mzi9ac.pdf#page=2",
+        "detail": "2025-04-04至05-10学校公告计划换玻璃、外机支架及空调安装，不能据旧照推断改造完成或具体哪一侧。",
+        "photo_needs": [
+          "2025改造后能辨别方向的公开外立面实拍",
+          "玻璃、窗框、外机及支架（仅公众可见外观）"
+        ]
+      }
     },
     {
       "id": "B339297728",
@@ -66,7 +79,15 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "2026-12-29 教学主楼独立 R5，R3 原始参考的两个几何件与冻结 v0.2.2 顶点/面逐项一致；地图边20长52.528m。真实正面与航拍照片观察中央屋顶房体、厚压顶、实体下凹窗格。利用旧6.3审查估计屋顶位置，重建924片独立8mm玻璃（三段立面），实体框、密封、深1.3m试验内腔、窗台；真实CC0混凝土扫描三张4K及HDR，实拍深灰屋面另材质。实际新旧10张16位PNG复核SHA，重开188/188首击真实玻璃，屋顶9/9原屋面支撑抽样，新几何零面积/退化UV均0；45301候选基面。窗口、中央屋顶房体和覆面细节未实测；未重建翼楼仍是源代理，实际立面光泽、内窗、入口、朝向与后面待现场证实。不是整栋审美通过，不合并或公开候选。"
+      "review_note": "2026-12-29 教学主楼独立 R5，R3 原始参考的两个几何件与冻结 v0.2.2 顶点/面逐项一致；地图边20长52.528m。真实正面与航拍照片观察中央屋顶房体、厚压顶、实体下凹窗格。利用旧6.3审查估计屋顶位置，重建924片独立8mm玻璃（三段立面），实体框、密封、深1.3m试验内腔、窗台；真实CC0混凝土扫描三张4K及HDR，实拍深灰屋面另材质。实际新旧10张16位PNG复核SHA，重开188/188首击真实玻璃，屋顶9/9原屋面支撑抽样，新几何零面积/退化UV均0；45301候选基面。窗口、中央屋顶房体和覆面细节未实测；未重建翼楼仍是源代理，实际立面光泽、内窗、入口、朝向与后面待现场证实。不是整栋审美通过，不合并或公开候选。",
+      "current_evidence_caution": {
+        "source": "https://gsnfu.njfu.edu.cn/DFS/file/2025/04/07/20250407171502390mzi9ac.pdf#page=2",
+        "detail": "2025-04-04至05-10学校公告计划主楼安装外机支架、管线及空调，不能从公告推定施工完成或安装位置。",
+        "photo_needs": [
+          "2025改造后能辨别方向的公开外立面实拍",
+          "玻璃、窗框、外机及支架（仅公众可见外观）"
+        ]
+      }
     },
     {
       "id": "B339298081",
@@ -108,15 +129,22 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B624598673.json",
-      "status": "pending",
+      "status": "candidate",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.new_library_A_facade_r4",
+      "review_note": "2026-12-30 独立主立面 R4 已建模与重开复验，未合入；34.9m 为整馆文献最高高度，不等于A馆各处实测。仅主立面试件，地理朝向、实际窗格、侧立面、屋顶和入口标识待核。不要把局部候选当成整体通过。",
+      "photo_needs": [
+        "同一位置正面全高照片，含地面及屋顶边缘",
+        "入口正斜视、LIBRARY字标与幕墙分格",
+        "A/B连通处及侧面，标注拍摄方向与日期"
+      ]
     },
     {
       "id": "B624598675",
@@ -124,15 +152,22 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B624598675.json",
-      "status": "pending",
+      "status": "candidate",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.new_library_B_facade_r2",
+      "review_note": "2026-12-30 独立主立面 R2 已建模与重开复验，未合入；21.5m仅试验，非B馆实测高度。三条连续窗带和暗灰入口已建局部，真实玻璃、侧面、地面高差及入口位置待补证。",
+      "photo_needs": [
+        "从两端拍摄B馆完整外立面并纳入A/B关系",
+        "B馆入口、竖窗与门廊近景，标注拍摄朝向",
+        "屋顶栏杆、侧面和地面坡度"
+      ]
     },
     {
       "id": "L1273296484",
@@ -2536,6 +2571,41 @@
       ],
       "candidate_sha256": "6deb0a1e95e0b6c6fa71e2decfc681a6abec48f994df9373389a141050d923dd",
       "remaining": "Historical photos and GIS locate pond beside Teaching Building 5, not surveyed pavilion location, footprint, height, roof member count, current condition, joinery or actual materials. Independent origin-local specimen, no map placement, no merge or aesthetic pass."
+    },
+    "photo_only_needs_20261230": {
+      "date": "2026-12-30",
+      "status": "awaiting_evidence",
+      "note": "只拍照即可贡献，非重复建模任务。提交日期、镜头朝向、任务ID与本人许可；不拍私密区域，不展示可识别人脸或车牌。",
+      "targets": [
+        {
+          "id": "B335163146",
+          "name": "新体育馆",
+          "needs": [
+            "外门入口斜拍，尽量同时包含屋顶边缘和台阶",
+            "从另一端拍摄屋顶轮廓、外立面和入口关系；使用公共区域照片即可"
+          ],
+          "reference": "https://tyb.njfu.edu.cn/tyzx/cgjs/20180921/i11219.html"
+        },
+        {
+          "id": "OSM383999627",
+          "name": "网球场",
+          "review_ref": "latest_review.tennis_383999627_r3",
+          "needs": [
+            "从球场两端拍摄全貌，能分辨实际场片数量及相邻围栏。",
+            "拍摄网柱、地面材料和出入口，注明日期及方向。"
+          ],
+          "reference": "https://tyb.njfu.edu.cn/tyzx/cgjs/20180921/i11217.html"
+        },
+        {
+          "id": "OSM384126647",
+          "name": "西潭临水木亭",
+          "review_ref": "latest_review.xitan_pavilion_r3",
+          "needs": [
+            "西潭周围能辨识建筑方向的现状远景",
+            "木亭是否仍存在，以及屋顶、栏杆、桥墩与岸线近照"
+          ]
+        }
+      ]
     }
   }
 }
