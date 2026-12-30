@@ -2185,6 +2185,42 @@
         "Physical glass thickness is model value, not surveyed; true reflections and actual room interior still unresolved",
         "Inferred weathering, stone panel joints and real color require field verification; no final aesthetic pass or merge"
       ]
+    },
+    "old_library_r15": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "revision": "R15",
+      "verified": {
+        "R14_meshes_unchanged": 132,
+        "new_meshes": 2,
+        "physical_stone_panels": 80,
+        "panel_center_ray_hits": 80,
+        "gap_backing_ray_hits": 76,
+        "sash_lips": 18,
+        "sash_hits": 18,
+        "glass_first_hits": 198,
+        "glass_expected": 198,
+        "new_evaluated_faces": 5292,
+        "nonmanifold_edges": 0,
+        "zero_area_faces": 0,
+        "packed_images": 6,
+        "external_missing": 0,
+        "model_course_m": 0.52,
+        "model_gap_m_range": [
+          0.0099993,
+          0.0100002
+        ],
+        "model_relief_m_range": [
+          0.0260012,
+          0.026016
+        ]
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:NFU_old_library.png (TAMAAAA, 2016, CC BY-SA 4.0)",
+      "notes": "Same-light, same-camera A/B. Thin physical cladding on four existing piers and real sash lips. Historical photo verifies visual concept, not site dimensions.",
+      "limitations": [
+        "Current field joint count/width/depth, sash arrangement, sign and reflective glazing not verified.",
+        "Independent candidate only; no aesthetic signoff or master merge."
+      ]
     }
   }
 }
