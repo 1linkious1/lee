@@ -2423,6 +2423,56 @@
       "official_2025_guide": "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5",
       "confirmed": "Official directory places A section on levels 1–7, B section on levels 1–5; both source shells have the same generic 10.64 m height. Guides identify A entrance grey stone joints, two narrow vertical windows, glazing grids, turquoise LIBRARY lettering; B dark stone entrance and mature tree approach.",
       "restriction": "Official photographs authenticate different entrance appearances, not surveyed wall widths, height, orientation or full elevations. Reconstruct separately, obtain exterior/full-height reference and GIS facing; do not invent. Local computer disconnected before model creation; no new candidate or merge."
+    },
+    "new_library_A_facade_r4": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_not_merged",
+      "gis_id": 624598673,
+      "published_height_m": 34.9,
+      "source_height_m": 10.64,
+      "published_height_source": "https://doi.org/10.3390/ijgi11020110",
+      "design_team_reference": "https://www.nju.edu.cn/info/3201/112241.htm",
+      "official_guide": "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5",
+      "trial_edge_width_m": 57.61605,
+      "visible_rows": [
+        39,
+        39,
+        39,
+        40,
+        39
+      ],
+      "tile_center_rays": 1219,
+      "seam_rays": 1025,
+      "fin_contact_rays": 196,
+      "glass_center_rays": 444,
+      "visible_glass_center_rays": 438,
+      "column_occluded": 6,
+      "glass_measured_m": [
+        0.0139835,
+        0.0140162
+      ],
+      "uncalibrated_rgb": {
+        "photo": [
+          138,
+          137,
+          127
+        ],
+        "r3": [
+          45,
+          51,
+          53
+        ],
+        "r4": [
+          129,
+          130,
+          124
+        ]
+      },
+      "prior_meshes_preserved": 16,
+      "original_frozen_objects_preserved": 2,
+      "packed_images": 6,
+      "candidate_sha256": "b2595ef318e6d5cf5b30bc748b1709823d2a4ec86366b7d50e430e7d240e9c22",
+      "remaining": "Full main elevation specimen only, orientation/real widths/depths not surveyed; glass reflections, finer current vestibule grid and LIBRARY sign location, entire other sides, roof and B wing pending. No actual interior modeled or approved aesthetic pass."
     }
   }
 }
