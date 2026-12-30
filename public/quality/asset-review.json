@@ -2364,6 +2364,25 @@
         "Flower bed's old proxy flowers remain; separate geometry study needed.",
         "No final aesthetic pass, private candidate not merged."
       ]
+    },
+    "west_gate_flowerbed_r3": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_not_merged",
+      "reference": "https://waiyuan.njfu.edu.cn/DFS/file/2025/12/12/20251212162713376ppskqy.jpg",
+      "observed": "Dense low bedding flowers with mixed red/magenta/yellow/orange tones; old model sparse flat petals.",
+      "iterations": "R1 reduced bloom size; R2 increased density; R3 grounded leaves and adjusted edge coverage.",
+      "plant_units": 9410,
+      "flowers": 7486,
+      "flower_diameter_m": [
+        0.036,
+        0.066
+      ],
+      "leaf_root_rays_passed": 51671,
+      "flower_stem_root_rays_passed": 7486,
+      "original_meshes_preserved": 11,
+      "packed_images": 9,
+      "remaining": "Species, dimensions, season and visual review not independently verified. Existing lamp and near-view edge still need rebuild. No merge.",
+      "candidate_sha256": "cc6733e71296c2bb392d578369c829ba01603a9e1e643bd605e1ced48272cdaf"
     }
   }
 }
