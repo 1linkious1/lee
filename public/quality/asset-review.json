@@ -2078,6 +2078,70 @@
         "relative source mesh elevations, not actual water or bridge safety",
         "not merged"
       ]
+    },
+    "old_library_r6_receipt": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "verified": {
+        "prior_meshes": 89,
+        "unchanged_meshes": 89,
+        "added_meshes": 41,
+        "added_evaluated_faces": 11361,
+        "zero_area_faces": 0,
+        "nonmanifold_edges": 0,
+        "packed_images": 6
+      },
+      "limitation": "圆头屋脊及分节脊瓦试样；实测尺寸、接合和完整正侧背尚未确认；不合并。"
+    },
+    "old_library_r9": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "revision": "R9",
+      "verified": {
+        "prior_r6_meshes": 130,
+        "unchanged_meshes": 130,
+        "independent_tile_shells": 1463,
+        "added_evaluated_faces": 40964,
+        "base_surface_samples": 21945,
+        "base_misses": 0,
+        "max_base_depth_error_m": 0.0000024262,
+        "zero_area_faces": 0,
+        "nonmanifold_edges": 0,
+        "packed_images": 6
+      },
+      "revisions": "R7断续搭接，R8连续基层但仍呈大板，R9缩小瓦片并错缝、微弧；同机位光照样本。",
+      "limitations": [
+        "仅实拍支持的中央坡面局部试样，瓦片实际尺度与整屋面边界未确认",
+        "局部收口、墙窗材质仍显人工；不合并，不公开未授权模型"
+      ]
+    },
+    "vegetation_field_evidence": {
+      "date": "2026-12-30",
+      "status": "evidence_pending",
+      "tasks": [
+        "X_TREE",
+        "L1273296484",
+        "X_SHRUB"
+      ],
+      "sources": [
+        {
+          "url": "https://www.njfu.edu.cn/nlxw/20220831/i256443.html",
+          "note": "校园植物手册402种、56分区；地球仪具体分区尚未获取。"
+        },
+        {
+          "url": "https://houqin.njfu.edu.cn/2026/1210/c711a253959/page.htm",
+          "note": "2026校方铭牌复核；目标树是否挂牌未知。"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10853255/",
+          "note": "2022西门主轴样地植被分布图与种类表；样地地图匹配前不能套用地球仪物种。"
+        },
+        {
+          "url": "https://www.njfu.edu.cn/xydt/20250530/i340325.html",
+          "note": "2025西门与四大院地被补植，需更新现场证据。"
+        }
+      ],
+      "photo_request": "同株地标全景与铭牌/二维码、枝叶树皮近照、日期和方向。乔灌草个体、比例、颜色待核，不改验收状态。"
     }
   }
 }
