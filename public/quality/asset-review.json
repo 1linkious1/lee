@@ -2401,6 +2401,28 @@
       "remaining": "Actual court count, layout, orientation, fence configuration and measured surface material require site verification. Close wear and aesthetic review still pending.",
       "cc0_grain_analogue": "https://polyhaven.com/a/clean_asphalt",
       "candidate_sha256": "79df891dd8a3e5059eb623964952a2f15eb31aba1a97c36e9af18d0da524fa4c"
+    },
+    "new_library_A_B_source_20261230": {
+      "date": "2026-12-30",
+      "status": "changes_needed_evidence_only",
+      "source_gis_ids": [
+        624598673,
+        624598675
+      ],
+      "source_model_a": {
+        "shell_height_m": 10.640000343322754,
+        "base_faces": 8,
+        "glazing_faces": 198
+      },
+      "source_model_b": {
+        "shell_height_m": 10.640000343322754,
+        "base_faces": 8,
+        "glazing_faces": 222
+      },
+      "official_floor_layout": "https://lib.njfu.edu.cn/c3170/20191225/i124010.html",
+      "official_2025_guide": "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5",
+      "confirmed": "Official directory places A section on levels 1–7, B section on levels 1–5; both source shells have the same generic 10.64 m height. Guides identify A entrance grey stone joints, two narrow vertical windows, glazing grids, turquoise LIBRARY lettering; B dark stone entrance and mature tree approach.",
+      "restriction": "Official photographs authenticate different entrance appearances, not surveyed wall widths, height, orientation or full elevations. Reconstruct separately, obtain exterior/full-height reference and GIS facing; do not invent. Local computer disconnected before model creation; no new candidate or merge."
     }
   }
 }
