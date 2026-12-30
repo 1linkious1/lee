@@ -2142,6 +2142,49 @@
         }
       ],
       "photo_request": "同株地标全景与铭牌/二维码、枝叶树皮近照、日期和方向。乔灌草个体、比例、颜色待核，不改验收状态。"
+    },
+    "old_library_r14": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "revision": "R14",
+      "verified": {
+        "R9_meshes": 132,
+        "unchanged_world_vertices_topology_material_indices": 132,
+        "new_meshes": 0,
+        "changed_object_slot_assignments": 3,
+        "central_glass_component_count": 198,
+        "central_glass_first_hits": 198,
+        "physical_thickness_model_m": [
+          0.0130094,
+          0.0130175
+        ],
+        "transmission": 1,
+        "ior": 1.52,
+        "packed_images": 6,
+        "external_missing": 0
+      },
+      "iterations": {
+        "R10": "Replace partially diffuse glazing with fully transmissive material, original panes kept",
+        "R11": "Rejected high-poly tree reflection trial: same-light RGB differences mean 0.218 and 0.200 / 255, no practical benefit",
+        "R12": "Texture tonal thresholds inadvertently sRGB, flattening variation",
+        "R13": "Corrected to linear [0.10385,0.13752]; heavy mottling rejected",
+        "R14": "Dual-scale packed scan projected physically, reduced contrast, subtle runoff at nine modeled sill bounds, muted burgundy timber; same camera/light"
+      },
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/File:NFU_old_library.png",
+        "author": "TAMAAAA",
+        "date": "2016-05-09",
+        "license": "CC BY-SA 4.0",
+        "size": [
+          2028,
+          1352
+        ],
+        "observations": "Visible stone panel joints, burgundy-painted window framing and blue reflections; direct sun and occlusion. Historical reference not current measurement."
+      },
+      "limitations": [
+        "Physical glass thickness is model value, not surveyed; true reflections and actual room interior still unresolved",
+        "Inferred weathering, stone panel joints and real color require field verification; no final aesthetic pass or merge"
+      ]
     }
   }
 }
