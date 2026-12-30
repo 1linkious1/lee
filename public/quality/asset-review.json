@@ -2383,6 +2383,24 @@
       "packed_images": 9,
       "remaining": "Species, dimensions, season and visual review not independently verified. Existing lamp and near-view edge still need rebuild. No merge.",
       "candidate_sha256": "cc6733e71296c2bb392d578369c829ba01603a9e1e643bd605e1ced48272cdaf"
+    },
+    "tennis_383999627_r3": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_not_merged",
+      "reference": "https://tyb.njfu.edu.cn/tyzx/cgjs/20180921/i11217.html",
+      "image_reference": "https://tyb.njfu.edu.cn/DFS/file/2024/10/29/202410291503111243dpizz.jpg",
+      "rules": "https://www.itftennis.com/media/7221/2025-rules-of-tennis-english.pdf",
+      "source_geometry": "One green single-face polygon 383999627, unchanged.",
+      "trial_court": "Single court in central polygon test arrangement, 23.77 × 10.97 m ruled dimensions.",
+      "pad_contact_passed": 578,
+      "line_rays_passed": 108,
+      "net_open_cells_passed": 92,
+      "net_cord_hits_passed": 92,
+      "post_sleeves": 2,
+      "net_center_m": 0.914,
+      "remaining": "Actual court count, layout, orientation, fence configuration and measured surface material require site verification. Close wear and aesthetic review still pending.",
+      "cc0_grain_analogue": "https://polyhaven.com/a/clean_asphalt",
+      "candidate_sha256": "79df891dd8a3e5059eb623964952a2f15eb31aba1a97c36e9af18d0da524fa4c"
     }
   }
 }
