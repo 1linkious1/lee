@@ -2221,6 +2221,55 @@
         "Current field joint count/width/depth, sash arrangement, sign and reflective glazing not verified.",
         "Independent candidate only; no aesthetic signoff or master merge."
       ]
+    },
+    "teach5_slit_r2": {
+      "date": "2026-12-30",
+      "task": "B335163185",
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "source_gis_edge": 1,
+      "source_crop_model_m": {
+        "x": [
+          10.8,
+          31.1
+        ],
+        "z": [
+          4.3,
+          15.95
+        ]
+      },
+      "verified": {
+        "old_overlay_dark_boxes": 18,
+        "old_source_solid_wall_center_hits": 18,
+        "old_overlapping_pairs": 6,
+        "overlap_x_m": 1.4130077,
+        "new_apertures": 12,
+        "actual_opening_rays": 324,
+        "solid_edge_rays": 48,
+        "floor_seam_rays": 18,
+        "backing_depth_model_m": [
+          0.4599931,
+          0.4600067
+        ],
+        "floor_seam_recess_model_m": [
+          0.0119977,
+          0.0120134
+        ],
+        "new_visible_eval_faces": 1968,
+        "nonmanifold_edges": 0,
+        "degenerate_faces": 0,
+        "packed_images": 13,
+        "original_R5_unchanged": true,
+        "original_base_unchanged": true
+      },
+      "source_photos": [
+        "https://www.njfu.edu.cn/uploads/image/20121211/20121211160437_26308.jpg",
+        "https://www.njfu.edu.cn/uploads/image/20121211/20121211160617_32481.jpg"
+      ],
+      "notes": "Frozen source exact clipped geometry reveals protruding black bars, overlap, solid wall backing. Two groups of genuine double slots with separate recessed backing, exact source seam elevations, real scan physical UV and subtle weathering trial; same camera/light. No photo redistribution.",
+      "limitations": [
+        "Photo is historical; exact photographed wall correspondence to GIS edge1, dimensions and interior construction unverified.",
+        "Individual specimen, no final aesthetic approval or master merge."
+      ]
     }
   }
 }
