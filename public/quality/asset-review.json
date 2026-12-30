@@ -2314,6 +2314,56 @@
         "Function, present-day arrangement and actual dimensions not measured.",
         "Only central upper facade, real lower floors and wings still incomplete; no final aesthetic pass or master merge."
       ]
+    },
+    "west_gate_island_r2": {
+      "date": "2026-12-30",
+      "task": "P_GATE",
+      "status": "independent_candidate_technical_recheck_passed_aesthetic_pending",
+      "verified": {
+        "original_ring_faces": 97,
+        "original_ground_air_gap_model_m": 0.01700026,
+        "source_center_model_m": [
+          -282.605896,
+          -74.924812
+        ],
+        "source_radius_model_m": 3.590064,
+        "ground_model_z": 0.247,
+        "curb_blocks": 48,
+        "coping_slabs": 24,
+        "ground_contact_hits": 144,
+        "ground_contact_penetration_m": [
+          0.00599998,
+          0.00600073
+        ],
+        "coping_support_hits": 72,
+        "coping_support_gap_m": [
+          -3.58e-7,
+          1.49e-7
+        ],
+        "base_gap_hits": 48,
+        "cap_gap_hits": 24,
+        "base_mortar_recess_m": [
+          0.0179927,
+          0.0184769
+        ],
+        "cap_mortar_recess_m": [
+          0.0120282,
+          0.0124726
+        ],
+        "new_evaluated_stone_and_mortar_faces": 12632,
+        "nonmanifold_edges": 0,
+        "degenerate_faces": 0,
+        "original_objects_preserved": 8,
+        "packed_images": 9,
+        "missing_external_images": 0
+      },
+      "reference": "https://waiyuan.njfu.edu.cn/is/; existing private gate photo. Real scan CC0 https://polyhaven.com/a/granite_tile_03",
+      "note": "R1 radial ray missed at duplicate ring seam; R2 closed continuous cyclic mortar backing, source-ground contact and source center preserved. Same-light A/B.",
+      "limitations": [
+        "Stone block count and profile approximate photo-supported trial, not measured.",
+        "Flower bed's old proxy flowers remain; separate geometry study needed.",
+        "No final aesthetic pass, private candidate not merged."
+      ]
     }
   }
 }
