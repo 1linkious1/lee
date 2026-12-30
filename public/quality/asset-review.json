@@ -2504,6 +2504,38 @@
       "packed_images": 6,
       "candidate_sha256": "952d9dd909c969fcd3e1a5856452c600540caaf61f9d700ccf2e23013265004e",
       "remaining": "One independent elevation test only; exact B height, entrance alignment, dimensions and geographic orientation remain unsurveyed. Glass reflection is still too uniform; genuine terrain, sign, other elevations, roof and aesthetic review needed. No merge."
+    },
+    "xitan_pavilion_r3": {
+      "date": "2026-12-30",
+      "status": "independent_candidate_not_merged",
+      "pond_gis_id": 384126647,
+      "adjacent_teaching5_gis_id": 335163185,
+      "source_named_pond_faces": 1,
+      "source_pond_unchanged": true,
+      "official_historical_photo_wide": "https://www.njfu.edu.cn/uploads/image/20121211/20121211160617_32481.jpg",
+      "official_historical_photo_detail": "https://www.njfu.edu.cn/uploads/image/20130407/20130407151020_54184.jpg",
+      "location_corroboration": "https://pdf.hanspub.org/design20230400000_64187755.pdf#page=6",
+      "observed": "Open hipped timber roof, dark timber posts, fine lattice and adjacent X-braced handrail; placement and current state not measured.",
+      "deck_boards": 59,
+      "deck_support_rays_R1": 68,
+      "deck_support_rays_R3": 118,
+      "deck_gap_rays": 57,
+      "roof_open_gap_rays": 14,
+      "roof_corner_samples": 28,
+      "post_base_hits": 4,
+      "pier_base_hits": 8,
+      "pier_bearing_hits": 8,
+      "girder_joist_hits": 10,
+      "R2_degenerate_bevel_faces": 40,
+      "R3_degenerate_faces": 0,
+      "R3_nonmanifold_edges": 0,
+      "packed_images": 6,
+      "cc0_materials": [
+        "https://polyhaven.com/a/fine_grained_wood",
+        "https://polyhaven.com/a/granite_tile_03"
+      ],
+      "candidate_sha256": "6deb0a1e95e0b6c6fa71e2decfc681a6abec48f994df9373389a141050d923dd",
+      "remaining": "Historical photos and GIS locate pond beside Teaching Building 5, not surveyed pavilion location, footprint, height, roof member count, current condition, joinery or actual materials. Independent origin-local specimen, no map placement, no merge or aesthetic pass."
     }
   }
 }
