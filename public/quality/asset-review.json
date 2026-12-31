@@ -33,11 +33,12 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": "现有校方体育场馆照片可确认室内木色地面与蓝座位，但尚未证实新体育馆外部屋顶和入口现状；不可直接套用室内或网球场背景照片。",
+      "review_note": "已核对校方2025航拍、2012高角度历史照和2025校方活动入口照。可辨实际起伏屋檐、深挑檐、面向跑道的浅墙及重复蓝玻璃窗格、宽大入口幕墙、柱、台阶与平台；具体轴向及实测尺寸仍待核。暂未重建或合并。",
       "photo_needs": [
-        "外门入口斜拍，尽量同时包含屋顶边缘和台阶",
-        "从另一端拍摄屋顶轮廓、外立面和入口关系；使用公共区域照片即可"
-      ]
+        "从屋檐端部垂直长边方向拍摄完整起伏屋面轮廓",
+        "入口无人员遮挡的宽幅斜照，同时拍清台阶与广场接触、柱及玻璃分格；公共区域即可"
+      ],
+      "review_ref": "latest_review.gym_B335163146_exterior_evidence_20261231"
     },
     {
       "id": "B335163185",
@@ -2581,10 +2582,11 @@
           "id": "B335163146",
           "name": "新体育馆",
           "needs": [
-            "外门入口斜拍，尽量同时包含屋顶边缘和台阶",
-            "从另一端拍摄屋顶轮廓、外立面和入口关系；使用公共区域照片即可"
+            "从屋檐端部垂直长边方向拍摄完整起伏屋面轮廓",
+            "入口无人员遮挡的宽幅斜照，同时拍清台阶与广场接触、柱及玻璃分格；公共区域即可"
           ],
-          "reference": "https://tyb.njfu.edu.cn/tyzx/cgjs/20180921/i11219.html"
+          "reference": "https://tyb.njfu.edu.cn/DFS/file/2025/09/01/20250901145716262nwzp37.jpg?iid=113748",
+          "review_ref": "latest_review.gym_B335163146_exterior_evidence_20261231"
         },
         {
           "id": "OSM383999627",
@@ -2605,6 +2607,27 @@
             "木亭是否仍存在，以及屋顶、栏杆、桥墩与岸线近照"
           ]
         }
+      ]
+    },
+    "gym_B335163146_exterior_evidence_20261231": {
+      "date": "2026-12-31",
+      "status": "awaiting_evidence",
+      "gis_id": 335163146,
+      "sources": {
+        "official_aerial": "https://tyb.njfu.edu.cn/DFS/file/2025/09/01/20250901145716262nwzp37.jpg?iid=113748",
+        "historical_elevated": "https://cdn1.kybimg.com/docs/jpg/07/1206c86cadf2de26.jpg",
+        "official_ground_event": "https://youth.njfu.edu.cn/2025/1212/c200a67281/page.htm",
+        "official_ground_image": "https://youth.njfu.edu.cn/_upload/article/images/76/a2/7a4e44d7421ea43e3a42723f333b/231db212-e8d5-4444-b9ff-bcd09234729d.png"
+      },
+      "observed": [
+        "School aerial: asymmetric sweeping roof with rise and dip, deep overhang, repeating pale wall/blue glass bays on track-facing side.",
+        "Historic elevated photo: large glazed end/entrance face with columns, stairs and landing.",
+        "2025 official event at XinZhuang new gym entrance: pale panel grid, reflective glass and stair parapet in the background."
+      ],
+      "limitations": "Exact roof profile dimensions, orientation, stair-to-plaza connection, full facade and current finishes not measured; no reuse or redistribution of photographs without permission. Frozen asset review/candidate rebuild pending; no aesthetic approval or merge.",
+      "photo_needs": [
+        "从屋檐端部垂直长边方向拍摄完整起伏屋面轮廓",
+        "入口无人员遮挡的宽幅斜照，同时拍清台阶与广场接触、柱及玻璃分格；公共区域即可"
       ]
     }
   }
