@@ -162,8 +162,8 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_ref": "latest_review.new_library_B_facade_r2",
-      "review_note": "2026-12-30 独立主立面 R2 已建模与重开复验，未合入；21.5m仅试验，非B馆实测高度。三条连续窗带和暗灰入口已建局部，真实玻璃、侧面、地面高差及入口位置待补证。",
+      "review_ref": "latest_review.library_B_R4_independent_receipt",
+      "review_note": "本机R4已独立重开：11个R2和29个R3原网格保留，227玻璃及470石板通过实际射线，补B馆字标与通用环境反射试验；真实高度、朝向、侧面及入口位置未核，未合并。",
       "photo_needs": [
         "从两端拍摄B馆完整外立面并纳入A/B关系",
         "B馆入口、竖窗与门廊近景，标注拍摄朝向",
@@ -1365,15 +1365,21 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126662.json",
-      "status": "pending",
+      "status": "candidate",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.old_track_384126662_r2",
+      "review_note": "实际老操场红跑道与绿色草地航拍支持；R2按源指示草地轮廓做6道试验，5390标线、3850底部支承与1200草根通过，非实测道数、尺寸或整场；未合并。",
+      "photo_needs": [
+        "现场两端全貌以辨道数及真实曲线",
+        "起终点和标线、排水及场地边缘近照"
+      ]
     },
     {
       "id": "B625887626",
@@ -2629,6 +2635,126 @@
         "从屋檐端部垂直长边方向拍摄完整起伏屋面轮廓",
         "入口无人员遮挡的宽幅斜照，同时拍清台阶与广场接触、柱及玻璃分格；公共区域即可"
       ]
+    },
+    "library_B_R4_independent_receipt": {
+      "date": "2026-12-31",
+      "status": "independent_candidate_not_merged",
+      "gis_id": 624598675,
+      "candidate_sha256": "529dd84689376e25c6adf60cde04c9060eca8fca540eea9c50b8e83be0581ec0",
+      "prior_R2_meshes_preserved": 11,
+      "prior_R3_meshes_preserved": 29,
+      "glass_lower_rays": 30,
+      "glass_upper_rays": 197,
+      "actual_glass_mm": [
+        13.99755,
+        14.01234
+      ],
+      "stone_rays": 470,
+      "lower_glass_obstructed": 0,
+      "packed_images": 7,
+      "review": "Aligned base stone and entrance lettering/recess geometry, improved reflection and transmission with generic CC0 environment. Actual site reflection, B height, orientation, complete elevations, current door grid and real dimensions pending. No merge.",
+      "reference": "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5"
+    },
+    "xitan_R4_independent_receipt": {
+      "date": "2026-12-31",
+      "status": "independent_candidate_not_merged",
+      "gis_id": 384126647,
+      "candidate_sha256": "660e9f4e4d99e444be9b7218566485207bb6a8141613229563da18bccc8d07e0",
+      "prior_R3_meshes_preserved": 13,
+      "joint_samples": 484,
+      "half_depth_mm": [
+        37.4999,
+        37.5001
+      ],
+      "full_depth_mm": 75,
+      "contact_signed_mm": [
+        -0.00012,
+        0.00006
+      ],
+      "packed_images": 6,
+      "degenerate": 0,
+      "nonmanifold": 0,
+      "remaining": "Half-lap geometry trial, actual historical joint construction not verified; position, current condition and aesthetics pending. No merge."
+    },
+    "globe_conifer_R7_and_LOD1_independent_receipt": {
+      "date": "2026-12-31",
+      "status": "independent_candidate_not_merged",
+      "candidate_sha256": "f7311a0bc5e417988fec4837ba393ed720f7b920d9d6215c489e78354091e9ac",
+      "LOD1_sha256": "a145d0e9eece95eb59accbec3b1a5092a70a11d1d1fed3e87a808b0c9733c308",
+      "R6_max_needle_mm": 710.585,
+      "R7_max_needle_mm": 105.019,
+      "R6_over_150mm": 256,
+      "R7_over_150mm": 0,
+      "physical_needle_root_samples": 2048,
+      "max_sampled_root_distance_mm": 5.718,
+      "frond_root_samples": 39155,
+      "max_frond_root_distance_mm": 0.016408,
+      "visible_faces_R7": 2830095,
+      "visible_faces_LOD1": 423327,
+      "visible_triangles_R7": 3294082,
+      "visible_triangles_LOD1": 887314,
+      "LOD_faces_reduction_pct": 85.04,
+      "LOD_triangles_reduction_pct": 73.06,
+      "anchor": [
+        74,
+        23,
+        0.149003
+      ],
+      "original_source_meshes_preserved": 2,
+      "LOD_preserved_R7_meshes": 4,
+      "remaining": "Actual species, precise tree location, height, forest context and campus scene LOD transition/performance unverified. No aesthetic pass or merge."
+    },
+    "teach1_globe_spatial_reaudit_20261231": {
+      "date": "2026-12-31",
+      "status": "awaiting_evidence",
+      "gis_id": 339297725,
+      "tag": "amenity=college",
+      "roof_samples": 12278,
+      "inside_college_zone": 2853,
+      "overlap_pct": 23.2367,
+      "source_roof_center": [
+        38,
+        -43
+      ],
+      "road_centerline_collision_count": 0,
+      "road_ids": [
+        763482824,
+        624602264,
+        1550233878,
+        339298382,
+        339298384
+      ],
+      "source_tree_anchor": [
+        74,
+        23,
+        0.149003
+      ],
+      "lawn_boundary_distance_m": 26.0223,
+      "interpretation": "College amenity zone is not a mapped building footprint. Tree lies outside globe lawn at rear planted verge. Neither result is sufficient to move the assets; request measured photos and footprint confirmation."
+    },
+    "old_track_384126662_r2": {
+      "date": "2026-12-31",
+      "status": "independent_candidate_not_merged",
+      "gis_id": 384126662,
+      "reference": "https://tyb.njfu.edu.cn/DFS/file/2025/09/01/20250901145716262nwzp37.jpg?iid=113748",
+      "world_athletics_dimensions": "https://worldathletics.org/download/download?filename=df5b2373-0019-4fab-9c1a-e8409ee99bef.pdf#page=104",
+      "source_objects_preserved": 2,
+      "candidate_sha256": "854a71cf1cccdb0b68aca6e2a4b650145a8bca96154ccc7dc6cf9f0cff6cd8fd",
+      "trial_lanes": 6,
+      "lane_width_m": [
+        1.2199813,
+        1.2200362
+      ],
+      "line_width_m": [
+        0.0499654,
+        0.0500341
+      ],
+      "line_rays": 5390,
+      "ground_rays": 3850,
+      "grass_root_samples": 1200,
+      "grass_blades": 26430,
+      "source_area_rays": 50820,
+      "remaining": "Six lanes illustrative; source turf is indicative, not surveyed; actual layout, length, start/finish markings and drainage pending. Grey exterior unmodelled; no merge or final aesthetic approval."
     }
   }
 }
