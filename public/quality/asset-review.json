@@ -24,21 +24,21 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B335163146.json",
-      "status": "awaiting_evidence",
+      "status": "candidate",
       "checks": {
         "evidence_and_position": "awaiting_evidence",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "geometry_and_scale": "awaiting_evidence",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "已核对校方2025航拍、2012高角度历史照和2025校方活动入口照。可辨实际起伏屋檐、深挑檐、面向跑道的浅墙及重复蓝玻璃窗格、宽大入口幕墙、柱、台阶与平台；具体轴向及实测尺寸仍待核。暂未重建或合并。",
+      "review_note": "R2以2025航拍、历史全景与入口实拍重建屋面和双立面；真实重开冻结2网格、R1 77网格保留，165屋面、108可见玻璃、150石板及44凹缝。22.05m最高仅试验，方向/尺寸/地面/其他面仍未核，未合并。",
       "photo_needs": [
         "从屋檐端部垂直长边方向拍摄完整起伏屋面轮廓",
         "入口无人员遮挡的宽幅斜照，同时拍清台阶与广场接触、柱及玻璃分格；公共区域即可"
       ],
-      "review_ref": "latest_review.gym_B335163146_exterior_evidence_20261231"
+      "review_ref": "latest_review.gym_R2_independent_receipt"
     },
     {
       "id": "B335163185",
@@ -2758,14 +2758,14 @@
     },
     "bridge_parapet_R4_receipt_20261231": {
       "date": "2026-12-31",
-      "status": "candidate_receipt_pending_local_reopen",
+      "status": "receipt_completed_independent_reopen",
       "source": "https://www.njfu.edu.cn/uploads/image/20130407/20130407151232_74833.jpg",
       "zip_sha256": "e9a270f90b6f523b0875dce55d4c4de240ef1358d3c26b00f5035b1918286cec",
       "candidate_sha256": "01f962e34d295812b7ece3bae9f526cfbff6e16403a829ebd819636833a1f34c",
       "crc": "pass",
       "manifest_entries_verified": 17,
       "observed": "Historical photo supports alternating wide double-hole and narrow single-hole spans, central support feet, not measured geometry.",
-      "limitation": "Cloud Blender 4.3.2 cannot open saved 5.3.1 file; actual independent geometry reopen pending local PC. Collaborator QA has not been independently verified; no placement or approval."
+      "limitation": "Cloud compatibility issue resolved on local Blender 5.3.1. See latest independent reopen; no location/approval."
     },
     "pond_boardwalk_cloud_r2": {
       "date": "2026-12-31",
@@ -2787,6 +2787,79 @@
       "closed_mesh_nonmanifold": 0,
       "cc0_texture": "https://polyhaven.com/a/fine_grained_wood",
       "remaining": "Local-origin stand-alone specimen built and reopened in Blender 4.3.2. Historical photo current cloud download unavailable; prior visual evidence retained. Actual location, present condition, dimensions and supporting structure unknown; display supports are illustrative. Local verification and integration pending."
+    },
+    "bridge_parapet_R4_independent_reopen": {
+      "date": "2026-12-31",
+      "status": "independent_candidate_not_merged",
+      "candidate_sha256": "01f962e34d295812b7ece3bae9f526cfbff6e16403a829ebd819636833a1f34c",
+      "original_meshes_preserved": 79,
+      "new_meshes": 90,
+      "actual_through_aperture_rays": 400,
+      "apertures": 8,
+      "trial_clear_mm": [
+        171.99993,
+        172.00001
+      ],
+      "trial_plate_mm": [
+        105.00002,
+        105.00014
+      ],
+      "vertical_contact_rays": 212,
+      "horizontal_contact_rays": 40,
+      "max_contact_error_mm": 0.000358,
+      "packed_images": 2,
+      "degenerate": 0,
+      "nonmanifold": 0,
+      "remaining": "Local Blender 5.3.1 reopened; historic photograph supports varying wide and narrow bays. Exact bridge position, dimensions, present state and actual decorative details not surveyed. No merge."
+    },
+    "gym_R2_independent_receipt": {
+      "date": "2026-12-31",
+      "status": "independent_candidate_not_merged",
+      "gis_id": 335163146,
+      "sha256": "d69bc3f4581c14fc2d4ebeb46b407616f81bf1399ec2a3223052dd90976d9c7f",
+      "source_preserved": 2,
+      "R1_meshes_preserved": 77,
+      "gis_floor_corner_error_mm": 0,
+      "roof_samples": 165,
+      "trial_roof_height_range_m": [
+        15.80017,
+        22.04911
+      ],
+      "trial_roof_shell_mm": [
+        549.9001,
+        550.1003
+      ],
+      "corner_glass_panes": 12,
+      "corner_visible_glass_rays": 108,
+      "glass_mm": [
+        15.989,
+        16.0431
+      ],
+      "stone_panel_center_rays": 150,
+      "stone_seam_rays": 44,
+      "stone_seam_mm": [
+        15.99979,
+        16.00075
+      ],
+      "packed_images": 6,
+      "degenerate": 0,
+      "nonmanifold": 0,
+      "remaining": "Provisional roof and two elevations only; actual heights, orientation, specific window sizes, stair-to-plaza contact, other elevations and materials unmeasured. Blue glass and uniform pale wall still need real material check; no merge or aesthetic pass."
+    },
+    "pond_boardwalk_R2_local_reopen": {
+      "date": "2026-12-31",
+      "status": "independent_candidate_not_merged",
+      "sha256": "770ce9254cddd093777710334661ebb200dfc53a1c5cdb0ddb9fe01650a07501",
+      "R1_meshes_preserved": 8,
+      "deck_supports": 80,
+      "deck_gap_rays": 57,
+      "beam_contacts": 8,
+      "display_support_contacts": 8,
+      "cap_post_contacts": 8,
+      "rail_end_rays": 84,
+      "max_rail_gap_mm": 0.0001192,
+      "packed_images": 3,
+      "remaining": "Cloud specimen safely copied to local 5.3.1 and reopened. Unknown actual site and present condition, no integration."
     }
   }
 }
