@@ -2860,6 +2860,26 @@
       "max_rail_gap_mm": 0.0001192,
       "packed_images": 3,
       "remaining": "Cloud specimen safely copied to local 5.3.1 and reopened. Unknown actual site and present condition, no integration."
+    },
+    "langyue_permeable_paving_r2": {
+      "date": "2026-12-31",
+      "status": "independent_cloud_candidate_not_merged",
+      "reference": "https://houqin.njfu.edu.cn/2025/0530/c711a29366/page.htm",
+      "image_reference": "https://houqin.njfu.edu.cn/_upload/article/images/46/b1/c746fdac44f9a5f97ec5cf4742bb/7f56c26d-d69a-4b8d-9687-f21560d69c9f.png",
+      "observed": "二村朗月池小游园2025改造后图见弯道路面、淡红/灰/米黄色错缝矩形砖、近齐平草地边缘；与西潭不混同。",
+      "candidate_sha256": "b7369bdbac8a58be3e8f9d84125959511b849f6cb3a207fd1a8ef3dc121e2912",
+      "verified": {
+        "brick_centers": 156,
+        "bed_support_samples": 156,
+        "open_joint_samples": 146,
+        "top_normals_up": 156,
+        "closed_mesh_degenerate": 0,
+        "closed_mesh_nonmanifold": 0,
+        "packed_images": 3
+      },
+      "cc0_texture_analogue": "https://polyhaven.com/a/concrete_floor_02",
+      "iterations": "R1程序材质、路边高差过大；R2真实扫描材质、贴地与法线修正。",
+      "remaining": "独立原点试件，未确定GIS位置、真实尺寸、排布或渗透性能。草地是展示参照，近景纹理仍需审美调整；云端4.3.2重开通过，本机5.3.1尚未复验。没有合并或审美通过。"
     }
   }
 }
