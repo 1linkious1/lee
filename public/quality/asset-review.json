@@ -2755,6 +2755,38 @@
       "grass_blades": 26430,
       "source_area_rays": 50820,
       "remaining": "Six lanes illustrative; source turf is indicative, not surveyed; actual layout, length, start/finish markings and drainage pending. Grey exterior unmodelled; no merge or final aesthetic approval."
+    },
+    "bridge_parapet_R4_receipt_20261231": {
+      "date": "2026-12-31",
+      "status": "candidate_receipt_pending_local_reopen",
+      "source": "https://www.njfu.edu.cn/uploads/image/20130407/20130407151232_74833.jpg",
+      "zip_sha256": "e9a270f90b6f523b0875dce55d4c4de240ef1358d3c26b00f5035b1918286cec",
+      "candidate_sha256": "01f962e34d295812b7ece3bae9f526cfbff6e16403a829ebd819636833a1f34c",
+      "crc": "pass",
+      "manifest_entries_verified": 17,
+      "observed": "Historical photo supports alternating wide double-hole and narrow single-hole spans, central support feet, not measured geometry.",
+      "limitation": "Cloud Blender 4.3.2 cannot open saved 5.3.1 file; actual independent geometry reopen pending local PC. Collaborator QA has not been independently verified; no placement or approval."
+    },
+    "pond_boardwalk_cloud_r2": {
+      "date": "2026-12-31",
+      "status": "independent_cloud_candidate_not_merged",
+      "reference": "https://www.njfu.edu.cn/uploads/image/20130407/20130407145852_99728.jpg",
+      "observed": "Historical photo previously inspected: weathered transverse timber boards, U-shaped dark horizontal railing and warm timber handcap.",
+      "candidate_sha256": "770ce9254cddd093777710334661ebb200dfc53a1c5cdb0ddb9fe01650a07501",
+      "R1_meshes_preserved": 8,
+      "deck_boards": 20,
+      "deck_joist_rays": 80,
+      "open_gaps": 19,
+      "bearer_contacts": 8,
+      "display_support_contacts": 8,
+      "handrail_post_contacts": 8,
+      "horizontal_rail_end_contacts": 42,
+      "max_end_gap_mm": 0.00006,
+      "packed_images": 3,
+      "closed_mesh_degenerate": 0,
+      "closed_mesh_nonmanifold": 0,
+      "cc0_texture": "https://polyhaven.com/a/fine_grained_wood",
+      "remaining": "Local-origin stand-alone specimen built and reopened in Blender 4.3.2. Historical photo current cloud download unavailable; prior visual evidence retained. Actual location, present condition, dimensions and supporting structure unknown; display supports are illustrative. Local verification and integration pending."
     }
   }
 }
