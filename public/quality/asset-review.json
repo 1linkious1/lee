@@ -4146,7 +4146,17 @@
         "R4_leaf_instances": 9351,
         "R4_instance_placement_error_m": 0
       },
-      "visual_review": "R1黑接缝经连续木干实际消除；R3替换示意土面和球状落叶，实际CC0城市土扫描位移；R4保持树根高度、自然弯曲、扫描树皮去饱和，真实同机位渲染。仍人工孤立样件，真实树形、位置待现场，不合并。"
+      "visual_review": "R1黑接缝经连续木干实际消除；R3替换示意土面和球状落叶，实际CC0城市土扫描位移；R4保持树根高度、自然弯曲、扫描树皮去饱和，真实同机位渲染。仍人工孤立样件，真实树形、位置待现场，不合并。",
+      "actual_cold_reopen": {
+        "visible_objects": 9396,
+        "unique_meshes": 54,
+        "unique_faces": 206976,
+        "expanded_faces": 1085124,
+        "topology_flags": 0,
+        "ring_bidirectional_pairs": 1152,
+        "max_hit_delta_mm": 0.000491512492,
+        "root_soil_contacts": 96
+      }
     },
     "nanshan_teach9_historical_R3_20270102": {
       "status": "changes_needed",
@@ -4205,6 +4215,45 @@
         "gap_occlusion": "270/270"
       },
       "review": "实图R1竖白漏光经R2 18墙体调整消除，旧85mm缝已修。窗扇/栏杆布局、照片分辨率低、现况未知。"
+    },
+    "all_geographic_guides_20270102": {
+      "status": "awaiting_evidence",
+      "source_paths": [
+        "public/quality/southeast-extension-20270102.json",
+        "public/quality/north-extension-20270102.json",
+        "public/quality/southwest-site-evidence-20270102.json"
+      ],
+      "independent_blender_reopen": {
+        "closed_rings": 53,
+        "point_only": 1,
+        "coordinates_checked": 317,
+        "maximum_float_rounding_error_mm": 0.0412876258,
+        "render_asset_objects": 0,
+        "building_meshes": 0
+      },
+      "scope": "仅真实GIS导览曲线，含旧界、3扩展区、既有东门控制、无轮廓信息楼点；非新校界/产权认定/楼栋审美，不将其当白模进入模型总工程。"
+    },
+    "northhill_dorm_group_R4_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.sohu.com/a/151819828_715479",
+      "actual_photo": "https://img.mp.sohu.com/upload/20170625/32602efc073b42c68352b53596dadf21_th.png",
+      "scope": "北大山22–24历史群组真实照片，单栋ID/现状未知，不绑定B080/082或B083",
+      "geometry": {
+        "mesh": 186,
+        "faces": 16572,
+        "window_glass_fixed": "45/45",
+        "opening_sash": "9/9",
+        "frame_base": "27/27",
+        "UV_degenerate": 0
+      },
+      "review": "R4真实扫描细纹和薄Fresnel玻璃近似；固定6ROI的中值残差20.70→7.67，低采样描述性图像变化并非严格光学测量。重复窗型/外墙实色、尺寸待核。"
+    },
+    "east_gate_20270102": {
+      "status": "awaiting_evidence",
+      "osm_previous_control": 384126640,
+      "source": "https://www.mdpi.com/1999-4907/10/7/537",
+      "observed_aerial": "https://mdpi-res.com/forests/forests-10-00537/article_deploy/html/images/forests-10-00537-g002-550.jpg",
+      "review": "2018航空实拍与2025卫星狭长屋面和OSM吻合；无可靠当前门头地面图，不能套西门样式。既有控制不移动、不重复。"
     }
   }
 }
