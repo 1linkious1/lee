@@ -1,0 +1,608 @@
+{
+  "title": "南林新庄北侧玄武公寓独立GIS扩展证据＋东门核对",
+  "retrieved_at_utc": "2027-01-02T09:44:11.373216+00:00",
+  "source": "OpenStreetMap API live snapshot, no exact frozen-source comparison after laptop disconnected",
+  "copyright": "© OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright",
+  "source_api_requests": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=118.8118,32.0825,118.8205,32.0895",
+      "sha256": "4a4fcbb6ca790f5c8c28ab84ac4d4eb2e26700b9efa8a5e2ccb82c45479ba5b4",
+      "map_way_count": 139,
+      "map_node_count": 1491
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/way/384126640/full",
+      "sha256": "5478be7585dc3b2b303557f9531da129a36214e1b422a29d7e0bb3917103b5e7"
+    }
+  ],
+  "old_boundary_source": "previous live east-southeast evidence JSON, OSM way91198730 current ring",
+  "local_coordinate_system": {
+    "origin_wgs84_lon_lat": [
+      118.8081074,
+      32.0791636
+    ],
+    "meters_per_lon_lat_degree": [
+      94323.11868860171,
+      110900
+    ],
+    "units": "m, X east Y north; same frozen model transform, no hand-drawn coordinates"
+  },
+  "features": [
+    {
+      "osm_way_id": 384126652,
+      "osm_version": 3,
+      "osm_timestamp": "2021-06-14T20:44:24Z",
+      "osm_tags": {
+        "landuse": "residential",
+        "name": "南京林业大学玄武公寓",
+        "residential": "apartments"
+      },
+      "node_ids": [
+        3874180553,
+        3874180554,
+        1058288095,
+        3874180595,
+        5909231724,
+        3874180553
+      ],
+      "node_versions": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "ring_wgs84_lon_lat": [
+        [
+          118.8154601,
+          32.0865309
+        ],
+        [
+          118.8152136,
+          32.0869903
+        ],
+        [
+          118.8114229,
+          32.0854403
+        ],
+        [
+          118.8113073,
+          32.0850322
+        ],
+        [
+          118.8133463,
+          32.0856074
+        ],
+        [
+          118.8154601,
+          32.0865309
+        ]
+      ],
+      "ring_local_xy_m": [
+        [
+          693.529595,
+          817.03357
+        ],
+        [
+          670.278946,
+          867.98103
+        ],
+        [
+          312.7283,
+          696.08603
+        ],
+        [
+          301.824547,
+          650.82774
+        ],
+        [
+          494.149386,
+          714.61742
+        ],
+        [
+          693.529595,
+          817.03357
+        ]
+      ],
+      "vertex_count_including_closure": 6,
+      "vertex_mean_xy_m": [
+        494.5022,
+        749.3092
+      ],
+      "area_m2": 22553.685,
+      "relation_to_old_boundary_91198730": {
+        "a_vertices_strictly_inside_b": 0,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 7,
+        "positive_overlap_evidenced": false,
+        "intersects_including_touch": true
+      },
+      "individual_levels_osm": null,
+      "classification": "school_named_landuse_group_not_building",
+      "note": "学校公寓组外围，不作额外高楼。"
+    },
+    {
+      "osm_way_id": 678047201,
+      "osm_version": 1,
+      "osm_timestamp": "2019-03-20T03:34:23Z",
+      "osm_tags": {
+        "building": "apartments",
+        "name": "玄武公寓19栋"
+      },
+      "node_ids": [
+        6348703840,
+        6348703841,
+        6348703842,
+        6348703839,
+        6348703838,
+        6348703840
+      ],
+      "node_versions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ring_wgs84_lon_lat": [
+        [
+          118.8131045,
+          32.0859472
+        ],
+        [
+          118.8133567,
+          32.0860426
+        ],
+        [
+          118.8135176,
+          32.0857699
+        ],
+        [
+          118.813126,
+          32.0856154
+        ],
+        [
+          118.8129758,
+          32.0858881
+        ],
+        [
+          118.8131045,
+          32.0859472
+        ]
+      ],
+      "ring_local_xy_m": [
+        [
+          471.342056,
+          752.30124
+        ],
+        [
+          495.130347,
+          762.8811
+        ],
+        [
+          510.306937,
+          732.63867
+        ],
+        [
+          473.370003,
+          715.50462
+        ],
+        [
+          459.202671,
+          745.74705
+        ],
+        [
+          471.342056,
+          752.30124
+        ]
+      ],
+      "vertex_count_including_closure": 6,
+      "vertex_mean_xy_m": [
+        481.8704,
+        741.8145
+      ],
+      "area_m2": 1366.932,
+      "relation_to_old_boundary_91198730": {
+        "a_vertices_strictly_inside_b": 0,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": false,
+        "intersects_including_touch": false
+      },
+      "individual_levels_osm": null,
+      "classification": "confirmed_named_xuanwu_dormitory_tower",
+      "note": "高层塔楼身份明确；OSM未标楼层；2017/18/2025非原始图纸来源说15层，另有20层左右说法，仍需逐栋层数和实景立面确认。",
+      "relation_to_group_384126652": {
+        "a_vertices_strictly_inside_b": 5,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": true,
+        "intersects_including_touch": true
+      }
+    },
+    {
+      "osm_way_id": 678047128,
+      "osm_version": 1,
+      "osm_timestamp": "2019-03-20T03:31:54Z",
+      "osm_tags": {
+        "building": "apartments",
+        "name": "玄武公寓20栋"
+      },
+      "node_ids": [
+        6348701308,
+        6348701311,
+        6348701310,
+        6348701309,
+        6348701307,
+        6348701308
+      ],
+      "node_versions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ring_wgs84_lon_lat": [
+        [
+          118.8141882,
+          32.0861287
+        ],
+        [
+          118.8142257,
+          32.0860472
+        ],
+        [
+          118.8138663,
+          32.0858926
+        ],
+        [
+          118.8137054,
+          32.0861651
+        ],
+        [
+          118.8140675,
+          32.0863405
+        ],
+        [
+          118.8141882,
+          32.0861287
+        ]
+      ],
+      "ring_local_xy_m": [
+        [
+          573.56002,
+          772.42959
+        ],
+        [
+          577.097137,
+          763.39124
+        ],
+        [
+          543.197408,
+          746.2461
+        ],
+        [
+          528.020818,
+          776.46635
+        ],
+        [
+          562.17522,
+          795.91821
+        ],
+        [
+          573.56002,
+          772.42959
+        ]
+      ],
+      "vertex_count_including_closure": 6,
+      "vertex_mean_xy_m": [
+        556.8101,
+        770.8903
+      ],
+      "area_m2": 1352.84,
+      "relation_to_old_boundary_91198730": {
+        "a_vertices_strictly_inside_b": 0,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": false,
+        "intersects_including_touch": false
+      },
+      "individual_levels_osm": null,
+      "classification": "confirmed_named_xuanwu_dormitory_tower",
+      "note": "高层塔楼身份明确；OSM未标楼层；2017/18/2025非原始图纸来源说15层，另有20层左右说法，仍需逐栋层数和实景立面确认。",
+      "relation_to_group_384126652": {
+        "a_vertices_strictly_inside_b": 5,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": true,
+        "intersects_including_touch": true
+      }
+    },
+    {
+      "osm_way_id": 678047181,
+      "osm_version": 1,
+      "osm_timestamp": "2019-03-20T03:33:46Z",
+      "osm_tags": {
+        "building": "apartments",
+        "name": "玄武公寓21栋"
+      },
+      "node_ids": [
+        6348703588,
+        6348703587,
+        6348703585,
+        6348703586,
+        6348703588
+      ],
+      "node_versions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ring_wgs84_lon_lat": [
+        [
+          118.8144135,
+          32.0864742
+        ],
+        [
+          118.8145637,
+          32.0861924
+        ],
+        [
+          118.8149392,
+          32.0863333
+        ],
+        [
+          118.8147943,
+          32.086606
+        ],
+        [
+          118.8144135,
+          32.0864742
+        ]
+      ],
+      "ring_local_xy_m": [
+        [
+          594.811019,
+          810.74554
+        ],
+        [
+          608.978351,
+          779.49392
+        ],
+        [
+          644.396682,
+          795.11973
+        ],
+        [
+          630.729262,
+          825.36216
+        ],
+        [
+          594.811019,
+          810.74554
+        ]
+      ],
+      "vertex_count_including_closure": 5,
+      "vertex_mean_xy_m": [
+        619.7288,
+        802.6803
+      ],
+      "area_m2": 1307.141,
+      "relation_to_old_boundary_91198730": {
+        "a_vertices_strictly_inside_b": 0,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": false,
+        "intersects_including_touch": false
+      },
+      "individual_levels_osm": null,
+      "classification": "confirmed_named_xuanwu_dormitory_tower",
+      "note": "高层塔楼身份明确；OSM未标楼层；2017/18/2025非原始图纸来源说15层，另有20层左右说法，仍需逐栋层数和实景立面确认。",
+      "relation_to_group_384126652": {
+        "a_vertices_strictly_inside_b": 4,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": true,
+        "intersects_including_touch": true
+      }
+    },
+    {
+      "osm_way_id": 384126640,
+      "osm_version": 2,
+      "osm_timestamp": "2020-02-14T14:28:09Z",
+      "osm_tags": {
+        "building": "yes",
+        "name": "南京林业大学东门"
+      },
+      "node_ids": [
+        3874180457,
+        4714623213,
+        3874180458,
+        3874180459,
+        4714623212,
+        3874180460,
+        3874180457
+      ],
+      "node_versions": [
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ring_wgs84_lon_lat": [
+        [
+          118.8176952,
+          32.0811673
+        ],
+        [
+          118.8177238,
+          32.0808526
+        ],
+        [
+          118.8177387,
+          32.0806882
+        ],
+        [
+          118.8178147,
+          32.0806931
+        ],
+        [
+          118.8177996,
+          32.0808589
+        ],
+        [
+          118.8177711,
+          32.0811723
+        ],
+        [
+          118.8176952,
+          32.0811673
+        ]
+      ],
+      "ring_local_xy_m": [
+        [
+          904.351197,
+          222.21033
+        ],
+        [
+          907.048839,
+          187.3101
+        ],
+        [
+          908.454253,
+          169.07814
+        ],
+        [
+          915.62281,
+          169.62155
+        ],
+        [
+          914.198531,
+          188.00877
+        ],
+        [
+          911.510322,
+          222.76483
+        ],
+        [
+          904.351197,
+          222.21033
+        ]
+      ],
+      "vertex_count_including_closure": 7,
+      "vertex_mean_xy_m": [
+        910.1977,
+        193.1656
+      ],
+      "area_m2": 382.821,
+      "relation_to_old_boundary_91198730": {
+        "a_vertices_strictly_inside_b": 0,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": false,
+        "intersects_including_touch": false
+      },
+      "individual_levels_osm": null,
+      "classification": "existing_east_gate_control_not_new_building",
+      "note": "原工程12控制点已包括东门，不能当新增栋数；可安排实景门楼和入口独立精修取证。"
+    }
+  ],
+  "north_group_intersecting_buildings": [
+    {
+      "osm_way_id": 678047128,
+      "name": "玄武公寓20栋",
+      "relation": {
+        "a_vertices_strictly_inside_b": 5,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": true,
+        "intersects_including_touch": true
+      }
+    },
+    {
+      "osm_way_id": 678047181,
+      "name": "玄武公寓21栋",
+      "relation": {
+        "a_vertices_strictly_inside_b": 4,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": true,
+        "intersects_including_touch": true
+      }
+    },
+    {
+      "osm_way_id": 678047201,
+      "name": "玄武公寓19栋",
+      "relation": {
+        "a_vertices_strictly_inside_b": 5,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": true,
+        "intersects_including_touch": true
+      }
+    }
+  ],
+  "official_identity_evidence": [
+    {
+      "url": "https://www.njfu.edu.cn/DFS/file/2024/06/26/20240626002415116v2q14e.jpg",
+      "use": "three towers 19/20/21 in north-east guide; not survey geometry"
+    },
+    {
+      "url": "https://arch.njtech.edu.cn/info/1069/2386.htm",
+      "use": "design team 2012 confirms location SW quadrant Xuanwu Avenue/Garden Road, 2.087ha, 62728m2, three tower concept with ground-floor canteen; concept not built photograph"
+    },
+    {
+      "url": "https://arch.njtech.edu.cn/__local/6/F2/D6/C61A1621D2A718B75CC2329F455_AB9FA9AF_95D3.jpg?e=.jpg",
+      "use": "2012 design impression, orange-red walls and stacked balconies; not used for contemporary finish claims"
+    },
+    {
+      "url": "https://xxgk.njfu.edu.cn/DFS/file/2024/01/02/20240102162010010mdy1kz.pdf#page=8",
+      "use": "official student housing fee table corroborates 19/20/21 and 22/23/24 as existing student dorms"
+    },
+    {
+      "url": "https://gzc.njfu.edu.cn/zcgl/zcczcj/20260601/i358930.html",
+      "use": "official 2026 Xinzhuang Xuanwu apartment supermarket leasing"
+    },
+    {
+      "url": "https://www.ejy365.com/info/ejy183295",
+      "use": "2024 official property transaction corroborates Xuanwu canteen ground floor next to Xuanwu dorm area; actual independent footprint not separately validated"
+    }
+  ],
+  "negative_findings": [
+    {
+      "target": "北大山22/23/24",
+      "source": "OSM API map bbox118.8110,32.0812,118.8169,32.0857 previously parsed; official 2024 illustrated guide, 2024 housing fee statement; student 2018 https://www.sohu.com/a/241359102_99912084",
+      "finding": "three buildings confirmed as dorm identities, but not sufficiently bound to any individual OSM footprint; hill peak node5536911623 and forest way91199785 are not buildings; anonymous buildings339298080/082 around sports facilities not proven as dorms; no fabrication."
+    },
+    {
+      "target": "other ordinary apartment structures near northwest/northeast group",
+      "finding": "within compound map, only named 19/20/21 building rings intersect compound. Adjacent ordinary city buildings not added to campus."
+    }
+  ],
+  "constraints": [
+    "do not modify original boundary or original 78 master",
+    "no height/material/photorealistic claims without isolated photo references",
+    "no duplicate East Gate control or residential landuse as building",
+    "all findings independent evidence not final cadastral survey"
+  ]
+}
