@@ -5493,6 +5493,38 @@
       ],
       "observation": "2019经管院实拍实际画面两翼比中部低，四排可见窗与中部六排对照；2022另一浅檐入口实拍三排上窗+首层；2018校史文章描述中部六层。原R7全周统一18m顶高度只是旧试验，不能当实测。",
       "next": "先在独立审查副本按原GIS两翼做层数比例试验，保持既有中部R11精修和真实坐标不变，校核可见两翼与相邻转接，不改原工程。背部真实高度和入口方位仍需证据。"
+    },
+    "main_teaching_R12_wing_geometry_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "scope": "2019学院实拍确认中央六层、可见两翼更低（四排可见窗）；在本机独立R11审查副本按同GIS边界试校，不改原R11或冻结工程。",
+      "source": "https://www.sohu.com/a/334879573_99912084",
+      "trial_outer_roof_top_m": 12.12,
+      "existing_center_roof_top_m": 18.12,
+      "source_mesh_data_preserved": 220,
+      "source_groups_reviewed": 27,
+      "removed_whole_upper_wing_glass_components": 888,
+      "actual_new_or_retained_review_meshes": 39,
+      "actual_new_or_retained_faces": 166692,
+      "roof_projected_area_error_m2": 0.00042724609375,
+      "actual_cold_visible_meshes": 229,
+      "actual_cold_visible_faces": 622341,
+      "actual_asset_hard_flags": 0,
+      "unpacked_images": 0,
+      "actual_same_camera_and_wide_render": true,
+      "limitations": "四层两翼是比例试拟而非测量，侧背及高程待证。仅临庭院真实参考；技术复开不等于审美验收，未合并。"
+    },
+    "night_94_candidate_reopen_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "cumulative_candidate_versions": 94,
+      "previous_versions": 93,
+      "additional_local_R12": 1,
+      "actual_visible_faces": 622341,
+      "asset_hard_flags": 0,
+      "unpacked_images": 0,
+      "deliberate_open_view_only_context": 1,
+      "limitations": "重复候选版本不是楼栋数，不计为整校质量合格；原工程未修改。"
     }
   }
 }
