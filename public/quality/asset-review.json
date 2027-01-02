@@ -4906,6 +4906,153 @@
         "post_ground_contacts": 24
       },
       "review": "R1先查出框座重叠/空隙并修实体垫层，技术门槛通过，实际外部与檐下图仍玻璃噪点与均匀灰反射；R2实渲待，未合并。"
+    },
+    "cloud_independent_reopen_62_20270102": {
+      "status": "changes_needed",
+      "versions": 62,
+      "expanded_faces": 45261234,
+      "unique_evaluated_faces": 3017977,
+      "latest_batch": {
+        "versions": 15,
+        "expanded_faces": 15110932,
+        "unique_faces": 1161460,
+        "topology_UV_material_flags": 0,
+        "unpacked_file_images": 0
+      },
+      "scope": "Multiple versions, instances, LOD and trial scene mesh counts, not distinct buildings or final campus face count. All 15 newest packages verified SHA/CRC then independently cold opened Blender4.3.2. No final aesthetic approval or master merge."
+    },
+    "library_B_left_wall_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5",
+      "scope": "B馆历史/2025公开实际左侧低灰墙、暗矩形开口及顶细栏，具体开口用途、实际材料、栏高、尺寸与坐标未测。",
+      "geometry": {
+        "mesh": 98,
+        "faces": 8040,
+        "stone_panels": 65,
+        "horizontal_joint_strips": 14,
+        "open_rays": 110,
+        "solid_wall_rays": 120,
+        "rail_post_supports": 10,
+        "contact_error_mm": 0
+      },
+      "review": "R1均质深灰石块、背衬白缝；R2长横板、真正浅缝、低栏，扩大VIEW_ONLY深处假背景；R3实质窄浅横缝填料及较细真扫描、暗栏色。同机位真实比较，未推入内功能或整楼。"
+    },
+    "yifu_historical_courtyard_basin_planter_R2_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:南林大科技实验楼1.jpg",
+        "https://commons.wikimedia.org/wiki/File:南林大科技实验楼2.jpg"
+      ],
+      "attribution": "Ralfno7, 2014-02-02, CC BY-SA 3.0 reference only; photo camera point 32.081109,118.812082 is not asset location. No image pixels copied or republished.",
+      "scope": "逸夫B339298081历史可见黑长石池、末端暗方状体、横层棕树池独立两集合；当前是否存在/尺寸/器物功能/坐标未知；水、土、铺装白线VIEW_ONLY非真实场地。",
+      "geometry": {
+        "basin_meshes": 32,
+        "planter_meshes": 20,
+        "faces": 5096,
+        "real_rim_panels": 26,
+        "clear_basin_rays": 474,
+        "actual_rim_support_hits": 26,
+        "true_pit_open_rays": 49,
+        "R1_R2_geometry_world_transform_UV_sha_equal": true
+      },
+      "review": "R2实际局部黑石/木色/真实水光学、同机位及低角视图，观察到实际末端体反射而非伪造楼体背景；源校园内庭实际反射/石种需实地。gate 0/0/0。"
+    },
+    "canteen2_upper_2026_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://houqin.njfu.edu.cn/2026/1202/c711a253333/page.htm",
+      "scope": "2026一食堂门口活动向二食堂北侧实摄的B339298071上部退台、钢屋顶、突出遮片局部；不同于2016弧面与一食堂，无法推整楼当前样貌。",
+      "geometry": {
+        "meshes": 319,
+        "faces": 24638,
+        "ray_checks": 177,
+        "actual_roof_contact_checks": 24
+      },
+      "review": "R1柱和顶梁偏厚，R2真实减细、加两道滴水浅唇、扫描颜色局部修。真实双机位，仍偏均匀，位置/尺度/斜遮片待近照。"
+    },
+    "willow_pendant_R2_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://www.njfu.edu.cn/uploads/image/20130407/20130407145938_77192.jpg",
+        "https://jsnews.jschina.com.cn/nj/a/202012/t20201208_2684714.shtml"
+      ],
+      "scope": "校方校园垂柳枝叶形态与紫湖溪种柳来源；具体单树、品种和位置未辨，并非全部杨柳或准确测量。",
+      "geometry": {
+        "branches": 53,
+        "leaves": 712,
+        "expanded_faces": 624752,
+        "branch_root_points": 52,
+        "leaf_root_points": 712,
+        "petiole_points": 712
+      },
+      "review": "真正叶柄、源实际叶光纹与锯齿轮廓，R2主嫩枝约.0066→.00345m试样、支枝细化、非等距起点及不同摆角，实际图颜色更绿。同机位近微距仍叶间穿插和准确品种待实地，不审批。"
+    },
+    "zheng_wanjun_stone_lower_R2_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://k.sina.cn/article_1653603955_628ffe7302001g52l.html",
+        "https://kjc.njfu.edu.cn/DFS/file/2024/08/23/20240823151452036qyvk87.pdf#page=24",
+        "https://www.sohu.com/a/705969647_120271802"
+      ],
+      "scope": "郑万钧历史雕像下方原石与磨面三字，不建人像或石雕全体，确切字迹、刻深、地理/尺寸待核。",
+      "geometry": {
+        "trial_surface_depth_range_mm": [
+          109,
+          241.5
+        ],
+        "letter_groove_checks": 108,
+        "adjacent_face_checks": 12,
+        "original_filled_glyph_mesh_hash_preserved": true
+      },
+      "review": "R1岩石过方，R2真实大破面、细扫描位移、自然非直线磨面与矿物灰，实际同机位两视局部仍破面偏规律和真实字迹待照片，gate0/0/0。"
+    },
+    "garden_lab_greenhouse_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://houqin.njfu.edu.cn/2025/0930/c711a66503/page.htm",
+      "scope": "B384126641具名闭环/实际卫星屋面类型及2025照片交证，具体分跨未知。",
+      "geometry": {
+        "mesh": 226,
+        "faces": 46662,
+        "thickness": 40,
+        "glass_gasket": 80,
+        "gasket_support": 80,
+        "support_frame": 80,
+        "brick_top": 640,
+        "brick_bottom": 640,
+        "post_ground": 24
+      },
+      "review": "R2真实透光/旧水痕/采样和砖色，仅材质与40采样，全部结构QA与R1保留；外面玻璃高频残差15.69→11.75、上墙12.22→8.73非物理光学测量。四幅实际图，整栋及现状未核。"
+    },
+    "old_bioenvironment_round_entry_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://eng.njfu.edu.cn/DFS/file/2020/05/12/20200512165526274exep8q.jpg",
+      "scope": "2020生物与环境学院旧院名圆角窗/棚，2023更名后不能绑行政二号或徐平炬楼，历史局部。",
+      "geometry": {
+        "mesh": 651,
+        "faces": 31906,
+        "physical_glass": 62,
+        "glass_checks": 558,
+        "gasket_checks": 248,
+        "curved_wall_checks": 84,
+        "adjacent_wall": 12,
+        "awning": 13,
+        "steps": 20,
+        "openings": 243
+      },
+      "review": "R1曲面端接润色硬缝和一整窗片，R2真实上下横分格及弧米制UV连续，实际图改善接缝，仍缺现场尺寸和当前地点。"
+    },
+    "tennis_blue_shelter_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://tyb.njfu.edu.cn/DFS/file/2024/10/29/202410291503111243dpizz.jpg",
+      "scope": "2024体育部真实网球蓝五座弧棚，具体场侧/真实大小/是否仍在未知。",
+      "geometry": {
+        "asset_meshes": 42,
+        "faces": 14956,
+        "seat_contact_checks": 100,
+        "panel_rib_checks": 24,
+        "actual_panel_thickness_checks": 16,
+        "leg_support_checks": 16
+      },
+      "review": "R1座壳过宽平蓝，R2真圆凹短背、实际曲面支持与透射板；同机位相对座色MAE22.55→4.79，顶20.08→14.92，背19.63→9.89，未校准摄影；现况与反射待证。"
     }
   }
 }
