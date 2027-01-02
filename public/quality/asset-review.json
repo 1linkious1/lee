@@ -4289,6 +4289,84 @@
       "status": "awaiting_evidence",
       "source": "https://dag.njfu.edu.cn/1711/list.htm",
       "scope": "校史馆在徐平炬生物技术大楼10F，非独立建筑；树木标本馆教学主楼5F；林史陈列馆新图书馆会议中心。钟楼未获实际建筑证据，不建虚构塔；体育教研部OSM点在既有羽毛馆内，官方办公地点可能更新，不能生成额外体块。"
+    },
+    "cloud_independent_reopen_12_20270102": {
+      "status": "changes_needed",
+      "source": "12 private candidate ZIPs, SHA/CRC and model SHA validated, cold re-open Blender4.3.2, one thread",
+      "versions": 12,
+      "expanded_faces": 3394870,
+      "unique_evaluated_faces": 422996,
+      "mesh_errors": "0 missing material, missing UV, degenerate or nonmanifold on asset geometry; one intentional open ground datum preview plane (four boundary edges) for west gate lamp R1",
+      "packed_images": "All file images packed",
+      "scope": "Multiple versions and preview meshes counted, not number of completed buildings. Actual site position, aesthetic reviews and whole-campus integration remain pending."
+    },
+    "student_center_R9_materials_20270102": {
+      "status": "changes_needed",
+      "scope": "2025 visible courier facade only; R5 actual geometry unchanged through R9. R6+ optical depth room strictly VIEW_ONLY; no full-room claim.",
+      "gate": "0E/0REVIEW/0INFO cold re-open 4.3.2",
+      "actual_same_view_relative_rgb_MAE": {
+        "mineral_fin": [
+          6.67,
+          1.33
+        ],
+        "sign_face": [
+          7,
+          4.33
+        ],
+        "wood": [
+          12,
+          4.33
+        ],
+        "portal_frame": [
+          1.67,
+          6.33,
+          1.33
+        ]
+      },
+      "review": "R8 weathering/veneer material refinements improved three original color patches, portal darker; R9 local portal tint and rough metal recovered source relative color with other three unchanged. Actual visual A/B still noise and interior unknown; no final aesthetics or merge."
+    },
+    "liangxi_entrance_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://gczx.njfu.edu.cn/20250916/i343921.html",
+      "photo": "https://gczx.njfu.edu.cn/DFS/file/2025/09/16/20250916144334158e2f3pk.jpg",
+      "scope": "2025 publicly verified 梁希馆入口局部；GIS/真实尺寸未核，照片人物遮挡下部留待确认。",
+      "cold_reopen": {
+        "mesh_count": 294,
+        "faces": 19458,
+        "flags": 0
+      },
+      "structure_checks": 390,
+      "review": "R3实际修柱段比例与白缝，A保持原光、B单独反向太阳试验右墙改善但左墙退步，保留A。禁止推全楼或复制展板内容。"
+    },
+    "hospital_entry_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.njsech.com/attached/image/20211117/20211117153509_7196.png",
+      "scope": "2021入口相片，三栋具体身份/GIS轮廓未核",
+      "meshes": 25,
+      "faces": 2546,
+      "actual_checks": "76/76",
+      "relative_color_review": "R2消除假竖缝；R3门套192/177/176→181/156/159，墙色相对值不变，玻璃邻像素差描述性指标降低约29%，实际源图未标定。仍有真实尺寸及噪声待核。"
+    },
+    "info10319_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://it.njfu.edu.cn/djgz/xshd/20250910/i343670.html",
+      "cold_reopen": {
+        "mesh": 256,
+        "faces": 48218,
+        "flags": 0
+      },
+      "review": "2025已证报告厅内部可见角落；R2纠正帘布与窗台净空及窗框共面黑方，实际近/宽A/B白点消失，70/68/18/6检查。外立面、整厅及GIS缺，非审美通过。"
+    },
+    "history_museum_display_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://dag.njfu.edu.cn/2025/1030/c1724a66709/page.htm",
+      "scope": "徐平炬生物技术楼10F展廊局部，非独立楼，展品留白",
+      "cold_reopen": {
+        "mesh": 184,
+        "faces": 27370,
+        "flags": 0
+      },
+      "review": "真实开放格栅1200开格1128交叉、玻璃柜/木边；实际同机位5组相对色差31.10→38.63→12.43，R2有退步已纠正。实际尺度/材质/完整场景仍未知。"
     }
   }
 }
