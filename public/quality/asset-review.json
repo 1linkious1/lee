@@ -4418,7 +4418,8 @@
         "asset_report_faces": 72306,
         "notes": "额外审查背景计入场景；无几何/UV旗标"
       },
-      "checks": "96/96石板，84/84玻璃，93/93真实缝，20/20柱标高；实际6中央、4翼窗格分段比例。候选，不整楼合并。"
+      "checks": "96/96石板，84/84玻璃，93/93真实缝，20/20柱标高；实际6中央、4翼窗格分段比例。候选，不整楼合并。",
+      "R3_status": "R3连续柱体取消共面叠层假球状阴影，437网格54486面，96/84/93/20实查保持，R3实际两机位完成，历史外墙仍过亮/现状待核，不合并。"
     },
     "west_gate_lamp_R3_20270102": {
       "status": "changes_needed",
@@ -4479,6 +4480,42 @@
         "root_collisions": 0
       },
       "review": "R7实图HDRI巨大枝条背景不真实，R8下压相机只拍真实三维资产近景，R9根形收窄、白漆下缘磨损更近自然。仍缺实测树种和实际位置，未入总工程。"
+    },
+    "extra_task_proposals_20270102": {
+      "status": "awaiting_evidence",
+      "path": "public/quality/extension-task-proposals-20270102.json",
+      "task_count": 25,
+      "building_loop_proposals": 22,
+      "point_or_group_gap": 3,
+      "scope": "Separate proposals, no existing registry ID collisions, without altering original85/78 denominator. Some candidate groups need ownership/identity; not approved to auto-merge."
+    },
+    "old_library_gutter_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.njfu.edu.cn/uploads/image/20140627/20140627150928_50847.jpg",
+      "scope": "学校历史照片可见狭长檐沟和灰白曲管；准确断面、位置、尺寸待实测。独立局部，不代替图书馆总屋顶。",
+      "actual_checks": {
+        "asset_meshes": 5,
+        "faces": 13028,
+        "open_gutter_outlet_rays": 24,
+        "open_pipe_lumen_rays": 24,
+        "gutter_thickness_rays": 6,
+        "nominal_thickness_mm": 2.0001
+      },
+      "actual_reopen": "R2独立Blender4.3.2 gate0E/0R/0I",
+      "review": "R1测试发现顶端环面索引异常，拒收；R2修真开孔；实渲仍过规整，R3添加可逆试验卷边/接套、发现旋转圆管UV塌陷，继续R4，不盲信面数。照片不是规格证明。"
+    },
+    "biotech_rightwing_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.bilibili.com/opus/908233146147799042",
+      "scope": "生物技术楼已绑定实拍的右翼上段，非中央R6/整楼；保留独立且坐标未实测",
+      "asset_meshes": 186,
+      "faces": 19600,
+      "roof_surface_checks": 112,
+      "actual_color_MAE": [
+        40.4,
+        22.73
+      ],
+      "review": "同机位光照及几何不变，瓦更深、下窗灰绿、墙变浅，仍缺真实风化/玻璃变化。"
     }
   }
 }
