@@ -30,3 +30,4 @@
 ## 资产精修与审美验收
 
 - [逐项审核与审美测试规范](public/quality/README.md)，[85 项任务及 10 类公用资产待审清单](public/quality/asset-review.json)。仅通过有证据、有真实前后图的审核，不虚报合格。
+- [Blender 材质、UV 与几何入库检查器](public/quality/VALIDATOR_README_zh.md) · [只读脚本](public/quality/validate_blender_asset.py)：4.3.2/5.3.1 两端实测，自动提示缺失材料/UV、未打包贴图、退化面和纸盒体块；技术通过不是实拍或美术通过。
