@@ -5277,6 +5277,109 @@
       "actual_render": true,
       "color_diagnostic": "同机位5区相对RGB差14.97→11.17；非色卡标定",
       "limitations": "位置、用途、内纹和当前状态未知；不合并。"
+    },
+    "night_cloud_independent_reopen_83_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "previous_versions": 76,
+      "new_technical_versions": 7,
+      "candidate_versions": 83,
+      "new_unique_evaluated_faces": 499614,
+      "new_expanded_faces": 499614,
+      "zero_new_flags": 7,
+      "unpacked_images": 0,
+      "limitations": "重复版本不是独立楼栋，技术检查不代表实景/审美。仍保留冻结原工程，未合并。"
+    },
+    "main_teaching_portico_R5_projective_review_20270102": {
+      "status": "changes_needed",
+      "source": [
+        "https://www.sohu.com/a/408955070_349989",
+        "https://www.bilibili.com/opus/908233146147799042",
+        "https://gsnfu.njfu.edu.cn/tzgg/20221221/i266456.html"
+      ],
+      "scope": "2020正门与另一庭院宽景两张实拍，2022另浅檐入口不能混用；本机Windows Blender5.3.1原R7只读抽样",
+      "old_R7_trial_width_m": 13,
+      "old_R7_protrusion_m": 3.9,
+      "new_independent_trial_width_m": 20.2,
+      "new_trial_protrusion_m": 3.9,
+      "actual_bounding_including_steps_m": 5.155,
+      "actual_meshes": 89,
+      "actual_faces": 391946,
+      "closed_tiles": 1544,
+      "actual_front_tile_rays": 1112,
+      "pillar_contact_rays": 4,
+      "real_render": true,
+      "relative_photo_diagnostic": "非标定两机位拟合，仅证明旧13m试样在两照片投影中偏窄；20.2m及高度仍为试样。",
+      "gis_review": "角点20–21，候选u偏移1.7m，真实卫星显示西庭院为铺装，屋顶与阴影视差不定位门位，不公开卫星像素。",
+      "local_review_mesh_intersections": "保留38个旧R7网格，试位时旧2门廊网格仅隐藏。实际BVH 1对（R5檐体与R7墙体/凸柱、246面交叠）；接触或穿插需进一步分类，不算合并。",
+      "not_merged": true
+    },
+    "library_A_glazed_entrance_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "官方2025两裁切视角与真实建筑摄影全景复核；改窄为宽正面、左回折，右面和屋顶未知",
+      "actual_objects": 199,
+      "actual_faces": 6622,
+      "physical_glass": 28,
+      "real_contact_rays": 336,
+      "real_render": true,
+      "limitations": "9.8m试样非实测。GIS西边6候选57.616m，门廊中心未核。未合并。"
+    },
+    "northmountain_courtyard_2017_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.sohu.com/a/151819828_715479",
+      "scope": "2017招生办庭院相对建筑右立面，不认具体栋号；OSM B339298083两相对临庭院长边为待证",
+      "actual_objects": 640,
+      "actual_faces": 24124,
+      "physical_glass": 48,
+      "true_openings": 24,
+      "real_opening_clearance_vertices": 1400,
+      "limitations": "R2实际UV/36滴水唇接触修复，但玻璃比R1更暗，审美不通过；现场位置/尺寸/现貌待证。"
+    },
+    "nanshan_teach9_exterior_stairs_R5_20270102": {
+      "status": "changes_needed",
+      "scope": "2019教学9/南山楼真实照片见中央两飞外梯、2025仅证二楼平台；与右翼R3不同资产",
+      "actual_objects": 610,
+      "actual_faces": 32880,
+      "closed_real_treads": 186,
+      "actual_balustrade_contacts": 216,
+      "real_weld_contact_checks": 24,
+      "real_render": true,
+      "limitations": "2022校方文仅说竣工交付不能证明立面改造；实际外梯现场方位尺寸待核，不合并。"
+    },
+    "clinic_historical_visible_entrance_R3_20270102": {
+      "status": "changes_needed",
+      "source": [
+        "https://yiyuan.njfu.edu.cn/mzbjj/index.html",
+        "https://www.njsech.com/attached/image/20211117/20211117153509_7196.png"
+      ],
+      "scope": "校医院2021照片可见入口独立试样，官方两层门诊及南北平房，OSM POI6348688896非建筑闭环",
+      "actual_objects": 103,
+      "actual_faces": 5132,
+      "actual_glass_panes": 4,
+      "true_void_rays": 80,
+      "real_render": true,
+      "limitations": "门槛踏板重叠实际消除，三栋屋顶精确归属及入口方位未知，不复刻临时揭牌或红毯。"
+    },
+    "bio_historical_lower_portal_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "2018历史花照下部中央入口左片段，非原中央上部/右翼；源图有枝叶遮挡与虚焦",
+      "actual_objects": 224,
+      "actual_faces": 21952,
+      "physical_glass": 20,
+      "glass_thickness_tests": 40,
+      "stairs_thickness_tests": 60,
+      "support_tests": 79,
+      "real_render": true,
+      "limitations": "材质源相对色比较；当前情况、尺寸和geo定位未证。"
+    },
+    "gym_flat_entry_R3_20270102": {
+      "status": "changes_needed",
+      "scope": "新馆历史全景与2025校团委实照平直端、灰柱和宽阶；不同旧弧形转角及屋顶",
+      "actual_objects": 391,
+      "actual_faces": 11582,
+      "real_render": true,
+      "relative_color_diagnostic": "同机位未标定5区差72.10→43.67→18.80；R3原资产世界几何/UV/拓扑相同",
+      "gis_candidate": "OSM B335163146西南短边1候选80.09m，12张Esri真实卫星和实际照片支持场景关系，精确门位待证。"
     }
   }
 }
