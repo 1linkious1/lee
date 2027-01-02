@@ -55,7 +55,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "12.29 独立三跨三层样件，保留原 GIS 临池边坐标：连续梁柱、真实窗洞及矿物 PBR、板缝、实体栏杆连接。模型重开与72个玻璃窗洞光线检测通过；不含实地测绘尺寸或整栋审核，尚未合入。需要同学补拍临池立面正面、侧面、楼层近距与窗框实际尺寸。",
+      "review_note": "12.29 独立三跨三层样件，保留原 GIS 临池边坐标：连续梁柱、真实窗洞及矿物 PBR、板缝、实体栏杆连接。模型重开与72个玻璃窗洞光线检测通过；不含实地测绘尺寸或整栋审核，尚未合入。需要同学补拍临池立面正面、侧面、楼层近距与窗框实际尺寸。 2027-01-02：教5东侧正门中央玻璃塔R2实际照片候选，几何材质通过技术检查，蓝灰反射仍需精修。",
       "current_evidence_caution": {
         "source": "https://gsnfu.njfu.edu.cn/DFS/file/2025/04/07/20250407171502390mzi9ac.pdf#page=2",
         "detail": "2025-04-04至05-10学校公告计划换玻璃、外机支架及空调安装，不能据旧照推断改造完成或具体哪一侧。",
@@ -63,7 +63,8 @@
           "2025改造后能辨别方向的公开外立面实拍",
           "玻璃、窗框、外机及支架（仅公众可见外观）"
         ]
-      }
+      },
+      "review_ref": "latest_review.teach5_R2_glass_20270102"
     },
     {
       "id": "B339297728",
@@ -376,7 +377,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B1205715835.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -384,7 +385,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.student_center_R4_R5_20270102",
+      "review_note": " 2027-01-02：活动中心快递入口按2025招租实照可见部件R4颜色四区域无退步，R5字形26共线面修正，仍需实景审美。"
     },
     {
       "id": "B160735228",
@@ -419,8 +422,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": " 2027-01-02：南林大厦历史门面R2，2732实体砖；2026更新改造范围不等于已完成现状。",
-      "review_ref": "latest_review.third_cloud_receipts_20270102"
+      "review_note": " 2027-01-02：南林大厦历史门面R2，2732实体砖；2026更新改造范围不等于已完成现状。 2027-01-02：R5真实内腔56漏光射线闭合，实际斜视亮边修复，历史非现状。",
+      "review_ref": "latest_review.hotel_R5_optical_study_20270102"
     },
     {
       "id": "B339293932",
@@ -724,8 +727,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": " 2027-01-02：超市R3 2026公开招租可见门面，真实扫描、实渲，字体接缝及反射待修。 R5已经独立技术门槛无硬错误，仍完整实景审美待证。",
-      "review_ref": "latest_review.supermarket_R5_sign_topology_20270102"
+      "review_note": " 2027-01-02：超市R3 2026公开招租可见门面，真实扫描、实渲，字体接缝及反射待修。 R5已经独立技术门槛无硬错误，仍完整实景审美待证。 2027-01-02：R6真实玻璃后增加原创无品牌纸质层，6/6独立透射射线及通用门槛通过。",
+      "review_ref": "latest_review.supermarket_R6_display_paper_20270102"
     },
     {
       "id": "B339298073",
@@ -3887,6 +3890,51 @@
       ],
       "iterations": "R1等宽窗、空白中部、排水管跨窗，实渲拒绝；R2移管、天气材质；R3真实照片放大后重造宽窄窗、后退四窗及可见栏杆；R4实际旧抹灰扫描、自然雨痕、加厚红檐、移除露空底部设备；R4技术门槛查4个网格第二UV层退化，R5修正674面UV，其中477非正面映射到CLIP之外，前立面原UV及所有39个网格几何不变。R5独立闸门0ERROR/0REVIEW（有1INFO），实际近景外观验证反射与风化结构。",
       "limitations": "该组楼号暂不能绑定20个GIS住宅；具体材质、比例、外机数量/位置和窗格样式需实拍核实，不自动通用。HDRI是实际采光试验场景，非校园实测光/反射。"
+    },
+    "hotel_R5_optical_study_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B160773491",
+      "model_sha256": "82e03a43c95a79902861291cf642be0e6eb9a3949544bdfdf0b54c5e35dfdebb",
+      "source": "https://pavo.elongstatic.com/i/tHotel800_600/nw_000daP6K.jpg",
+      "history": "R2历史门面实体小砖及玻璃；R3试制真实日光与灰绿玻璃，仍偏暗；R4真实HDRI与涂层透射模型出现异常亮边；R5追加7组真实后腔封闭构件，原284网格不变，56条内腔旧漏光射线0拦截到56/56，实际斜视亮边明显闭合，技术门槛无硬错误。",
+      "limitations": "保留可见历史局部门面；真实房间、外窗尺寸、涂层和2026改造后的现状待现场。真实HDRI是材料试验反射，不冒充校园实际环境。"
+    },
+    "supermarket_R6_display_paper_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B339298072",
+      "model_sha256": "53b112684d7cd5eb50cd5b4819f448134fe7402a09caf908f1d65f874f8be100",
+      "reference": "https://cq.jscq.com.cn/si/LbFiles/fwcz_bdtp_zspl/32579/3.jpg",
+      "result": "2026招租照片确认透明窗后存在纸质展示；R6在原268网格不变基础上独立添加28闭合低厚度实体纸卡、六玻璃→纸层射线重新打开验证；两张实际渲染、技术0硬错误。仅原创通用无字色面纸，不复制广告、个人照片或品牌图案，也不声称当前商家摆设相同。",
+      "limitations": "真实窗帘、色彩、反射和环境现场核查，未通过整栋审美。"
+    },
+    "teach5_R2_glass_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B335163185",
+      "model_sha256": "33fb6956f979039152686cfb3518a20f7d9133a56d40557f3ed388438502c243",
+      "references": [
+        "https://waiyuan.njfu.edu.cn/DFS/file/2025/12/12/202512121627119828956zf.jpg",
+        "https://commons.wikimedia.org/wiki/File:2013年11月22日——南京林业大学教学五楼_-_panoramio.jpg"
+      ],
+      "scope": "正门东侧方位有两年代照片交叉证据；三层外凸多面玻璃塔可见局部。实体48玻璃、432厚度射线、192框及橡胶实接触，保持原有R1候选几何。",
+      "faces": 20868,
+      "packed_scan_maps": 6,
+      "technical_check": "本机Blender5.3.1重新打开含审查背景56网格21266面无缺材、退化、非流形；云端通用闸门0。",
+      "limitation": "蓝灰玻璃反射略深，有采样噪点，塔侧准确角度、尺寸与世界坐标待核；不合并整栋。"
+    },
+    "student_center_R4_R5_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B1205715835",
+      "model_sha256_R5": "96a778a6e97b1fa86c179dc64a9442d8c077c910cbe6fb52b217f5a84851df0d",
+      "reference": [
+        "https://www.ejy365.com/info/ejy294512",
+        "https://pic.ejy365.com/cqjy/upload/doc/2025/08/06/7d92a8653e82433d834d88c726013418.png"
+      ],
+      "scope": "学生中心快递入口可见立面，9根凸出柱、24块深窗、木质门棚和标识带真实结构；R2检测支撑接触缺隙纠正，R3/R4相对颜色改进，原日光R3→R4不变；灰米6.67→6.67、灰牌11.33→7、木36.33→12、暗框25→1.67。R5双精度实际查出26共线文字面（旧BMesh仅21），溶解正面积邻面共边、保持所有原顶点不动，复开mesh polygon面积及共边技术0退化；200网格、36256评估面、66/66结构射线。",
+      "limitation": "相对RGB非物理色准，真实入口内景/木纹实际尺度/玻璃反射、当前牌面与尺寸待核；未通过整体审美、不冒充完整楼。"
     }
   }
 }
