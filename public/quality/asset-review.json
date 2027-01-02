@@ -577,7 +577,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296897.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -586,8 +586,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": " 2027-01-02：新庄一食堂与二食堂为独立建筑；照片不足以确认为外墙，仅取证和六项补照方向。",
-      "review_ref": "latest_review.canteen1_and_northclass_evidence_20270102"
+      "review_note": "2019历史室内真实隔屏局部R2；2022后当前外立面仍待证，不能冒充整楼。",
+      "review_ref": "latest_review.canteen1_historical_screen_R2_20270102"
     },
     {
       "id": "B339297503",
@@ -1381,7 +1381,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126641.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1390,8 +1390,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
-      "review_note": " 2027-01-02：园林实验室GIS/学院信息及东门附近园林实训区域吻合；具体外墙实拍尚缺，原9面体块+150平窗，不能当已完成。"
+      "review_ref": "latest_review.landscape_lab_greenhouse_R1_20270102",
+      "review_note": "2025确证温室结构类型与具名OSM/真实卫星，当前分跨未知；独立局部候选，非全楼。"
     },
     {
       "id": "B384126643",
@@ -4705,6 +4705,207 @@
         "flower_or_bud": 87
       },
       "review": "真实高/中距实渲；右区域相对绿覆盖39.97→46.41%，粉2.63→5.35%，LOD植被体量差小，减66.952%面；叶色有退步、重复枝叶及真实花量仍未核，未入围网或总工程。"
+    },
+    "cloud_independent_reopen_47_20270102": {
+      "status": "changes_needed",
+      "versions": 47,
+      "expanded_faces": 30150302,
+      "unique_evaluated_faces": 1856517,
+      "latest_batch": {
+        "versions": 9,
+        "expanded_faces": 4993382,
+        "unique_faces": 534243,
+        "geometry_UV_material_flags": 0,
+        "unpacked_images": 0
+      },
+      "scope": "Same independent models/revisions/LOD and review mesh counts, not total distinct buildings. SHA/CRC and cold Blender4.3.2 checks. No final aesthetic signoff or master merge."
+    },
+    "zihu_orychophragmus_R5_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://k.sina.com.cn/article_6449133002_18065f5ca00100hu58.html",
+        "https://jsnews.jschina.com.cn/nj/a/202012/t20201208_2684714.shtml",
+        "https://commons.wikimedia.org/wiki/File:Orychophragmus_violaceus_0943.jpg (Masaki Ikeda, 2009 PD photo detail)",
+        "https://www.virboga.de/Orychophragmus_violaceus.htm (visual reference only)"
+      ],
+      "scope": "历史春季二月兰独立未定位样地，实照只证紫湖溪有此植被；植物尺寸、种植密度、当前季节/位置未实测。",
+      "actual_geometry": {
+        "plant_meshes": 12,
+        "plant_instances": 100,
+        "flowers": 477,
+        "petals": 1908,
+        "leaves": 800,
+        "stamens": 2862,
+        "unique_faces": 210792,
+        "expanded_faces": 1774022
+      },
+      "review": "R1稀浅且色和数据贴图混用，R2分离真实派生数据并增叶，R3错排随机，R4照实见齿缘与侧脉增加物理结构但过粗硬，R5收敛实际叶曲面。R5真实同机位微距、0E/0R/0I，无校准反射率或最终美术通过。"
+    },
+    "zihu_bank_spring_trial_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "R4历史独立石护坡与R5/R3二月兰试装；不绑定GIS，不将相同花量推为现场密度或整河段。VIEW_ONLY water/soil.",
+      "geometry": {
+        "plant_instances": 896,
+        "near_R5": 256,
+        "far_R3": 640,
+        "expanded_scene_faces": 11881104,
+        "unique_mesh_count": 29,
+        "actual_root_checks": 896,
+        "max_anchor_error_mm": 0.000476837
+      },
+      "cold_reopen": "No mesh flags or unpacked file images; actual R1/2 same-view render.",
+      "review": "R1露土明显，R2加密可见叶花；源照片真实地形密度、石材、近景水和现场位置未验证，非整河段或最终美观。"
+    },
+    "zheng_plaza_bench_R2_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://houqin.njfu.edu.cn/2026/1210/c711a253959/page.htm",
+        "https://tzb.njfu.edu.cn/2023/1225/c4558a28942/pagem.htm"
+      ],
+      "scope": "四大院中心绿化带郑万钧先生像前，源图可见灰石支座长木面。独立两板双支座试样，真实尺寸板数/固定方式/具体点位未知；不能认安全结构。",
+      "geometry": {
+        "asset_objects": 4,
+        "faces": 16396,
+        "real_seat_supports": 12,
+        "contact_error_mm": 0,
+        "true_seam_rays": 21,
+        "viewonly_ground_contacts": 8
+      },
+      "review": "R1偏浅黄且石脚太净，R2加深灰棕真实木纹/近地局部污色与上沿轻微物理磨损；原下缘接触不改；实际同机位双图。"
+    },
+    "library_A_turquoise_letters_R4_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5",
+        "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=24"
+      ],
+      "scope": "A馆门口真实大型青绿立体LIBRARY独立字体局部；开源字体造型类比，不是原厂字精确字体；实际规格、涂料、固定、安放坐标未知。",
+      "geometry": {
+        "actual_closed_glyphs": 7,
+        "faces": 8869,
+        "true_enclosed_counter_holes": 5,
+        "actual_vertices_and_faces_sha_kept_R1_R4": true
+      },
+      "review": "R1自动UV层存在塌陷被gate报7错误，R2删除原UV并正确重投影后0，R3和R4仅改青绿涂层及全词构图。真实全字实渲，未合并。"
+    },
+    "international_education_portal_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://iec.njfu.edu.cn/DFS/file/2023/10/10/20231010163635607bsd89q.jpg?iid=67509",
+      "scope": "2023校方国教楼正面实拍中央三角檐楣、双柱、实体竖肋、真窗与坡道；实际GIS精确边/当期改建未知。",
+      "geometry": {
+        "meshes": 507,
+        "faces": 21962,
+        "wall_open_checks": 726,
+        "glass_checks": 162,
+        "gasket_checks": 72,
+        "step_supports": 56,
+        "ramp_supports": 16,
+        "posts": 14,
+        "rail_checks": 42,
+        "rib_contacts": 20,
+        "trial_nose_rays": 5
+      },
+      "review": "R1均匀新净且踏板内缩，R2新增真实7mm试验鼻沿与局部扫描陈年纹理，实图更近；LED不复刻，坡道几何试样非设计。"
+    },
+    "new_gym_folded_corner_R2_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://www.jszjb.cn/usr/uploads/2024/11/1141086559.png",
+        "https://tyb.njfu.edu.cn/DFS/file/2025/09/01/20250901145716262nwzp37.jpg?iid=113748"
+      ],
+      "scope": "新体育馆可见近角折面窗、三道真银灰弧带，独立不动原主屋顶或楼体。",
+      "geometry": {
+        "meshes": 590,
+        "faces": 30712,
+        "glass_thickness_checks": 540,
+        "gasket_contacts": 240,
+        "stone_supports": 30,
+        "arc_cross_sections": 111,
+        "visual_rod_contacts": 5
+      },
+      "review": "R1视觉4环，R2顶圈入第3带截面及细真窗框，实际灰蓝物理玻璃，环境反射/尺寸/GIS仍待证，非结构承重。"
+    },
+    "canteen1_historical_screen_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.sohu.com/a/361516339_750655",
+      "scope": "2019招生来源老食堂实际历史内景隔屏，2022一二食堂改造后当前状态未知，不能冒充B339296897当前外观。",
+      "geometry": {
+        "meshes": 52,
+        "faces": 46154,
+        "real_openings": 405,
+        "ray_checks": 1620,
+        "ground_contact_checks": 24
+      },
+      "review": "R1石柱偏灰脏，R2局部米色和粗糙度修正，实际双机位；黑屏边框仍反射偏亮。原坐标未改，外立面待拍。"
+    },
+    "dorm_group_2_balcony_R2b_20270102": {
+      "status": "changes_needed",
+      "source": "https://img.mp.sohu.com/upload/20170625/14ba593e11844e6d9459e0aa9e4ab3eb_th.png",
+      "scope": "2017二区9–13历史公开照片未具名单楼，凸阳台/栏杆/上开放廊口；非2018九栋门厅、不绑单楼。",
+      "geometry": {
+        "meshes": 270,
+        "faces": 24068,
+        "real_checks": 248
+      },
+      "review": "R2b撤销假白边、实补栏顶灰白收口，开放廊口仍真实透空；深浅灰墙、局部污迹分开，固定玻璃外观为局部，实际现状待测。"
+    },
+    "centennial_ding_R3_20270102": {
+      "status": "changes_needed",
+      "scope": "真实学校历史百年鼎见图，实体三足、孔及器身纹理独立候选，真实铭文/雕刻细节未辨不虚构。",
+      "geometry": {
+        "closed_meshes": 55,
+        "faces": 62092,
+        "geometry_uv_binding_preserved_R1_R3": true
+      },
+      "review": "R1偏黑，R2实际灰绿氧化、铜色和石座局部修，相对色差31.125→21.125，R3分离sRGB原色图/实际线性派生16-bit灰度Non-Color数据，消除55材质混用提示0/0/0；同机位两视角R2/R3平均像素差<0.001/255，真实铜锈纹理待近照。"
+    },
+    "newtrack_curved_drain_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://k.sinaimg.cn/n/sinacn10/0/w1920h1280/20180421/cc4a-fznefkh0342848.jpg/w700d1q75cms.jpg",
+      "scope": "2018实际新操场弯道外缘可见狭孔，位置孔径、现况、隐蔽内部工程未知，仅6m局部试验。",
+      "geometry": {
+        "asset_meshes": 7,
+        "faces": 80084,
+        "true_holes": 16,
+        "open_checks": 144,
+        "trial_bottom_checks": 144,
+        "red_surface_checks": 128,
+        "line_contact_checks": 208,
+        "grass_root_checks": 8272,
+        "substrate_support_checks": 40
+      },
+      "review": "R2实际试验缩孔和真实独立2K橡胶置换；R3仅材质相对修红面与草，近处红色误差9.56→12.05→3.22、草31.5→7.6→3.26；中段反退仍待补照。不声称整跑道。"
+    },
+    "four_colleges_strapleaf_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://houqin.njfu.edu.cn/2026/1210/c711a253959/page.htm",
+      "scope": "四大院实见弯曲带叶地被，仅未识别植物形态，不确认具体物种/栽植区域。",
+      "geometry": {
+        "clusters": 56,
+        "leaf_instances": 2003,
+        "old_leaves": 140,
+        "expanded_faces": 456575,
+        "actual_root_hits": 2003,
+        "trial_root_depth_mm": 1.5
+      },
+      "review": "R2细窄像硬针且露土，R3宽5–10mm试验弧叶、降低叶尖高度，实际图更接近茂密地被，叶间穿插/实际种待核。"
+    },
+    "landscape_lab_greenhouse_R1_20270102": {
+      "status": "changes_needed",
+      "source": "https://houqin.njfu.edu.cn/2025/0930/c711a66503/page.htm",
+      "scope": "B384126641具名园林实验室OSM9点闭环、实际卫星见多跨温室屋顶，2025官方照片确证玻璃钢架温室类型，具体分跨和当前尺寸待测。",
+      "geometry": {
+        "meshes": 226,
+        "faces": 46662,
+        "glass_thickness_checks": 40,
+        "glass_to_gasket": 80,
+        "gasket_to_support": 80,
+        "support_to_frame": 80,
+        "pavers_top": 640,
+        "pavers_bottom": 640,
+        "post_ground_contacts": 24
+      },
+      "review": "R1先查出框座重叠/空隙并修实体垫层，技术门槛通过，实际外部与檐下图仍玻璃噪点与均匀灰反射；R2实渲待，未合并。"
     }
   }
 }
