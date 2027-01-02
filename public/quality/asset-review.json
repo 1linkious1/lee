@@ -4579,6 +4579,54 @@
         "actual_checks": 198
       },
       "review": "蓝灰横缝、实体凹窗、独立AC网罩/三角托、排水管及物理材质。R1 uniform青蓝玻璃/规则雨污条纹，R2实渲改更中性反射与不规则宽斑，固定窗RGB通道差66→30，雨污邻列描述指标1.924→.909；源现场雨污和颜色仍待现场，未通过审美。"
+    },
+    "cloud_independent_reopen_38_20270102": {
+      "status": "changes_needed",
+      "versions": 38,
+      "expanded_faces": 25156920,
+      "unique_evaluated_faces": 1322274,
+      "latest_batch": {
+        "versions": 12,
+        "expanded_faces": 14181418,
+        "unique_faces": 422066,
+        "topology_UV_material_flags": 0,
+        "unpacked_file_images": 0
+      },
+      "older_flags": "Only 4 edge-open intentional VIEW_ONLY lamp review planes across four older/day/night versions.",
+      "scope": "All received packages CRC/SHA and model hashes verified; actual Blender4.3.2 cold reopen. Repeated different versions, shared instances expanded and LOD models counted; not finished buildings or campus total. Visual/geographic approval still absent."
+    },
+    "sakura_avenue_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.njfu.edu.cn/DFS/file/2026/03/12/20260312154412555b9psgq.jpg",
+      "scope": "Real school spring view, powder-white branches; specific cultivar/tree position, full crown unverified",
+      "geometry": {
+        "branches": 53,
+        "open_flowers": 594,
+        "buds": 94,
+        "petals": 3440,
+        "stamens": 18170,
+        "cold_expanded_faces": 2852738
+      },
+      "review": "Real two views, thinner branching, changed round calyx to narrow throat, pliable buds, actual leaf/branch scans; petal crossing not fully validated. No seasonal coverage or final aesthetics."
+    },
+    "metasequoia_R4_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.mdpi.com/1999-4907/10/7/537",
+      "bark_source": "https://polyhaven.com/a/metasequoia_bark",
+      "materials": "CC0 real species scan 1.94m three 2K maps MD5, not campus trunk scan.",
+      "geometry": "R3/LOD vertex/UV transform data exactly retained; R4 only material. Actual cold reopen 8,458,318 expanded high and 2,580,358 expanded LOD",
+      "review": "Same lighting and cameras; alpha silhouette 100% for R3→R4 material change. Actual bark red-brown grooves closer, local plant age/lichen and photo verification pending. LOD R3 actual time 26.16/26.75s, no speedup claimed."
+    },
+    "dorm9_entrance_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.sohu.com/a/272472445_349989",
+      "photo": "https://5b0988e595225.cdn.sohucs.com/images/20181031/4c1b45b569ee49cba9dbabd6fa3feee8.jpeg",
+      "scope": "2018真实门厅写公寓九幢；当前具体GIS和照片日期现况未绑定",
+      "cold_reopen": {
+        "expanded_faces": 21812,
+        "flags": 0
+      },
+      "review": "R2实墙与过梁封原假露天缝180/180，真实门洞200/200仍开，实际红字尺寸改正，灰石墙材质提高纹理；玻璃无OIDN颗粒，低噪光学另试，不使用人物/公告真实内容。"
     }
   }
 }
