@@ -33,7 +33,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "R2以2025航拍、历史全景与入口实拍重建屋面和双立面；真实重开冻结2网格、R1 77网格保留，165屋面、108可见玻璃、150石板及44凹缝。22.05m最高仅试验，方向/尺寸/地面/其他面仍未核，未合并。",
+      "review_note": "R2以2025航拍、历史全景与入口实拍重建屋面和双立面；真实重开冻结2网格、R1 77网格保留，165屋面、108可见玻璃、150石板及44凹缝。22.05m最高仅试验，方向/尺寸/地面/其他面仍未核，未合并。 1/2收到R3幕墙及横带候选，哈希复核一致；真实完整结构与材质审查仍待完成。",
       "photo_needs": [
         "从屋檐端部垂直长边方向拍摄完整起伏屋面轮廓",
         "入口无人员遮挡的宽幅斜照，同时拍清台阶与广场接触、柱及玻璃分格；公共区域即可"
@@ -122,7 +122,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "12.29 独立立面及单窗样件实际重建、日光正斜近景实渲及重开验证；真实扫描墙、木材、凹入窗洞和实体玻璃。屋檐、玻璃反射及真实立面尺寸仍待实拍补证，整栋未通过、未合入。"
+      "review_note": "12.29 独立立面及单窗样件实际重建、日光正斜近景实渲及重开验证；真实扫描墙、木材、凹入窗洞和实体玻璃。屋檐、玻璃反射及真实立面尺寸仍待实拍补证，整栋未通过、未合入。 1/2收到R43并独立试作R44主坡厚度、R45/R46局部480片实体瓦；R46实渲重开、132480面，非整栋验收。"
     },
     {
       "id": "B624598673",
@@ -140,7 +140,7 @@
         "integration_and_performance": "pending"
       },
       "review_ref": "latest_review.new_library_A_facade_r4",
-      "review_note": "2026-12-30 独立主立面 R4 已建模与重开复验，未合入；34.9m 为整馆文献最高高度，不等于A馆各处实测。仅主立面试件，地理朝向、实际窗格、侧立面、屋顶和入口标识待核。不要把局部候选当成整体通过。",
+      "review_note": "2026-12-30 独立主立面 R4 已建模与重开复验，未合入；34.9m 为整馆文献最高高度，不等于A馆各处实测。仅主立面试件，地理朝向、实际窗格、侧立面、屋顶和入口标识待核。不要把局部候选当成整体通过。 1/2收到R6，四道竖口局部试配，哈希一致；不代表现场测量。",
       "photo_needs": [
         "同一位置正面全高照片，含地面及屋顶边缘",
         "入口正斜视、LIBRARY字标与幕墙分格",
@@ -163,7 +163,7 @@
         "integration_and_performance": "pending"
       },
       "review_ref": "latest_review.library_B_R4_independent_receipt",
-      "review_note": "本机R4已独立重开：11个R2和29个R3原网格保留，227玻璃及470石板通过实际射线，补B馆字标与通用环境反射试验；真实高度、朝向、侧面及入口位置未核，未合并。",
+      "review_note": "本机R4已独立重开：11个R2和29个R3原网格保留，227玻璃及470石板通过实际射线，补B馆字标与通用环境反射试验；真实高度、朝向、侧面及入口位置未核，未合并。 1/2收到R5，入口上方退进横窗局部试配，哈希一致；未合并。",
       "photo_needs": [
         "从两端拍摄B馆完整外立面并纳入A/B关系",
         "B馆入口、竖窗与门廊近景，标注拍摄朝向",
@@ -2880,6 +2880,106 @@
       "cc0_texture_analogue": "https://polyhaven.com/a/concrete_floor_02",
       "iterations": "R1程序材质、路边高差过大；R2真实扫描材质、贴地与法线修正。",
       "remaining": "独立原点试件，未确定GIS位置、真实尺寸、排布或渗透性能。草地是展示参照，近景纹理仍需审美调整；云端4.3.2重开通过，本机5.3.1尚未复验。没有合并或审美通过。"
+    },
+    "codex_receipt_20270102": {
+      "date": "2027-01-02",
+      "status": "receipt_hash_verified_aesthetic_pending",
+      "scope": "本机38轮独立建模交付（含撤回/过程版本）逐一读取实际文件及对应QA模型SHA-256，均一致。不是38栋或38项最终通过。",
+      "verified_rounds": 38,
+      "qa_file_model_hash_match": 38,
+      "source_master_sha_unchanged": true,
+      "latest_independent_versions": [
+        {
+          "task": "B335163146",
+          "revision": "R3",
+          "scope": "上层幕墙、横带",
+          "sha256": "aeb9780e77608288b7ad03dee7bcb54c3fbfbb30fc6263044a9fb039cea7ea79"
+        },
+        {
+          "task": "X_BRIDGE",
+          "revision": "R6",
+          "scope": "历史石栏板石材，未绑定位置",
+          "sha256": "446e601bd14f95e3046b01dc174b71ffd7315926a605e666894ae375c09bb899"
+        },
+        {
+          "task": "X_TREE",
+          "revision": "R8",
+          "scope": "地球仪后侧针叶树单株形态",
+          "sha256": "de163ba7c1f392fdbb596c3a436bea2a7a3b9874e98d92d479cabd4e5546d81e"
+        },
+        {
+          "task": "OSM384126647",
+          "revision": "R5",
+          "scope": "西潭木亭屋面木构试配",
+          "sha256": "7da8bdcf845033518679886a0847a610a50279b2d4b95eadcd422421dac96854"
+        },
+        {
+          "task": "B624598675",
+          "revision": "R5",
+          "scope": "新馆B入口后退横向高窗",
+          "sha256": "88274e9eb2650986d4176bff5a8af988c1803f9a0d312e7d2fe05eda90c4f238"
+        },
+        {
+          "task": "B624598673",
+          "revision": "R6",
+          "scope": "新馆A侧墙4道竖口",
+          "sha256": "a119e7985827e2519162cdb7ebb5147bed05f6ad3fda6ca4c6c8b41a78d09eb3"
+        },
+        {
+          "task": "B384126646",
+          "revision": "R43",
+          "scope": "老馆山墙与屋檐封口",
+          "sha256": "fed649eba430754c2852d0f90eff8ec135a36afc1da5b8cb4c98a0d3bba3c6c9"
+        }
+      ],
+      "limitations": "哈希验收只检查实际收到的文件，既不代表已独立重开每轮，也不代表现场测量、照片授权、双人审美或整校合并。电影漫游工程单独保留。"
+    },
+    "old_library_roof_detail_20270102": {
+      "date": "2027-01-02",
+      "task": "B384126646",
+      "status": "independent_technical_candidate_not_merged",
+      "reference": [
+        "https://www.njfu.edu.cn/xywh/xyfg/20210205/i190593.html",
+        "https://commons.wikimedia.org/wiki/File:NFU_old_library.png"
+      ],
+      "R44": {
+        "source_faces": 19978,
+        "closed_faces": 40940,
+        "source_boundary_edges": 984,
+        "candidate_boundary_edges": 0,
+        "original_meshes_preserved": 494,
+        "outer_vertex_error_m": 0,
+        "thickness_trial_m": 0.025,
+        "sha256": "fdc307da3b371dd584f3ff9dcddec4d152d488d51019366310e2fd05d75c4cd9",
+        "remaining": "30条亮缝射线仍先命中原覆瓦；不宣称亮缝已经消除。"
+      },
+      "R45": {
+        "tile_count": 480,
+        "source_faces": 1920,
+        "new_faces": 43200,
+        "thickness_trial_m": 0.009,
+        "bevel_m": 0.0008,
+        "closed_components": 480,
+        "packed_images": 3,
+        "sha256": "c62594c66161265e06d06f2f045707d0b2894ea4e4a94a84ef413ad13e0bc8e0",
+        "review": "新旧同机位实渲，扫描色斑较重，继续调整。"
+      },
+      "R46": {
+        "tile_count": 480,
+        "faces": 132480,
+        "closed_components": 480,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "zero_area": 0,
+        "packed_images": 3,
+        "cross_section_points": 17,
+        "longitudinal_rows": 3,
+        "old_control_nearest_m": 0.00062118,
+        "sha256": "836de56d38970fda91c236b6770f0f5c35ee460756f99b35b66064021668c9ce",
+        "actual_reopen": "Blender 5.3.1 CPU单线程、同机位同光照A/B/C 800×520 20spp已实渲；降低斑驳，平顺瓦面。",
+        "reference_material": "https://polyhaven.com/a/grey_roof_tiles"
+      },
+      "limitations": "480片来自已有模型的真实世界坐标局部试样。不是整屋覆盖或现场实测。厚度、曲面、扫描材质和颜色均试配，未获两位独立审美通过，不能直接合并。"
     }
   }
 }
