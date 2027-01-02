@@ -408,7 +408,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B160773491.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -416,7 +416,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 2027-01-02：南林大厦历史门面R2，2732实体砖；2026更新改造范围不等于已完成现状。",
+      "review_ref": "latest_review.third_cloud_receipts_20270102"
     },
     {
       "id": "B339293932",
@@ -472,7 +474,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296869.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -480,7 +482,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
     },
     {
       "id": "B339296870",
@@ -520,7 +524,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296880.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -528,7 +532,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
     },
     {
       "id": "B339296881",
@@ -536,7 +542,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296881.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -544,7 +550,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
     },
     {
       "id": "B339296897",
@@ -701,7 +709,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298072.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -709,7 +717,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 2027-01-02：超市R3 2026公开招租可见门面，真实扫描、实渲，字体接缝及反射待修。",
+      "review_ref": "latest_review.third_cloud_receipts_20270102"
     },
     {
       "id": "B339298073",
@@ -717,7 +727,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298073.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -725,7 +735,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
     },
     {
       "id": "B339298074",
@@ -749,7 +761,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298075.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -757,7 +769,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
     },
     {
       "id": "B339298076",
@@ -961,7 +975,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126619.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -969,7 +983,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 2027-01-02：二村实际2024圆牌确证，R2独立局部真实雨痕过渡修正。",
+      "review_ref": "latest_review.third_cloud_receipts_20270102"
     },
     {
       "id": "B384126620",
@@ -3615,6 +3631,91 @@
         "B384126626"
       ],
       "limitation": "B638/639相接边保留；72m长楼B628/B630与多数34–47m口径不同。没有对单栋材料做虚假认定。"
+    },
+    "village_lift_tower_R2_20270102": {
+      "date": "2027-01-02",
+      "status": "awaiting_evidence",
+      "source": "https://www.njfu.edu.cn/DFS/file/2023/03/02/2023030216170000956dzrc.png",
+      "model_sha256": "9fb010a044d480306992eb7505cdb9629972d8613473d380dbca22e8997f35e7",
+      "scope": "官方照片右侧灰蓝立面电梯塔可见片段，不推断隐藏底层、层数、具体楼号。六道试验面板分缝、五道短暗口、真实深凹口边各部件。",
+      "meshes": 66,
+      "faces": 6468,
+      "slit_backing_first_hits": 45,
+      "scanned_material_meshes": 33,
+      "uv_faces_checked": 3234,
+      "uv_degenerate": 0,
+      "scan": "https://polyhaven.com/a/blue_metal_plate",
+      "material": "原实际2K颜色、法线、粗糙度MD5核对；裁掉原扫描板缝，淡灰蓝调整。R1局部纹理过强、块边突变，R2连续米制UV、降低扫描斑驳和真实微表面。实际同机位渲染查看，R2几何不变。",
+      "limitations": "实际面板尺寸、材质/暗口用途和楼号不明，非整栋/未合并。"
+    },
+    "third_cloud_receipts_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "items": [
+        {
+          "id": "B339298072",
+          "name": "南林超市 R3",
+          "model_sha256": "940d66b510b54fe6e041d53029ecacfc03488cd71026679cd46a669dfd6d61b6",
+          "source": [
+            "https://gzc.njfu.edu.cn/zcgl/zcczcj/20260601/i358929.html",
+            "https://cq.jscq.com.cn/si/LbFiles/fwcz_bdtp_zspl/32579/3.jpg"
+          ],
+          "faces": 28412,
+          "meshes": 268,
+          "packed_2k_maps": 3,
+          "structural_checks": 104,
+          "limitation": "2026招租证明南林超市二食堂店一层310.75㎡，原轮廓约530.04㎡，只做可见门面。灰浆/绿色门楣颜色两次修正；字形12局部接缝、玻璃噪声仍待修。"
+        },
+        {
+          "id": "B160773491",
+          "name": "南林大厦历史酒店入口 R2",
+          "source": [
+            "https://pavo.elongstatic.com/i/tHotel800_600/nw_000daP6K.jpg",
+            "https://njggzy.nanjing.gov.cn/njweb/fjsz/068001/068001002/20260714/dda9e991-dd4e-45a7-abe2-403e8306166b.html",
+            "https://lib.njfu.edu.cn/DFS/file/2019/03/20/20190320140255226mxi5n9.pdf#page=22"
+          ],
+          "faces": 84530,
+          "meshes": 284,
+          "actual_small_tiles": 2732,
+          "rays": 141,
+          "column_contact": 2,
+          "limitation": "确认饭店B160773491与研究生25层塔非同址；2026公告为内部装修改造，旧照片仅历史门面可见部分，实际层数和改造后状态不确认。实际试渲偏暗，待修审。"
+        },
+        {
+          "id": "B384126619",
+          "name": "二村餐厅局部 R2",
+          "model_sha256": "7b9abc586603e691cd603486214ec469cb2811dd70c2c998026d09c7f737d868",
+          "source": [
+            "https://pic.ejy365.com/cqjy/upload/doc/2024/11/04/0ff050a0745a4bb3bc59f7713a3a53a8.jpg",
+            "https://api.openstreetmap.org/api/0.6/way/384126619/full.json"
+          ],
+          "faces": 29830,
+          "meshes": 291,
+          "window_and_backing_holes": 196,
+          "glass_rays": 162,
+          "guard_connection": 88,
+          "material_fix": "R2几何UV和贴图哈希不变，仅修R1窗下矩形硬截止，连续雨痕衰减；同机位样本边界RGB平均变化13.19→3.67，仅比较渲染，无物理色准。",
+          "limit": "可见2024实景局部，玻璃噪点、尺寸和现状待核，非整楼。"
+        }
+      ],
+      "note": "实际渲染均各自完成，候选需本机独立复开再继续。未公开私有文件。"
+    },
+    "dorm_5_10_12_and_graduate_evidence_20270102": {
+      "date": "2027-01-02",
+      "status": "awaiting_evidence",
+      "source": [
+        "https://xxgk.njfu.edu.cn/DFS/file/2024/01/02/20240102162010010mdy1kz.pdf#page=8",
+        "https://www.njfu.edu.cn/nlxw/20241129/i324507.html",
+        "https://html.rhhz.net/linyekexue/html/2014-2-99.htm"
+      ],
+      "ids": [
+        "B339296869",
+        "B339298073",
+        "B339298075",
+        "B339296880",
+        "B339296881"
+      ],
+      "result": "5、10和12栋确实有楼号/GIS；12栋OSM=6层需实拍，5/10无直接楼号+立面图。研楼2024活动实拍可证高层实际局部；A/B两轮廓独立，A可能主体B可能裙楼是地理假设，未正式绑定，勿重复套用高层样件。"
     }
   }
 }
