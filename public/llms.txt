@@ -17,6 +17,7 @@
 - [基础工程下载](https://njfu-campus-cobuild.pages.dev/download.html) · [推荐完整 Release](https://github.com/1linkious1/njfu-campus-digital-twin/releases/tag/v0.2.1)
 - [版本及补丁索引](https://njfu-campus-cobuild.pages.dev/patches/index.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/patches/index.json)
 - [逐资产质量审查、限制与补拍需求](https://njfu-campus-cobuild.pages.dev/quality/asset-review.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/quality/asset-review.json)
+- [Blender 材质、UV、几何只读入库检查器](https://njfu-campus-cobuild.pages.dev/quality/VALIDATOR_README_zh.md) · [GitHub脚本](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/quality/validate_blender_asset.py)。提交模型前运行，ERROR不得通过，REVIEW须独立核查；技术自测不代表审美或测绘通过。
 - [渲染复现规范](https://njfu-campus-cobuild.pages.dev/rendering/README.md) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/rendering/README.md) · [复刻检查](https://njfu-campus-cobuild.pages.dev/rendering/REPRO_CHECK.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/rendering/REPRO_CHECK.json)
 - [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin)
 - QQ群 1135618616
