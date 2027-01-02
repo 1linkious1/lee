@@ -5380,6 +5380,53 @@
       "real_render": true,
       "relative_color_diagnostic": "同机位未标定5区差72.10→43.67→18.80；R3原资产世界几何/UV/拓扑相同",
       "gis_candidate": "OSM B335163146西南短边1候选80.09m，12张Esri真实卫星和实际照片支持场景关系，精确门位待证。"
+    },
+    "main_teaching_R9_R10_full_facade_review_20270102": {
+      "status": "changes_needed",
+      "scope": "本机Blender5.3.1在R7全栋+未批准R5门廊的新审查副本中，实体小砖与13凸柱帽、真实材质颜色和开窗。原R7与原校园工程不变。",
+      "actual_R9_new_closed_tiles": 9670,
+      "rejected_hidden_tiles": 78,
+      "actual_R9_support_succeeded": 9670,
+      "maximum_support_error_mm": 0.07486343383789062,
+      "raised_capitals": 13,
+      "actual_R9_window_BVH_overlap_pairs": 0,
+      "old_meshes_and_UV_preserved": 129,
+      "actual_R9_added_faces": 58098,
+      "local_R9_render": true,
+      "material_note": "旧矿物色节点Value1.9–2.23及近白常量导致过白，调整实际扫描色/法线、深棕窗框、玻璃内反照和局部墙脚旧化，同光同相机。",
+      "actual_R10_opened_8mm_panes": 6,
+      "actual_R10_moved_glass_vertices": 48,
+      "actual_R10_other_glass_vertices_preserved": 7344,
+      "actual_R10_new_closed_sash_bars": 24,
+      "actual_R10_wall_sill_intersections": 0,
+      "limitations": "历史照片支持可见开窗位置模式，试验角度与现时状态未核；仅临庭院中央立面新增砖、凸块，不虚构侧背立面或全楼测量，仍未审美批准。"
+    },
+    "bio_left_lower_R3_20270102": {
+      "status": "changes_needed",
+      "actual_objects": 266,
+      "actual_faces": 26068,
+      "real_render": true,
+      "scope": "2018历史左下门廊独立可见部分，修实际边框/支撑接口，不是全楼；北向轴候选投影在B339297727边7–8、距中点8.41m，不是门位",
+      "actual_interface_tests": 164,
+      "actual_support_tests": 79,
+      "actual_thickness_tests": 100,
+      "limitations": "玻璃噪点光色、原记录年份、精确位置与当前状况未有效验收。"
+    },
+    "gym_flat_entry_R5_20270102": {
+      "status": "changes_needed",
+      "actual_meshes": 494,
+      "actual_faces": 16716,
+      "real_render": true,
+      "scope": "平直端独立入口，实际楼梯13级试样（不构成测绘/安全设计），第一台阶过高已修，开放下柱廊",
+      "limitations": "灯光反射还需实物，候选朝向E1，位置未知；未合并。"
+    },
+    "library_A_glazed_entrance_R5_20270102": {
+      "status": "changes_needed",
+      "actual_meshes": 205,
+      "actual_faces": 7210,
+      "real_render": true,
+      "fix": "6纵框原穿横梁，12独立分段实体端面接触；72实际端面、252玻璃厚度、336密封实际测试；同机位实际图黑方孔消失。",
+      "limitations": "R2西边试位历史副本不是R5准确坐标，仍需尺寸和现场颜色。"
     }
   }
 }
