@@ -4367,6 +4367,72 @@
         "flags": 0
       },
       "review": "真实开放格栅1200开格1128交叉、玻璃柜/木边；实际同机位5组相对色差31.10→38.63→12.43，R2有退步已纠正。实际尺度/材质/完整场景仍未知。"
+    },
+    "cloud_independent_reopen_26_20270102": {
+      "status": "changes_needed",
+      "batches": [
+        {
+          "versions": 12,
+          "expanded_faces": 3394870,
+          "unique_faces": 422996
+        },
+        {
+          "versions": 10,
+          "expanded_faces": 7368930,
+          "unique_faces": 265510
+        },
+        {
+          "versions": 4,
+          "expanded_faces": 211702,
+          "unique_faces": 211702
+        }
+      ],
+      "total_versions": 26,
+      "total_expanded_faces": 10975502,
+      "total_unique_faces": 900208,
+      "actual_cold_reopen": "Blender4.3.2 CPU1; all ZIP CRC and SHA, source model SHA verified. No asset nonmanifold/degenerate or missing UV/material flags; open preview ground datum four boundary edges in lamp review scenes explicitly nonasset. Source candidate and LOD/lighting versions repeated in count, not count of buildings or completed assets; no final aesthetic approval."
+    },
+    "metasequoia_EastGate_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.mdpi.com/1999-4907/10/7/537",
+      "scope": "2018东门内小片实测样地水杉107株，不能代表全校园。2.08m中冠独立截段、无精确株号与定位。",
+      "cold_reopen": {
+        "expanded_faces": 3364086,
+        "unique_meshes": 13,
+        "topology_flags": 0,
+        "leaf_count": 97966
+      },
+      "review": "真对生针叶、157枝管、2016羽枝和实际扫描类比。R2较R1灰褐偏色明显改善，微距仍偏硬；真实物种样地对证但不宣称实际单树枝态，未合并。"
+    },
+    "canteen2_curve_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.sohu.com/a/361516339_750655",
+      "photo": "https://5b0988e595225.cdn.sohucs.com/images/20191219/14d190be7ece45c69cde8bc8b6f59f22.jpeg",
+      "scope": "2016历史正面弧面照片与原2023侧面R2独立（不重叠），现貌2022改造后需核。",
+      "local_cold_reopen": {
+        "model_faces": 72706,
+        "asset_report_faces": 72306,
+        "notes": "额外审查背景计入场景；无几何/UV旗标"
+      },
+      "checks": "96/96石板，84/84玻璃，93/93真实缝，20/20柱标高；实际6中央、4翼窗格分段比例。候选，不整楼合并。"
+    },
+    "west_gate_lamp_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://waiyuan.njfu.edu.cn/DFS/file/2025/12/12/20251212162713376ppskqy.jpg",
+      "scope": "真实25西门整张照片可辨金饰分叉灯具局部；实际纹章身份基础尺寸不可确认",
+      "structure": "R2 457真实网格48878面，13灯臂/28卷饰/360浮雕接触；R3保持全部实际几何，5实际可见球罩光学模拟。",
+      "actual_review": "日夜实体光学试验，内部灯芯/点源及功率色温仅VIEW_ONLY，不声称实测瓦数。R3A温暖但内芯热点/暗部反馈，继续漫射光学。"
+    },
+    "new_playground_wall_R1_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.njfu.edu.cn/nlxw/20221128/i265092.html",
+      "scope": "新操场观众侧不规则石砌挡墙、连续压顶、栏杆可见；不是多层虚构座椅，确切位置/尺寸待证",
+      "geometry": {
+        "meshes": 134,
+        "evaluated_faces": 9493,
+        "checks": "48石面/48嵌入/198砂浆/55栏杆"
+      },
+      "review": "R1实图独立层次但石多边形过规整、缝深偏黑、压顶过厚，R2纠正。2018不同光照参考不能当现场色卡。"
     }
   }
 }
