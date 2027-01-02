@@ -3,10 +3,11 @@
 本仓库是南京林业大学新庄校区学生自发的数字孪生艺术重建。所有任务默认未完成或待实拍核实，不把近似艺术成果称为精确测绘。
 
 ## 读任务
-- 先读 [全部任务索引](public/tasks/index.json) 或 https://njfu-campus-cobuild.pages.dev/tasks/index.json
-- 独立任务规格：`public/tasks/<TASK_ID>.json`（公开 URL /tasks/<TASK_ID>.json）。选一个任务，不擅自扩大范围。
-- 基准工程 v0.2.0：https://njfu-campus-cobuild.pages.dev/download 。Blender 5.3.1。
-- 使用 [差分模板](public/delta_manifest_template.json)。仅在副本制作，不覆盖工程；对齐原世界坐标，1单位=1米，X东/Y北/Z上。
+- 先读 [全部任务索引](./tasks/index.json) 或 https://njfu-campus-cobuild.pages.dev/tasks/index.json
+- 独立任务规格：`./tasks/<TASK_ID>.json`（公开 URL /tasks/<TASK_ID>.json）。选一个任务，不擅自扩大范围。
+- 任务坐标基准 v0.2.0（保留旧任务 ID 和坐标）；新同学推荐完整工程 v0.2.1，已有该版可选用 v0.2.2 小补丁。Blender 5.3.1。下载见 https://njfu-campus-cobuild.pages.dev/download.html；补丁顺序以版本索引为准。提交时记录实际打开的 .blend SHA256 和已应用的补丁顺序、哈希。
+- [版本与补丁索引](./patches/index.json) · [逐资产审查与待核实项](./quality/asset-review.json) · [渲染复现规范](./rendering/README.md)。候选或技术复验通过不等于审美通过或已合并。
+- 使用 [差分模板](./delta_manifest_template.json)。仅在副本制作，不覆盖工程；对齐原世界坐标，1单位=1米，X东/Y北/Z上。
 
 ## 验收
 必须先核对用户提供的真实照片和授权，未经验证明确标记；不要用AI生成场景冒充实拍。实景采集注意公共区域和隐私。着重比例、实际窗洞、立面凹凸、檐口、地面与植物形态、合理材质和不均匀磨损。资产必须可安全打开，打印运行检查结果；不能假称已执行或实测。
