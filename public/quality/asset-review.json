@@ -55,7 +55,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "12.29 独立三跨三层样件，保留原 GIS 临池边坐标：连续梁柱、真实窗洞及矿物 PBR、板缝、实体栏杆连接。模型重开与72个玻璃窗洞光线检测通过；不含实地测绘尺寸或整栋审核，尚未合入。需要同学补拍临池立面正面、侧面、楼层近距与窗框实际尺寸。 2027-01-02：教5东侧正门中央玻璃塔R2实际照片候选，几何材质通过技术检查，蓝灰反射仍需精修。",
+      "review_note": "12.29 独立三跨三层样件，保留原 GIS 临池边坐标：连续梁柱、真实窗洞及矿物 PBR、板缝、实体栏杆连接。模型重开与72个玻璃窗洞光线检测通过；不含实地测绘尺寸或整栋审核，尚未合入。需要同学补拍临池立面正面、侧面、楼层近距与窗框实际尺寸。 2027-01-02：教5东侧正门中央玻璃塔R2实际照片候选，几何材质通过技术检查，蓝灰反射仍需精修。 1/2核心玻璃R4新增真实收口与折面退让楼板、型材亮边和支撑，实渲相对色差改善，仍未审美与实地验收。",
       "current_evidence_caution": {
         "source": "https://gsnfu.njfu.edu.cn/DFS/file/2025/04/07/20250407171502390mzi9ac.pdf#page=2",
         "detail": "2025-04-04至05-10学校公告计划换玻璃、外机支架及空调安装，不能据旧照推断改造完成或具体哪一侧。",
@@ -64,7 +64,7 @@
           "玻璃、窗框、外机及支架（仅公众可见外观）"
         ]
       },
-      "review_ref": "latest_review.teach5_R2_glass_20270102"
+      "review_ref": "latest_review.teach5_R4_optics_20270102"
     },
     {
       "id": "B339297728",
@@ -431,15 +431,17 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339293932.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
-        "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "changes_needed",
+        "material_and_weathering": "changes_needed",
+        "lighting_and_contact": "changes_needed",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "2018历史国际生住宿照片可证错落楼体和凹窗，独立R2消除R1黑边，通过本机复开，具体GIS/当前外观仍待确认，不整楼合并。",
+      "review_ref": "latest_review.dorm932_R2_20270102"
     },
     {
       "id": "B339296867",
@@ -644,7 +646,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": "已核对原GIS B339297723 与 amenity=college way 380371969（化工楼）点坐标完全相同，仅反向顺序；实际选定建筑层2m网格447/447命中该源代理。南林档案馆2022校史（https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm）确认历史林化楼为教2号楼；门牌、现状尺寸及完整立面待确认，保留B339297723任务ID，不新增重复模型，不代表审美通过。"
+      "review_note": "已核对原GIS B339297723 与 amenity=college way 380371969（化工楼）点坐标完全相同，仅反向顺序；实际选定建筑层2m网格447/447命中该源代理。南林档案馆2022校史（https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm）确认历史林化楼为教2号楼；门牌、现状尺寸及完整立面待确认，保留B339297723任务ID，不新增重复模型，不代表审美通过。 2027-01-02：2026林化楼实际外观局部R1接收并本机复开0硬错；正/近真实渲染发现玻璃过黑、墙面偏洁净、铭牌未补，继续R2。",
+      "review_ref": "latest_review.linhua_R1_20270102"
     },
     {
       "id": "B339297729",
@@ -1530,7 +1533,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "现有两个树叶真实遮罩接线验证：遮罩是数据而非颜色，独立样件修正色彩空间并以实际渲染核查。树种与树形仍待现场照片，不代表整株通过；未合入。 1/2收到R8/LOD并独立重算同机位轮廓交并比约99.77%，还需实地树种与视角/性能核对。",
+      "review_note": "现有两个树叶真实遮罩接线验证：遮罩是数据而非颜色，独立样件修正色彩空间并以实际渲染核查。树种与树形仍待现场照片，不代表整株通过；未合入。 1/2收到R8/LOD并独立重算同机位轮廓交并比约99.77%，还需实地树种与视角/性能核对。 1/2新增树干根颈R2真实扫描置换及冠枝R2真枝/叶实例，实渲修正根形与密度；不定物种或位置，未整株合并。",
       "independent_conifer_candidate": {
         "date": "2026-12-29",
         "version": "R5",
@@ -1583,7 +1586,8 @@
           ]
         },
         "limitations": "600k物理针叶及补充真实CC0枝叶atlas构成近/中距样件；不可直接全校重复，以LOD/实例性能门槛及实拍树种/比例/位置复核为必需，未合并或发布。"
-      }
+      },
+      "review_ref": "latest_review.roadside_tree_trunk_R2_crown_R2_20270102"
     },
     {
       "id": "X_SHRUB",
@@ -1611,7 +1615,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "地球仪西北侧独立4.74m样段保留原GIS位置，286块实体错缝砖、8个路缘段及真实扫描路面，五轮实际干湿试渲。实际砖尺寸和雨天积水照片仍待补证，不代表全道路通过。",
+      "review_note": "地球仪西北侧独立4.74m样段保留原GIS位置，286块实体错缝砖、8个路缘段及真实扫描路面，五轮实际干湿试渲。实际砖尺寸和雨天积水照片仍待补证，不代表全道路通过。 1/2林化楼照片对应独立路缘R4真实位移与分块；真实复开0错误，36侧面/126接地射线，实图修复黑面；具体位置和尺寸待核。",
       "road_network_coverage": {
         "date": "2026-12-29",
         "status": "changes_needed",
@@ -1645,7 +1649,8 @@
         "method": "每条GIS中心线等弧长<=2m中点，实际可见原Blender网格垂直射线；单独区分背景、硬地和DEM，横向±1m诊断不是路宽实测。353个校内窄path偏移不命中不是中心线缺失；3段服务路4个点需要实拍、路宽与转角核验。32整段在校界外，仅背景并不盲删。",
         "source_sha_unchanged": true,
         "limitations": "不等于实地路面、真实坡度、通行或材质审美验收。"
-      }
+      },
+      "review_ref": "latest_review.road_edge_R4_20270102"
     },
     {
       "id": "X_WET",
@@ -3956,6 +3961,105 @@
         "raised_roof_room": 0.4044832872998619
       },
       "limitation": "屋面与GIS数值复核并非现实测绘；入口雨棚、台阶、檐额和屋顶房体超轮廓情况需要实拍及现场邻接确认。已打包独立私有审查集合，不上传或覆盖原总工程，不作自动合并。"
+    },
+    "road_edge_R4_20270102": {
+      "status": "candidate",
+      "source": "2026林化楼实拍 https://q6.itc.cn/q_70/images03/20260713/e0fd88f4dda242e9a77c99b0a6c429d8.jpeg",
+      "scope": "独立约6m试验路缘段，不定位或实测",
+      "geometry": {
+        "asphalt_top_faces": 36600,
+        "road_grid_m": 0.02,
+        "curbs": 12,
+        "individual_pavers": 30,
+        "packed_2k_scan_maps": 8
+      },
+      "actual_gate": {
+        "hard_errors": 0,
+        "review": 0,
+        "info": 0,
+        "side_hits": "36/36",
+        "support_hits": "126/126",
+        "max_air_gap_mm": -1.079
+      },
+      "actual_review": "R3实图发现与路缘侧面重叠导致黑色；R4拆分地基，实际同机位黑面消失。需真实路宽、路缘尺寸、土面和风化复照，未合并。",
+      "model_sha256": "62e86a8cfbd968ca34a4cdb56212deddf7353f49155cddabce1ad760df13618f",
+      "scan_sources": [
+        "https://polyhaven.com/a/asphalt_01",
+        "https://polyhaven.com/a/concrete_pavement_02"
+      ]
+    },
+    "linhua_R1_20270102": {
+      "status": "changes_needed",
+      "scope": "2026实拍确认林化楼局部，原B339297723与B380371969同环，不重复；当前未对齐完整GIS",
+      "source": "https://q6.itc.cn/q_70/images03/20260713/e0fd88f4dda242e9a77c99b0a6c429d8.jpeg",
+      "local_reopen": {
+        "scene_meshes": 590,
+        "evaluated_faces": 58704,
+        "technical_hard_errors": 0
+      },
+      "review": "实际正/近渲染，窗玻璃过黑、墙面整洁、铭牌只有蓝底，继续R2；未通过审美。"
+    },
+    "teach5_R4_optics_20270102": {
+      "status": "changes_needed",
+      "scope": "真实照片支持核心玻璃塔局部；内部光学试验非测绘",
+      "geometry": {
+        "original_meshes": 54,
+        "original_faces": 20868,
+        "new_meshes": 37,
+        "new_faces": 3962,
+        "cap_contact": "60/60",
+        "clearance": "16/16",
+        "support": "36/36"
+      },
+      "technical_gate": "0E/0R/0I（独立云端）",
+      "actual_render": "同机位615×750 16bit，32样本；相对8组RGB差33.02→22.29→20.06，5玻璃24.43→23.07；仍上部中心偏暗、反射和实际内部待核。未合并。"
+    },
+    "dorm932_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://ieceng.njfu.edu.cn/engnew/uploads/image/20180226/1519635270.jpg",
+      "scope": "2018历史国际生住宿外立面局部，B339293932高置信候选但实际位置/现状需验证",
+      "local_reopen": {
+        "meshes": 235,
+        "faces": 19718,
+        "zero_degenerate": true,
+        "zero_nonmanifold": true
+      },
+      "actual_checks": "108窗洞射线、3基座接地，R1黑条同机位R2消除；窗型仍过度规律，未合并。"
+    },
+    "roadside_tree_trunk_R2_crown_R2_20270102": {
+      "status": "changes_needed",
+      "source": "2026林化楼照片树荫局部；具体树种/尺寸待测",
+      "trunk": {
+        "actual_mesh_faces": 84482,
+        "ground_contacts": "384/384",
+        "packed_scan_maps": 4,
+        "scan": "https://polyhaven.com/a/bark_platanus"
+      },
+      "crown": {
+        "branches": 955,
+        "wood_faces": 56634,
+        "linked_leaf_instances": 9356,
+        "shared_leaf_meshes": 3,
+        "underlying_leaf_faces": 900,
+        "expanded_leaf_faces": 2806800,
+        "branch_contacts": "954/954",
+        "leaf_stems": "9356/9356"
+      },
+      "review": "树根/枝冠分别独立，实渲修正首版薄尖裙摆、疏叶和色彩；根部UV扭曲、枝条规律及真实树种/尺寸仍未确认。非整树、不定位、不合并。"
+    },
+    "teach5_annex_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "503/504/506阶梯教室组团局部，照片与组团高置信但特定单体未确；独立，不绑ID",
+      "geometry": {
+        "entities": 447,
+        "evaluated_faces": 66306,
+        "step_rays": "126/126",
+        "structure_contacts": "83/83",
+        "rail_contacts": "28/28",
+        "R2_material_assignments": 246,
+        "R2_geometry_unchanged": true
+      },
+      "review": "R2保留原几何UV与变换，实际渲染加入檐底水迹/台阶磨损；后部遮阴仅VIEW_ONLY，空间未实测，未合并。"
     }
   }
 }
