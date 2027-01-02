@@ -39,12 +39,28 @@
   "independent_reviewers": [],
   "actual_validation": {
     "status": "not_run",
-    "log": ""
+    "log": "",
+    "receipt_key": "",
+    "opened_blend_sha256": "",
+    "blender_version": "",
+    "checker_sha256": "",
+    "run_at_utc": "",
+    "exit_code": null,
+    "report": "",
+    "report_sha256": "",
+    "scope": "open_integrity_smoke_only"
   },
   "known_unverified": [],
   "base_file_name": "NJFU_Community_Base_v0.2_ReadyView.blend",
   "base_file_sha256": "",
   "prerequisite_patches": [],
   "render_recipe": "",
-  "input_fingerprint_notes": "Record actual locally opened .blend SHA256; include each prerequisite patch version and hash in order. Before importing, verify file hash or documented geometry-equivalent base; do not apply blindly."
+  "input_fingerprint_notes": "Record actual locally opened .blend SHA256; include each prerequisite patch version and hash in order. Before importing, verify file hash or documented geometry-equivalent base; do not apply blindly.",
+  "candidate_revision": "",
+  "receipt_key": "",
+  "author_self_test": {
+    "status": "not_run",
+    "log": ""
+  },
+  "review_receipt_notes": "维护者填入 receipt_key；独立审核记录和实际运行回执均须绑定该键。旧清单仍可阅读，但未绑定的通过记录须重新审核。详见 MERGE_PIPELINE.md。"
 }
