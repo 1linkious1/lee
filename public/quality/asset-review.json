@@ -5800,6 +5800,35 @@
       ],
       "actual_AC_samples": 96,
       "limitations": "保留RAW线性源，真实厂家和反光环境未知，不声称最终审美或准确位置。"
+    },
+    "teach5_historical_pond_facade_R7_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "scope": "两位独立实渲审查指出上部窗间竖墩太瘦。2011透视校正源照片粗净窗/轴距约0.85–0.88，R5候选0.925，R7实体试拟0.869；保留R5下部修复，未增加楼层。",
+      "actual_solid_upper_infill_components": 170,
+      "real_wall_infill_rays": 170,
+      "actual_opening_rays": 255,
+      "actual_8mm_glass_rays": 340,
+      "actual_upper_rail_support_rays": 225,
+      "visible_faces_including_review_context": 30708,
+      "world_positive_closed_components": 3976,
+      "hard_flags": 0,
+      "unpacked_images": 0,
+      "actual_same_native_region_render": "390×336原像素区域，40采样实际Cycles 74.2s",
+      "independent_review": "独立审图确认R7窗带收窄和竖墙比例较2011实照更接近；玻璃仍均匀暗灰，缺乏连续环境反射和真实室内明暗，最终审美不通过。",
+      "limitations": "净窗比仅相对照片试样非实测，R6假定反射体未合并，真实地理边E10候选未归位，原工程未改。"
+    },
+    "night_128_candidate_reopen_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "previous_versions": 127,
+      "cumulative_candidate_versions": 128,
+      "new_root_direct_R7": 1,
+      "actual_R7_visible_faces": 30708,
+      "actual_R7_positive_components": 3976,
+      "actual_R7_gate_flags": 0,
+      "actual_R7_unpacked_images": 0,
+      "limitations": "累计128候选版本（含重复和失败中间版），不等于128建筑，不代表整校总体面数，未最终审美或真实现场归位，未合并。"
     }
   }
 }
