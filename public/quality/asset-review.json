@@ -3714,7 +3714,42 @@
           "limit": "可见2024实景局部，玻璃噪点、尺寸和现状待核，非整楼。"
         }
       ],
-      "note": "实际渲染均各自完成，候选需本机独立复开再继续。未公开私有文件。"
+      "note": "实际渲染均各自完成，候选需本机独立复开再继续。未公开私有文件。",
+      "local_verification": {
+        "date": "2027-01-02",
+        "files_verified": 5,
+        "blender": "5.3.1",
+        "items": [
+          {
+            "name": "羽毛球馆R3",
+            "faces": 67070,
+            "defects": 0
+          },
+          {
+            "name": "超市R3",
+            "faces": 28412,
+            "degenerate_text_faces": 12,
+            "after": "R5独立修复清零"
+          },
+          {
+            "name": "南林大厦R2",
+            "faces": 84530,
+            "defects": 0
+          },
+          {
+            "name": "二村餐厅R1/R2",
+            "faces": [
+              29992,
+              29992
+            ],
+            "defects": 0,
+            "includes_visualization_helpers": true
+          }
+        ],
+        "total_all_local_receipt_versions": 13,
+        "local_evaluated_faces": 864984,
+        "limitation": "含历史版本和审查背景/遮挡对象，不能当已完成13座楼。"
+      }
     },
     "dorm_5_10_12_and_graduate_evidence_20270102": {
       "date": "2027-01-02",
@@ -3768,7 +3803,19 @@
         "review": 0,
         "info": 0
       },
-      "limit": "技术门槛自动阻止材料缺失/UV退化与不便携贴图等硬错，低面体块与未知节点单列人工审查；所有报告实景与审美=NOT_EVALUATED，严禁直接以技术通过冒充还原楼。"
+      "limit": "技术门槛自动阻止材料缺失/UV退化与不便携贴图等硬错，低面体块与未知节点单列人工审查；所有报告实景与审美=NOT_EVALUATED，严禁直接以技术通过冒充还原楼。",
+      "village_residence_R4_R5": {
+        "before": {
+          "error": 4,
+          "review": 1
+        },
+        "after": {
+          "error": 0,
+          "review": 0,
+          "info": 1
+        },
+        "note": "明确侧面退化Weather_UV，修复后原几何不变，有意开放的审查背景标为allow_open。"
+      }
     },
     "supermarket_R5_sign_topology_20270102": {
       "date": "2027-01-02",
@@ -3777,7 +3824,8 @@
       "source_sha256": "940d66b510b54fe6e041d53029ecacfc03488cd71026679cd46a669dfd6d61b6",
       "model_sha256": "d86880797daf57a1fcd604ec39db2bffbf9e513426dd5d21c6f1f99638db3fd4",
       "fix": "本机R3独立复开发现字形几何12个零面积共线面；R4溶解原12共线边，BMesh浮点再验看似0但入库脚本检测2个仍共线，R5双精度精确修复，字形原顶点不位移、其他267网格不改，技术门槛0错误0REVIEW。",
-      "limitation": "只修历史标识拓扑；现状屋面、真实店面及最终美术待审。"
+      "limitation": "只修历史标识拓扑；现状屋面、真实店面及最终美术待审。",
+      "render": "Windows同机位同光照 A/B 900×650，平均8bit像素绝对差0.0000672/255，大于2通道单位比例0；字形基本不变。"
     },
     "north_dorm_wings_and_labs_20270102": {
       "date": "2027-01-02",
@@ -3823,6 +3871,22 @@
         "https://art.njfu.edu.cn/xsyd/20250428/i338459.html"
       ],
       "restriction": "原坐标/ID保留，不采用卫星作为精确测绘，不能赋任意楼号、不做无证完整白模。"
+    },
+    "village_residence_R5_20270102": {
+      "date": "2027-01-02",
+      "status": "awaiting_evidence",
+      "source": "https://www.njfu.edu.cn/DFS/file/2023/03/02/2023030216170000956dzrc.png",
+      "model_sha256": "94ab2305dadbbd40527f8f5d06261c5c61ab51070d50b39c765866acf24a6991",
+      "scope": "从学校2023实景可见中央两组凸出住宅、五行可见窗、中央四个后退矩形窗、外窄内宽的窗、蓝落水管、红棕屋檐及一个可见防护栏/搁架的局部独立建模。底部被遮挡，不假装整栋层数/位置。",
+      "meshes": 38,
+      "faces": 17964,
+      "glass_rays": 68,
+      "scans": [
+        "https://polyhaven.com/a/beige_wall_001",
+        "https://polyhaven.com/a/painted_plaster_wall"
+      ],
+      "iterations": "R1等宽窗、空白中部、排水管跨窗，实渲拒绝；R2移管、天气材质；R3真实照片放大后重造宽窄窗、后退四窗及可见栏杆；R4实际旧抹灰扫描、自然雨痕、加厚红檐、移除露空底部设备；R4技术门槛查4个网格第二UV层退化，R5修正674面UV，其中477非正面映射到CLIP之外，前立面原UV及所有39个网格几何不变。R5独立闸门0ERROR/0REVIEW（有1INFO），实际近景外观验证反射与风化结构。",
+      "limitations": "该组楼号暂不能绑定20个GIS住宅；具体材质、比例、外机数量/位置和窗格样式需实拍核实，不自动通用。HDRI是实际采光试验场景，非校园实测光/反射。"
     }
   }
 }
