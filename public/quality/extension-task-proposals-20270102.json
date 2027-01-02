@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "status": "staging_only",
+  "title": "2027-01-02扩展地理和缺失闭环的共建候选任务",
+  "source_paths": [
+    "public/quality/southeast-extension-20270102.json",
+    "public/quality/north-extension-20270102.json",
+    "public/quality/southwest-site-evidence-20270102.json"
+  ],
+  "scope_note": "只为工作安排，不直接改变原85任务、78建筑或法定校园边界。未知身份/产权须先审核，组包围/天井/地下层/普通市区住宅不作为独栋模型。所有任务未最终审美通过。",
+  "copyright": "© OpenStreetMap contributors, ODbL",
+  "proposals": [
+    {
+      "id": "B772441273",
+      "name": "教九楼（南山楼）",
+      "osm_way_id": 772441273,
+      "status": "candidate",
+      "scope": "2019历史局部R3已建；2022改造后全楼实拍待补",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "confirmed_individual_school_building",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772441274",
+      "name": "青教公寓组 青教公寓",
+      "osm_way_id": 772441274,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "explicit_named_qingjiao_individual",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772441276",
+      "name": "青教公寓组 青教公寓",
+      "osm_way_id": 772441276,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "explicit_named_qingjiao_individual",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538515",
+      "name": "青教公寓组 未确认编号",
+      "osm_way_id": 772538515,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "unnamed_individual_within_qingjiao_group_candidate",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538516",
+      "name": "青教公寓组 未确认编号",
+      "osm_way_id": 772538516,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "unnamed_individual_within_qingjiao_group_candidate",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538517",
+      "name": "青教公寓组 青教公寓",
+      "osm_way_id": 772538517,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "explicit_named_qingjiao_individual",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538518",
+      "name": "青教公寓组 青教公寓",
+      "osm_way_id": 772538518,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "explicit_named_qingjiao_individual",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538519",
+      "name": "青教公寓组 未确认编号",
+      "osm_way_id": 772538519,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "unnamed_individual_within_qingjiao_group_candidate",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538520",
+      "name": "青教公寓组 未确认编号",
+      "osm_way_id": 772538520,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "unnamed_individual_within_qingjiao_group_candidate",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538521",
+      "name": "青教公寓组 青教公寓",
+      "osm_way_id": 772538521,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "explicit_named_qingjiao_individual",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B772538522",
+      "name": "青教公寓组 未确认编号",
+      "osm_way_id": 772538522,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "unnamed_individual_within_qingjiao_group_candidate",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598693",
+      "name": "南大山公寓组 7栋",
+      "osm_way_id": 624598693,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598695",
+      "name": "南大山公寓组 6栋",
+      "osm_way_id": 624598695,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598697",
+      "name": "南大山公寓组 5栋",
+      "osm_way_id": 624598697,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598699",
+      "name": "南大山公寓组 未确认编号",
+      "osm_way_id": 624598699,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598701",
+      "name": "南大山公寓组 未确认编号",
+      "osm_way_id": 624598701,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598703",
+      "name": "南大山公寓组 未确认编号",
+      "osm_way_id": 624598703,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B624598705",
+      "name": "南大山公寓组 未确认编号",
+      "osm_way_id": 624598705,
+      "status": "awaiting_evidence",
+      "scope": "地理候选，楼栋定位/当前外立面待证，禁止直接套统一模型",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B678047201",
+      "name": "玄武公寓19栋",
+      "osm_way_id": 678047201,
+      "status": "awaiting_evidence",
+      "scope": "真实闭环已证，具体外墙与高度待实拍，不做白模",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "confirmed_named_xuanwu_dormitory_tower",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B678047128",
+      "name": "玄武公寓20栋",
+      "osm_way_id": 678047128,
+      "status": "awaiting_evidence",
+      "scope": "真实闭环已证，具体外墙与高度待实拍，不做白模",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "confirmed_named_xuanwu_dormitory_tower",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B678047181",
+      "name": "玄武公寓21栋",
+      "osm_way_id": 678047181,
+      "status": "awaiting_evidence",
+      "scope": "卫星屋面R2已独立验证，立面/高度/设备功能待证",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "confirmed_named_xuanwu_dormitory_tower",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "B1425207249",
+      "name": "一村餐厅",
+      "osm_way_id": 1425207249,
+      "status": "awaiting_evidence",
+      "scope": "校企公司和校方活动支持名称、历史用途；缺可靠外立面拍照。",
+      "position": "真实GIS闭环，旧界外",
+      "classification": "confirmed_named_school_restaurant",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "GAP_INFO_NODE_13409930649",
+      "name": "信息楼科研综合楼（教10） GIS闭环缺失",
+      "status": "awaiting_evidence",
+      "scope": "已证名称点和10319实际内景，不能推对应建筑闭环或外立面。",
+      "position": "旧界内，0包含建筑环",
+      "classification": "point_only",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "GAP_CAMPUS_HOSPITAL_NODE_6348688896",
+      "name": "校医院A门诊楼/B南平房/C北平房 GIS闭环缺失",
+      "status": "awaiting_evidence",
+      "scope": "2021入口局部R3已建，官方历史说明三栋，真实各自轮廓/当前状态待核。",
+      "position": "旧界内点位，无闭环；2024导览与卫星相对位置相符",
+      "classification": "point_only",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    },
+    {
+      "id": "GAP_NORTHHILL_22_24",
+      "name": "北大山22–24栋具体轮廓缺失",
+      "status": "awaiting_evidence",
+      "scope": "2017真实群组局部R4已建，单栋轮廓不能对应，禁止重复体育区匿名楼。",
+      "classification": "group_location_pending",
+      "checks": {
+        "evidence_and_position": "pending",
+        "geometry_and_scale": "pending",
+        "material_and_weathering": "pending",
+        "lighting_and_contact": "pending",
+        "aesthetic_review": "pending",
+        "integration_and_performance": "pending"
+      }
+    }
+  ]
+}
