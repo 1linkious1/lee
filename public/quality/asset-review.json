@@ -33,12 +33,12 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "R2以2025航拍、历史全景与入口实拍重建屋面和双立面；真实重开冻结2网格、R1 77网格保留，165屋面、108可见玻璃、150石板及44凹缝。22.05m最高仅试验，方向/尺寸/地面/其他面仍未核，未合并。 1/2收到R3幕墙及横带候选，哈希复核一致；真实完整结构与材质审查仍待完成。",
+      "review_note": "R2以2025航拍、历史全景与入口实拍重建屋面和双立面；真实重开冻结2网格、R1 77网格保留，165屋面、108可见玻璃、150石板及44凹缝。22.05m最高仅试验，方向/尺寸/地面/其他面仍未核，未合并。 1/2收到R3幕墙及横带候选，哈希复核一致；真实完整结构与材质审查仍待完成。 1/2继续R4：53级真实几何保留，独立扫描PBR与微倒角、角窗色彩校正，实渲重开通过；实际横向分缝与台阶格局待核。",
       "photo_needs": [
         "从屋檐端部垂直长边方向拍摄完整起伏屋面轮廓",
         "入口无人员遮挡的宽幅斜照，同时拍清台阶与广场接触、柱及玻璃分格；公共区域即可"
       ],
-      "review_ref": "latest_review.gym_R2_independent_receipt"
+      "review_ref": "latest_review.gym_R4_stone_glazing_20270102"
     },
     {
       "id": "B335163185",
@@ -1443,7 +1443,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "现有两个树叶真实遮罩接线验证：遮罩是数据而非颜色，独立样件修正色彩空间并以实际渲染核查。树种与树形仍待现场照片，不代表整株通过；未合入。",
+      "review_note": "现有两个树叶真实遮罩接线验证：遮罩是数据而非颜色，独立样件修正色彩空间并以实际渲染核查。树种与树形仍待现场照片，不代表整株通过；未合入。 1/2收到R8/LOD并独立重算同机位轮廓交并比约99.77%，还需实地树种与视角/性能核对。",
       "independent_conifer_candidate": {
         "date": "2026-12-29",
         "version": "R5",
@@ -2980,6 +2980,82 @@
         "reference_material": "https://polyhaven.com/a/grey_roof_tiles"
       },
       "limitations": "480片来自已有模型的真实世界坐标局部试样。不是整屋覆盖或现场实测。厚度、曲面、扫描材质和颜色均试配，未获两位独立审美通过，不能直接合并。"
+    },
+    "gym_R4_stone_glazing_20270102": {
+      "date": "2027-01-02",
+      "task": "B335163146",
+      "status": "independent_candidate_technical_reopen_passed_aesthetic_pending",
+      "source_R3_sha256": "aeb9780e77608288b7ad03dee7bcb54c3fbfbb30fc6263044a9fb039cea7ea79",
+      "candidate_sha256": "23a7ce9009207766014ba3e8b394c9ac589b9728fff0b594e9f070ce774ad31d",
+      "original_meshes_unchanged": 105,
+      "main_treads": 29,
+      "side_treads": 24,
+      "nosings": 29,
+      "evaluated_faces": {
+        "main_treads": 5899,
+        "side_treads": 5280,
+        "nosings": 5216
+      },
+      "closed_geometry_issues": 0,
+      "uv_zero_area": 0,
+      "tread_center_rays": 29,
+      "tread_center_max_error_m": 0,
+      "actual_reference": [
+        "https://youth.njfu.edu.cn/2025/1212/c200a67281/page.htm",
+        "https://tyb.njfu.edu.cn/DFS/file/2025/09/01/20250901145716262nwzp37.jpg?iid=113748"
+      ],
+      "scan": "https://polyhaven.com/a/granite_tile_03",
+      "stone_uv_scale_m": [
+        1.6330625,
+        1.66121875
+      ],
+      "paired_color_relative_blue_minus_red": [
+        {
+          "before": 69,
+          "after": 37
+        },
+        {
+          "before": 62,
+          "after": 34
+        }
+      ],
+      "physical_glass": "原12片16mm试配保留，透射1，降蓝色背板饱和度；照片非校准",
+      "render": "四张实际720×450同光照/同机位A/B入口及阶面，Blender5.3.1独立重开通过",
+      "remaining": "阶面实际石板分缝、台阶布局、门廊和准确色彩/反射环境未核，不合并。"
+    },
+    "globe_R8_lod_independent_image_review": {
+      "date": "2027-01-02",
+      "task": "X_TREE",
+      "status": "technical_image_review_not_merged",
+      "R8_sha256": "de163ba7c1f392fdbb596c3a436bea2a7a3b9874e98d92d479cabd4e5546d81e",
+      "LOD1_sha256": "0990686026f2cc782873e3a95399a5d6c727426c9f341b03e4ef2c8aaf55f0b8",
+      "faces": [
+        2830095,
+        423327
+      ],
+      "triangles": [
+        3294082,
+        887314
+      ],
+      "alpha_threshold_8bit": 128,
+      "actual_paired_render_iou_pct": [
+        99.777928,
+        99.768396
+      ],
+      "coverage_change_pct": [
+        -0.222,
+        -0.232
+      ],
+      "shared_crown_rgb_mae_255": [
+        2.164,
+        2.171
+      ],
+      "candidate_dimensions_m": [
+        11.820709,
+        13.492022,
+        21.324221
+      ],
+      "limitations": "独立重新读取两组同机位透明原图，掩膜重合仅为本模型中景近似，不是实际光透射、校园性能或树种/尺寸/位置测绘。未合并。"
     }
   }
 }
