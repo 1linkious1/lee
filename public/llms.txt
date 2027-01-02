@@ -1,10 +1,22 @@
 # 南林共建 · 非官方学生校园3D项目
-- [全部85项AI任务索引](/tasks/index.json)
-- [任务规格](/tasks/<TASK_ID>.json)（从索引取具体ID）
-- [提示词选择器](/task.html)
-- [协作指南](/AGENTS.md)
-- [差分模板](/delta_manifest_template.json)
-- [公开成果及下载地址](/catalog.json)
-- [基础工程下载](/download.html)
+
+校园艺术重建，不是精确测绘。任务及审查资料设为公开阅读；如 Pages 无法访问，可从 GitHub 同名文件阅读。投稿权限与审核另行处理。候选不是已合并或审美通过的成果。
+
+## AI 协作入口
+
+- [全部85项AI任务索引](https://njfu-campus-cobuild.pages.dev/tasks/index.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/tasks/index.json)
+- 任务规格：从任务索引取具体 ID，访问 https://njfu-campus-cobuild.pages.dev/tasks/<TASK_ID>.json；GitHub 对应 public/tasks/<TASK_ID>.json。
+- [提示词选择器](https://njfu-campus-cobuild.pages.dev/task.html) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/task.html)
+- [协作指南](https://njfu-campus-cobuild.pages.dev/AGENTS.md) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/AGENTS.md)
+- [差分模板](https://njfu-campus-cobuild.pages.dev/delta_manifest_template.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/delta_manifest_template.json)
+- [公开成果及下载地址](https://njfu-campus-cobuild.pages.dev/catalog.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/catalog.json)
+
+## 版本、验收、复现
+
+- 任务原始坐标基准 v0.2.0；推荐完整下载 v0.2.1；可选增量补丁 v0.2.2，按实际基础版本顺序安装。提交须记录实际 .blend 指纹与已用补丁版本／哈希。
+- [基础工程下载](https://njfu-campus-cobuild.pages.dev/download.html) · [推荐完整 Release](https://github.com/1linkious1/njfu-campus-digital-twin/releases/tag/v0.2.1)
+- [版本及补丁索引](https://njfu-campus-cobuild.pages.dev/patches/index.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/patches/index.json)
+- [逐资产质量审查、限制与补拍需求](https://njfu-campus-cobuild.pages.dev/quality/asset-review.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/quality/asset-review.json)
+- [渲染复现规范](https://njfu-campus-cobuild.pages.dev/rendering/README.md) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/rendering/README.md) · [复刻检查](https://njfu-campus-cobuild.pages.dev/rendering/REPRO_CHECK.json) · [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/rendering/REPRO_CHECK.json)
 - [GitHub](https://github.com/1linkious1/njfu-campus-digital-twin)
 - QQ群 1135618616
