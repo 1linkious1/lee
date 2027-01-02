@@ -3324,6 +3324,30 @@
         }
       ],
       "restrictions": "所有均局部候选；关联alias仅历史名称线索，非当前确认GIS footprint。无审美通过，自测不替代两位审核者。"
+    },
+    "latest_codex_material_uv_audit_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "scope": "本机Blender5.3.1独立复开冻结式收到的7个最新Codex资产，不包括全部校园建筑。每个文件SHA与交付一致。",
+      "assets": [
+        "B335163146 R3",
+        "历史桥R6",
+        "球后针叶树R8",
+        "西潭亭R5",
+        "B624598675 R5",
+        "B624598673 R6",
+        "B384126646 R43"
+      ],
+      "render_enabled_meshes": 980,
+      "principled_shader_objects": 980,
+      "with_connected_image_texture": 389,
+      "uv_required_meshes": 130,
+      "sampled_uv_faces": 13256,
+      "missing_required_uv": 0,
+      "zero_area_uv_samples": 0,
+      "empty_material_objects": 0,
+      "unpacked_linked_file_images": 0,
+      "limitations": "仅检测直接或常见节点链依赖UV的图像，在最多约512面/对象采样；17项所用纹理坐标链无法自动确定，仍需人工检查，非全面纹理或审美通过。玻璃/金属/程序材质不要求独立图像槽，白模不能因为拥有Principled就被验收。"
     }
   }
 }
