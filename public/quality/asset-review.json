@@ -155,7 +155,7 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B624598675.json",
-      "status": "candidate",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "awaiting_evidence",
@@ -164,8 +164,8 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_ref": "latest_review.library_B_R4_independent_receipt",
-      "review_note": "本机R4已独立重开：11个R2和29个R3原网格保留，227玻璃及470石板通过实际射线，补B馆字标与通用环境反射试验；真实高度、朝向、侧面及入口位置未核，未合并。 1/2收到R5，入口上方退进横窗局部试配，哈希一致；未合并。",
+      "review_ref": "latest_review.library_B_R6_upper_cavity_20270102",
+      "review_note": "本机R4已独立重开：11个R2和29个R3原网格保留，227玻璃及470石板通过实际射线，补B馆字标与通用环境反射试验；真实高度、朝向、侧面及入口位置未核，未合并。 1/2收到R5，入口上方退进横窗局部试配，哈希一致；未合并。 2027-01-02：R6上三层窗口实体闭合，原168玻璃及46网格不变，实际336个光线测试和近景渲染上沿亮条消失；不冒充实测内腔。",
       "photo_needs": [
         "从两端拍摄B馆完整外立面并纳入A/B关系",
         "B馆入口、竖窗与门廊近景，标注拍摄朝向",
@@ -813,7 +813,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298079.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -821,7 +821,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 2027-01-02：羽毛球馆独立屋面R3从实际OSM/卫星研究，6网格67,070面，材料屋型不是最终测绘。",
+      "review_ref": "latest_review.badminton_roof_R3_20270102"
     },
     {
       "id": "B339298080",
@@ -975,7 +977,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126620.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -983,7 +985,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126621",
@@ -991,7 +995,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126621.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -999,7 +1003,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126622",
@@ -1007,7 +1013,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126622.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1015,7 +1021,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126623",
@@ -1023,7 +1031,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126623.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1031,7 +1039,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126624",
@@ -1039,7 +1049,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126624.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1047,7 +1057,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126625",
@@ -1055,7 +1067,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126625.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1063,7 +1075,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126626",
@@ -1071,7 +1085,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126626.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1079,7 +1093,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126627",
@@ -1087,7 +1103,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126627.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1095,7 +1111,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126628",
@@ -1103,7 +1121,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126628.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1111,7 +1129,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126629",
@@ -1119,7 +1139,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126629.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1127,7 +1147,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126630",
@@ -1135,7 +1157,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126630.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1143,7 +1165,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126631",
@@ -1151,7 +1175,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126631.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1159,7 +1183,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126632",
@@ -1167,7 +1193,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126632.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1175,7 +1201,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126633",
@@ -1183,7 +1211,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126633.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1191,7 +1219,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126634",
@@ -1199,7 +1229,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126634.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1207,7 +1237,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126635",
@@ -1215,7 +1247,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126635.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1223,7 +1255,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126636",
@@ -1231,7 +1265,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126636.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1239,7 +1273,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126637",
@@ -1247,7 +1283,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126637.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1255,7 +1291,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126638",
@@ -1263,7 +1301,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126638.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1271,7 +1309,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126639",
@@ -1279,7 +1319,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126639.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1287,7 +1327,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.second_village_evidence_20270102",
+      "review_note": " 2027-01-02：家属住宅区原轮廓已确认，现场楼号、外立面、层高需补证，不套通用白模。"
     },
     {
       "id": "B384126641",
@@ -3481,6 +3523,98 @@
         4.39
       ],
       "limitations": "色差仅相对区域RGB未校准；实测位置、尺寸、材质及窗状态仍须找现场照片，非整楼外观审美通过。"
+    },
+    "library_B_R6_upper_cavity_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B624598675",
+      "model_sha256": "2c594cace8883c60b408fa0dcff3876623672e974a9f5c2be92294038987def2",
+      "source_sha256": "88274e9eb2650986d4176bff5a8af988c1803f9a0d312e7d2fe05eda90c4f238",
+      "source": "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5",
+      "before": "原上三层168片玻璃真实，但2m试验后腔在前浅檐和背板之间未封顶底，斜向336条测试全部漏过。",
+      "after": "原46个网格原坐标和拓扑保留，三行窗带新增12闭合顶底及端部背腔件72面，336/336实际遮挡，独立复开再次336/336。实际同机位两组图证明上层玻璃的亮条消失、保留玻璃正常反射。",
+      "restrictions": "试验内腔、非真实室内或尺寸；别的外立面与实际窗格及材质仍待证，未合并、未通过审美。"
+    },
+    "badminton_roof_R3_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B339298079",
+      "model_sha256": "b11c9340ba3f133a01e4e443ffef3d23dbf62e342b321c409742670ad32d399b",
+      "source": [
+        "https://tyb.njfu.edu.cn/tyzx/cgjs/20180921/i11213.html",
+        "https://houqin.njfu.edu.cn/2026/0120/c712a68938/page.htm",
+        "Esri World Imagery z19，实际拍摄日期未知"
+      ],
+      "geometry": "已确认与B335163146不是同一体育馆，长矩形深棕屋面和中央浅线/边缘亮色窄带的可见形态研究。",
+      "faces": 67070,
+      "asset_meshes": 6,
+      "packed_2k_maps": 7,
+      "roof_thickness_checks": {
+        "tolerance_05mm_pass": 378,
+        "total": 378,
+        "tolerance_01mm_pass": 354
+      },
+      "edge_contact": 105,
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "limitation": "内照片未指明同馆外立面，材质和位移强度只是独立试样；实际屋盖坡度、窄带用途、尺寸未证，非整栋。"
+    },
+    "dorm_photo_unlocated_R3_20270102": {
+      "date": "2027-01-02",
+      "status": "awaiting_evidence",
+      "site": "unassigned",
+      "model_sha256": "9107dc5133425485a4cd22c13a32a522d1430e856650eae902f168d15838d334",
+      "source": "https://www.yzwb.net/news/jy/202605/t20260519_354516.html",
+      "faces": 25962,
+      "meshes": 643,
+      "real_tile_contact": 240,
+      "glazing_checks": 40,
+      "ac_guard_checks": [
+        68,
+        68
+      ],
+      "packed_maps": 9,
+      "limitation": "照片为新庄校区报道的学生公寓7、8栋和研究生楼之一，照片具体楼号未确定；独立两层局部样件。瓷砖、外机、支架、排水、窗框等不得复制给其他建筑；补照门牌和朝向。"
+    },
+    "second_village_evidence_20270102": {
+      "date": "2027-01-02",
+      "status": "awaiting_evidence",
+      "way_ids": [
+        384126620,
+        384126621,
+        384126622,
+        384126623,
+        384126624,
+        384126625,
+        384126626,
+        384126627,
+        384126628,
+        384126629,
+        384126630,
+        384126631,
+        384126632,
+        384126633,
+        384126634,
+        384126635,
+        384126636,
+        384126637,
+        384126638,
+        384126639
+      ],
+      "source": [
+        "https://www.njfu.edu.cn/nltpxw/tpxw/20230302/i267995.html",
+        "https://www.njfu.edu.cn/DFS/file/2023/03/02/2023030216170000956dzrc.png",
+        "https://www.njfu.edu.cn/DFS/file/2025/05/30/20250530170719952xun33y.jpg"
+      ],
+      "result": "20个GIS building=apartments均为家属区住宅轮廓，真实栋号/层高尚未确认。朗月池官方实照旧灰米抹灰、凸窗、蓝落水管、空调、金属玻璃电梯塔；自行车棚遮挡底层，不定整栋层数。不能把通用模型套20栋，近池多边形B624距水边约5.5m，B625 18.6m、B633 25.4m、B636 45.7m、B626 46.2m。",
+      "priority_photo": [
+        "B384126624",
+        "B384126625",
+        "B384126633",
+        "B384126636",
+        "B384126626"
+      ],
+      "limitation": "B638/639相接边保留；72m长楼B628/B630与多数34–47m口径不同。没有对单栋材料做虚假认定。"
     }
   }
 }
