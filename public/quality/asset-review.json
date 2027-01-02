@@ -453,7 +453,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296867.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -462,8 +462,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
-      "review_note": " 2027-01-02：3栋真实官方一楼公共花园相片有暖灰墙与青绿玻璃，但校区未确认，独立GIS和4栋最小距离21.318m，不共用轮廓。"
+      "review_ref": "latest_review.dorm3_4_roof_R2_20270102",
+      "review_note": "具名实际卫星屋面局部R2与四角GIS保持，侧立面/屋面实物构造待现场，不是整栋。"
     },
     {
       "id": "B339296868",
@@ -471,7 +471,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296868.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -480,8 +480,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
-      "review_note": " 2027-01-02：4栋与3栋独立轮廓，地理确认，缺直接楼号外观实照。"
+      "review_ref": "latest_review.dorm3_4_roof_R2_20270102",
+      "review_note": "具名实际卫星屋面局部R2与四角GIS保持，侧立面/屋面实物构造待现场，不是整栋。"
     },
     {
       "id": "B339296869",
@@ -5053,6 +5053,142 @@
         "leg_support_checks": 16
       },
       "review": "R1座壳过宽平蓝，R2真圆凹短背、实际曲面支持与透射板；同机位相对座色MAE22.55→4.79，顶20.08→14.92，背19.63→9.89，未校准摄影；现况与反射待证。"
+    },
+    "main_teaching_portico_R4_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.sohu.com/a/408955070_349989",
+      "photo": "https://p6.itc.cn/q_70/images03/20200722/143a6414e374496e958dd35e3575864b.jpeg",
+      "motto": "https://www.njfu.edu.cn/xywh/xx/index.html",
+      "scope": "2020实拍主楼中央门廊，4可见方柱/双臂灯/八字校训，独立不替换R7。",
+      "geometry": {
+        "closed_tile_components": 625,
+        "actual_front_tile_rays": 415,
+        "actual_column_roof_contacts": 4,
+        "real_open_portico_rays": 15,
+        "actual_closed_motto_meshes": 8,
+        "glyph_faces": 369226
+      },
+      "review": "R1字小；R2直接字体网格12错误，R3体素仍开边拒收；R4从NotoSerifCJK开放字体真实轮廓掩模重建闭合前后和实际侧壁，八字0坏顶点/边/退化、0 gate。实际全幅实渲，字体近似非原笔迹、真实结构尺寸和位置待测。"
+    },
+    "main_teaching_upper_bay_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://p6.itc.cn/q_70/images03/20200722/143a6414e374496e958dd35e3575864b.jpeg",
+      "scope": "2020实照上部两跨三层独立窗间细节；与R7全窗原代理位置分开，窗号/楼层/角度/位置未知。",
+      "geometry": {
+        "asset_meshes": 314,
+        "faces": 21094,
+        "closed_small_tiles": 2988,
+        "openings": 6,
+        "open_sashes": 7,
+        "glass_panes": 96,
+        "glass_6mm_checks": 96,
+        "real_wall_opening_rays": 150,
+        "pilasters": 3,
+        "corbel_blocks": 3
+      },
+      "review": "R1九块重复凸块及整片玻璃不匹配；R2三处可见短柱帽、真下格横框与分片物理玻璃，暖米色和深棕框。同机位实图仍无OIDN噪声，另做光学测试，不冒称全楼。"
+    },
+    "main_teaching_west_face_orientation_20270102": {
+      "status": "awaiting_evidence",
+      "source_path": "public/quality/main-teaching-west-face-20270102.json",
+      "scope": "OSM v3 B339297728当前24点闭环，西侧52.528m候选边，局部X -75.907°，实际z19卫星可见。",
+      "verification": {
+        "points": 24,
+        "max_float_rounding_error_mm": 0.01506052916,
+        "render_meshes": 0
+      },
+      "review": "z20返回无地图数据拒绝。z19西庭院铺装车辆，与2020实照车辆/广场相符，东面中段绿化；西侧为较强候选正面，暗矩形并不证明门廊位置。不复制影像、未替换冻结原坐标。"
+    },
+    "teach3_leaf_relief_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://eng.njfu.edu.cn/DFS/file/2020/05/12/20200512164218277kd49fd.jpg",
+      "scope": "林机楼2020窄菱形叶纹局部实体，不重复R5门厅。",
+      "geometry": {
+        "closed_meshes": 438,
+        "faces": 14604,
+        "real_leaf_forms": 152,
+        "opening_checks": 294,
+        "glass_checks": 180,
+        "gasket_contacts": 80,
+        "branch_contacts": 10
+      },
+      "review": "R1规整X形，R2菱形围叶真实矿物转折，实际近景；照片不足以认精确雕纹。"
+    },
+    "teach1_double_elbow_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://linxue.njfu.edu.cn/DFS/file/2025/09/02/202509020949239508qm8t5.png",
+      "scope": "林学楼2025官方照片门厅右侧可见双弯管和窗墙；用途/内部/尺寸未知。",
+      "geometry": {
+        "meshes": 98,
+        "faces": 6320,
+        "window_open_checks": 135,
+        "glass_thickness_checks": 54,
+        "gasket_contacts": 24,
+        "real_open_pipe_rays": 50,
+        "pipe_shell_checks": 32,
+        "wall_contacts": 24
+      },
+      "review": "R1下口不见，R2前下52°试样实际弯管黑孔与厚环，真图改善，未实测精确值。"
+    },
+    "liangxi_bust_plinth_R2_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://www.sohu.com/a/363415057_349989",
+        "https://www.eol.cn/jiangsu/jsgd/202306/t20230615_2442022.shtml"
+      ],
+      "scope": "新庄梁希石座2016/2019/2023实际照片，可读梁希与1883—1958，无人像/白马混淆/后侧不可读小字。",
+      "geometry": {
+        "closed_assets": 6,
+        "faces": 11212,
+        "structure_and_engraving_checks": 158
+      },
+      "review": "R2真实石色和绿字较R1改善，局部RGB非标定，仍偏暗，原字迹和刻深/底脚未知。"
+    },
+    "dorm3_4_roof_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "具名B339296867、B339296868实际卫星独立四角GIS，真实各自亮区而非同模板；实际设备、侧面和标高未知。",
+      "geometry": {
+        "three": {
+          "mesh": 18,
+          "faces": 30167,
+          "actual_checks": 239,
+          "area_m2": 810.8504
+        },
+        "four": {
+          "mesh": 29,
+          "faces": 32002,
+          "actual_checks": 365,
+          "area_m2": 905.442316
+        }
+      },
+      "review": "R1BVH实际穿插发现并修复，R2仅局部真实卫星彩相对校色，几何UV变换不变。八幅真实顶/斜，亮区仍图形化和屋面现场待证。"
+    },
+    "langyue_garden_2023_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.njfu.edu.cn/nltpxw/tpxw/20230302/i267995.html",
+      "scope": "2023朗月池共建花园实际米白花坛、土和木片，非2025改造现状，未定位。",
+      "geometry": {
+        "closed_meshes": 1545,
+        "faces": 77926,
+        "real_checks": 932,
+        "wood_fragments": 604,
+        "plant_anchor_contacts": 259
+      },
+      "review": "R1露土、木片像石，R2增加真实扁木屑/地被和暖米色，实际双视；墙边及泥污仍程序化，不作物种/现貌认定。"
+    },
+    "ivy_groundcover_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://houqin.njfu.edu.cn/2025/0530/c711a29366/page.htm",
+      "scope": "报道确认西门+四大院合计常春藤补植，实际照片不能认具体物种/单床。",
+      "geometry": {
+        "branches": 68,
+        "leaves": 458,
+        "root_contacts": 200,
+        "expanded_faces": 2175706,
+        "checked_leaf_world_vertices": 1130006,
+        "soil_intersections": 0
+      },
+      "review": "R2真实爬枝向外扩散，原300叶/42枝/130根原位原尺寸；实际真扫描叶脉、地块内根触土，叶间碰撞/具体品种未测。"
     }
   }
 }
