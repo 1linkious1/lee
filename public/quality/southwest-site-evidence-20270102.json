@@ -1,0 +1,2628 @@
+{
+  "title": "南林新庄西南区一村与信息楼缺轮廓证据、分区总览",
+  "retrieved_at_utc": "2027-01-02T09:46:45.601973+00:00",
+  "source": "live OSM current API; exact frozen compare pending",
+  "copyright": "© OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright",
+  "source_api_requests": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=118.8055,32.0752,118.8114,32.0789",
+      "sha256": "2f4ac87d9b70bbc88d49da87dba7a283f5cfccf63781dd6b419769bd22bf861c"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=118.8042,32.0768,118.8074,32.0792",
+      "sha256": "8f5cf027aabf9c266ec67b3c7d9872197c65ca2a0864e5751c96fe4d64d816c1"
+    }
+  ],
+  "local_coordinate_system": {
+    "origin_wgs84_lon_lat": [
+      118.8081074,
+      32.0791636
+    ],
+    "meters_per_lon_lat_degree": [
+      94323.11868860171,
+      110900
+    ],
+    "units": "m X east Y north; original model transform"
+  },
+  "village_one": {
+    "area": {
+      "osm_way_id": 1425207248,
+      "osm_version": 1,
+      "osm_timestamp": "2025-08-27T04:29:16Z",
+      "osm_tags": {
+        "landuse": "residential",
+        "name": "南林一村"
+      },
+      "node_ids": [
+        13099762965,
+        13099762966,
+        13099762967,
+        13099762968,
+        13099762969,
+        13099762970,
+        13099762971,
+        13099762972,
+        13099762973,
+        13099762974,
+        13099762975,
+        13099762976,
+        13099762977,
+        13099762978,
+        13099762979,
+        13099762980,
+        13099762981,
+        13099762982,
+        13099762983,
+        13099762984,
+        13099762985,
+        13099762986,
+        13099762987,
+        13099762988,
+        13099762989,
+        13099762990,
+        13099762991,
+        13099762992,
+        13099762993,
+        13099762965
+      ],
+      "node_versions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ring_wgs84_lon_lat": [
+        [
+          118.8097453,
+          32.0779928
+        ],
+        [
+          118.8100429,
+          32.0773066
+        ],
+        [
+          118.8102746,
+          32.0764753
+        ],
+        [
+          118.8090914,
+          32.0762289
+        ],
+        [
+          118.808628,
+          32.0761077
+        ],
+        [
+          118.8083766,
+          32.0759908
+        ],
+        [
+          118.8079527,
+          32.0758613
+        ],
+        [
+          118.8074696,
+          32.0757903
+        ],
+        [
+          118.8074646,
+          32.075878
+        ],
+        [
+          118.8075717,
+          32.0760394
+        ],
+        [
+          118.8075814,
+          32.0762847
+        ],
+        [
+          118.8075424,
+          32.0764969
+        ],
+        [
+          118.8074806,
+          32.0767311
+        ],
+        [
+          118.8074285,
+          32.0769709
+        ],
+        [
+          118.8076947,
+          32.0770312
+        ],
+        [
+          118.8079722,
+          32.0771128
+        ],
+        [
+          118.8078476,
+          32.0777365
+        ],
+        [
+          118.8075928,
+          32.0776886
+        ],
+        [
+          118.8073436,
+          32.0776214
+        ],
+        [
+          118.8073266,
+          32.0775062
+        ],
+        [
+          118.8066981,
+          32.0773527
+        ],
+        [
+          118.8068113,
+          32.0775686
+        ],
+        [
+          118.8074059,
+          32.0776838
+        ],
+        [
+          118.807761,
+          32.0777691
+        ],
+        [
+          118.8077709,
+          32.077886
+        ],
+        [
+          118.8083427,
+          32.0780218
+        ],
+        [
+          118.8084556,
+          32.07779
+        ],
+        [
+          118.8085156,
+          32.0776409
+        ],
+        [
+          118.8090993,
+          32.0777936
+        ],
+        [
+          118.8097453,
+          32.0779928
+        ]
+      ],
+      "ring_local_xy_m": [
+        [
+          154.491836,
+          -129.84172
+        ],
+        [
+          182.562396,
+          -205.9413
+        ],
+        [
+          204.417063,
+          -298.13247
+        ],
+        [
+          92.813949,
+          -325.45823
+        ],
+        [
+          49.104616,
+          -338.89931
+        ],
+        [
+          25.391784,
+          -351.86352
+        ],
+        [
+          -14.591786,
+          -366.22507
+        ],
+        [
+          -60.159285,
+          -374.09897
+        ],
+        [
+          -60.630901,
+          -364.37304
+        ],
+        [
+          -50.528895,
+          -346.47378
+        ],
+        [
+          -49.61396,
+          -319.27001
+        ],
+        [
+          -53.292562,
+          -295.73703
+        ],
+        [
+          -59.121731,
+          -269.76425
+        ],
+        [
+          -64.035965,
+          -243.17043
+        ],
+        [
+          -38.927151,
+          -236.48316
+        ],
+        [
+          -12.752486,
+          -227.43372
+        ],
+        [
+          -24.505146,
+          -158.26539
+        ],
+        [
+          -48.538677,
+          -163.5775
+        ],
+        [
+          -72.043998,
+          -171.02998
+        ],
+        [
+          -73.647491,
+          -183.80566
+        ],
+        [
+          -132.929571,
+          -200.82881
+        ],
+        [
+          -122.252194,
+          -176.8855
+        ],
+        [
+          -66.167668,
+          -164.10982
+        ],
+        [
+          -32.673528,
+          -154.65005
+        ],
+        [
+          -31.739729,
+          -141.68584
+        ],
+        [
+          22.19423,
+          -126.62562
+        ],
+        [
+          32.84331,
+          -152.33224
+        ],
+        [
+          38.502697,
+          -168.86743
+        ],
+        [
+          93.559101,
+          -151.933
+        ],
+        [
+          154.491836,
+          -129.84172
+        ]
+      ],
+      "vertex_count_including_closure": 30,
+      "center_vertex_mean_local_xy_m": [
+        -5.9404,
+        -234.7504
+      ],
+      "area_m2": 44385.547,
+      "relation_to_old_boundary_91198730": {
+        "a_vertices_strictly_inside_b": 0,
+        "b_vertices_strictly_inside_a": 0,
+        "proper_edge_crossings": 0,
+        "touching_edge_pairs": 0,
+        "positive_overlap_evidenced": false,
+        "intersects_including_touch": false
+      },
+      "classification": "school_associated_residential_landuse_group_not_ownership_or_new_building"
+    },
+    "building_features": [
+      {
+        "osm_way_id": 624592914,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:57Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898122985,
+          5898122986,
+          5898122987,
+          5898122988,
+          5898122985
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8078006,
+            32.0778643
+          ],
+          [
+            118.8083661,
+            32.0779856
+          ],
+          [
+            118.8083923,
+            32.0778978
+          ],
+          [
+            118.8078268,
+            32.0777766
+          ],
+          [
+            118.8078006,
+            32.0778643
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -28.938333,
+            -144.09237
+          ],
+          [
+            24.401391,
+            -130.6402
+          ],
+          [
+            26.872657,
+            -140.37722
+          ],
+          [
+            -26.467067,
+            -153.8183
+          ],
+          [
+            -28.938333,
+            -144.09237
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          -1.0328,
+          -142.232
+        ],
+        "area_m2": 552.304,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 3,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 2,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_crosses_or_partially_inside_landuse_ownership_unverified",
+        "note": "与生活区边界部分重合，需更严格产权及地理核查；不自动纳入。"
+      },
+      {
+        "osm_way_id": 624592915,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:57Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898122989,
+          5898122990,
+          5898122991,
+          5898122992,
+          5898122993,
+          5898122994,
+          5898122995,
+          5898122996,
+          5898122989
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8067343,
+            32.0774698
+          ],
+          [
+            118.8067513,
+            32.0773983
+          ],
+          [
+            118.806911,
+            32.0774254
+          ],
+          [
+            118.8069009,
+            32.0774681
+          ],
+          [
+            118.8072913,
+            32.0775344
+          ],
+          [
+            118.8072711,
+            32.0776197
+          ],
+          [
+            118.8069525,
+            32.0775655
+          ],
+          [
+            118.8069658,
+            32.0775092
+          ],
+          [
+            118.8067343,
+            32.0774698
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -129.515074,
+            -187.84242
+          ],
+          [
+            -127.911581,
+            -195.77177
+          ],
+          [
+            -112.848179,
+            -192.76638
+          ],
+          [
+            -113.800843,
+            -188.03095
+          ],
+          [
+            -76.977097,
+            -180.67828
+          ],
+          [
+            -78.882424,
+            -171.21851
+          ],
+          [
+            -108.93377,
+            -177.22929
+          ],
+          [
+            -107.679272,
+            -183.47296
+          ],
+          [
+            -129.515074,
+            -187.84242
+          ]
+        ],
+        "vertex_count_including_closure": 9,
+        "center_vertex_mean_local_xy_m": [
+          -107.0685,
+          -184.6263
+        ],
+        "area_m2": 442.52,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 7,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 2,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_crosses_or_partially_inside_landuse_ownership_unverified",
+        "note": "与生活区边界部分重合，需更严格产权及地理核查；不自动纳入。"
+      },
+      {
+        "osm_way_id": 624592917,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:57Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123003,
+          5898123004,
+          5898123005,
+          5898123006,
+          5898123003
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8079459,
+            32.0776699
+          ],
+          [
+            118.8079793,
+            32.0775384
+          ],
+          [
+            118.808458,
+            32.0776258
+          ],
+          [
+            118.8084246,
+            32.0777573
+          ],
+          [
+            118.8079459,
+            32.0776699
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -15.233184,
+            -165.65133
+          ],
+          [
+            -12.082792,
+            -180.23468
+          ],
+          [
+            33.069685,
+            -170.54202
+          ],
+          [
+            29.919293,
+            -155.95867
+          ],
+          [
+            -15.233184,
+            -165.65133
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          8.9183,
+          -168.0967
+        ],
+        "area_m2": 689.01,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592918,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:57Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123007,
+          5898123008,
+          5898123009,
+          5898123010,
+          5898123011,
+          5898123012,
+          5898123007
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8079713,
+            32.0774226
+          ],
+          [
+            118.8080253,
+            32.077244
+          ],
+          [
+            118.8081726,
+            32.0772759
+          ],
+          [
+            118.8081592,
+            32.0773203
+          ],
+          [
+            118.8085214,
+            32.0773989
+          ],
+          [
+            118.8084809,
+            32.0775331
+          ],
+          [
+            118.8079713,
+            32.0774226
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -12.837376,
+            -193.0769
+          ],
+          [
+            -7.743928,
+            -212.88364
+          ],
+          [
+            6.149867,
+            -209.34593
+          ],
+          [
+            4.885938,
+            -204.42197
+          ],
+          [
+            39.049771,
+            -195.70523
+          ],
+          [
+            35.229685,
+            -180.82245
+          ],
+          [
+            -12.837376,
+            -193.0769
+          ]
+        ],
+        "vertex_count_including_closure": 7,
+        "center_vertex_mean_local_xy_m": [
+          10.789,
+          -199.376
+        ],
+        "area_m2": 835.202,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 6,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592928,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123051,
+          5898123052,
+          5898123053,
+          5898123054,
+          5898123051
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8074283,
+            32.0768884
+          ],
+          [
+            118.8074648,
+            32.0767754
+          ],
+          [
+            118.8079981,
+            32.0768989
+          ],
+          [
+            118.8079617,
+            32.0770119
+          ],
+          [
+            118.8074283,
+            32.0768884
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -64.05483,
+            -252.31968
+          ],
+          [
+            -60.612036,
+            -264.85138
+          ],
+          [
+            -10.309517,
+            -251.15523
+          ],
+          [
+            -13.742878,
+            -238.62353
+          ],
+          [
+            -64.05483,
+            -252.31968
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          -37.1798,
+          -251.7375
+        ],
+        "area_m2": 677.524,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 2,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 2,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_crosses_or_partially_inside_landuse_ownership_unverified",
+        "note": "与生活区边界部分重合，需更严格产权及地理核查；不自动纳入。"
+      },
+      {
+        "osm_way_id": 624592929,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123055,
+          5898123056,
+          5898123057,
+          5898123058,
+          5898123055
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8074852,
+            32.0766609
+          ],
+          [
+            118.8075216,
+            32.076548
+          ],
+          [
+            118.808055,
+            32.0766715
+          ],
+          [
+            118.8080186,
+            32.0767844
+          ],
+          [
+            118.8074852,
+            32.0766609
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -58.687844,
+            -277.54943
+          ],
+          [
+            -55.254483,
+            -290.07004
+          ],
+          [
+            -4.942531,
+            -276.37389
+          ],
+          [
+            -8.375893,
+            -263.85328
+          ],
+          [
+            -58.687844,
+            -277.54943
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          -31.8152,
+          -276.9617
+        ],
+        "area_m2": 676.96,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 2,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 2,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_crosses_or_partially_inside_landuse_ownership_unverified",
+        "note": "与生活区边界部分重合，需更严格产权及地理核查；不自动纳入。"
+      },
+      {
+        "osm_way_id": 624592930,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123059,
+          5898123060,
+          5898123061,
+          5898123062,
+          5898123059
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8076107,
+            32.0764594
+          ],
+          [
+            118.807637,
+            32.0763604
+          ],
+          [
+            118.8080952,
+            32.0764476
+          ],
+          [
+            118.8080689,
+            32.0765466
+          ],
+          [
+            118.8076107,
+            32.0764594
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -46.850293,
+            -299.89578
+          ],
+          [
+            -44.369595,
+            -310.87488
+          ],
+          [
+            -1.150742,
+            -301.2044
+          ],
+          [
+            -3.63144,
+            -290.2253
+          ],
+          [
+            -46.850293,
+            -299.89578
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          -24.0005,
+          -300.5501
+        ],
+        "area_m2": 498.494,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592931,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123063,
+          5898123064,
+          5898123065,
+          5898123066,
+          5898123063
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8076302,
+            32.0762124
+          ],
+          [
+            118.8076622,
+            32.0761174
+          ],
+          [
+            118.8081835,
+            32.0762433
+          ],
+          [
+            118.8081515,
+            32.0763382
+          ],
+          [
+            118.8076302,
+            32.0762124
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -45.010992,
+            -327.28808
+          ],
+          [
+            -41.992652,
+            -337.82358
+          ],
+          [
+            7.177989,
+            -323.86127
+          ],
+          [
+            4.15965,
+            -313.33686
+          ],
+          [
+            -45.010992,
+            -327.28808
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          -18.9165,
+          -325.5774
+        ],
+        "area_m2": 559.891,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592932,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123067,
+          5898123068,
+          5898123069,
+          5898123070,
+          5898123067
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.807529,
+            32.0759539
+          ],
+          [
+            118.8075579,
+            32.0758576
+          ],
+          [
+            118.8082459,
+            32.0760056
+          ],
+          [
+            118.8082171,
+            32.0761019
+          ],
+          [
+            118.807529,
+            32.0759539
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -54.556492,
+            -355.95573
+          ],
+          [
+            -51.830554,
+            -366.6354
+          ],
+          [
+            13.063752,
+            -350.2222
+          ],
+          [
+            10.347246,
+            -339.54253
+          ],
+          [
+            -54.556492,
+            -355.95573
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          -20.744,
+          -353.089
+        ],
+        "area_m2": 737.764,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592938,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123185,
+          5898123186,
+          5898123187,
+          5898123188,
+          5898123185
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8080827,
+            32.0771003
+          ],
+          [
+            118.8081264,
+            32.0769477
+          ],
+          [
+            118.8086469,
+            32.0770546
+          ],
+          [
+            118.8086032,
+            32.0772072
+          ],
+          [
+            118.8080827,
+            32.0771003
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            -2.329781,
+            -228.81997
+          ],
+          [
+            1.792139,
+            -245.74331
+          ],
+          [
+            50.887323,
+            -233.8881
+          ],
+          [
+            46.765402,
+            -216.96476
+          ],
+          [
+            -2.329781,
+            -228.81997
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          24.2788,
+          -231.354
+        ],
+        "area_m2": 879.721,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592940,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123189,
+          5898123190,
+          5898123191,
+          5898123192,
+          5898123189
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8081653,
+            32.0768521
+          ],
+          [
+            118.8082089,
+            32.0766994
+          ],
+          [
+            118.8087295,
+            32.0768063
+          ],
+          [
+            118.8086858,
+            32.076959
+          ],
+          [
+            118.8081653,
+            32.0768521
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            5.461309,
+            -256.34535
+          ],
+          [
+            9.573797,
+            -273.27978
+          ],
+          [
+            58.678412,
+            -261.42457
+          ],
+          [
+            54.556492,
+            -244.49014
+          ],
+          [
+            5.461309,
+            -256.34535
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          32.0675,
+          -258.885
+        ],
+        "area_m2": 880.289,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592942,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123193,
+          5898123194,
+          5898123195,
+          5898123196,
+          5898123193
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8082219,
+            32.0765942
+          ],
+          [
+            118.8082656,
+            32.0764415
+          ],
+          [
+            118.8087861,
+            32.0765484
+          ],
+          [
+            118.8087424,
+            32.0767011
+          ],
+          [
+            118.8082219,
+            32.0765942
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            10.799997,
+            -284.94646
+          ],
+          [
+            14.921917,
+            -301.88089
+          ],
+          [
+            64.017101,
+            -290.02568
+          ],
+          [
+            59.89518,
+            -273.09125
+          ],
+          [
+            10.799997,
+            -284.94646
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          37.4085,
+          -287.4861
+        ],
+        "area_m2": 880.265,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592945,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123197,
+          5898123198,
+          5898123199,
+          5898123200,
+          5898123197
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8083033,
+            32.0763003
+          ],
+          [
+            118.808347,
+            32.0761476
+          ],
+          [
+            118.8088675,
+            32.0762545
+          ],
+          [
+            118.8088238,
+            32.0764072
+          ],
+          [
+            118.8083033,
+            32.0763003
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            18.477899,
+            -317.53997
+          ],
+          [
+            22.599819,
+            -334.4744
+          ],
+          [
+            71.695003,
+            -322.61919
+          ],
+          [
+            67.573082,
+            -305.68476
+          ],
+          [
+            18.477899,
+            -317.53997
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          45.0865,
+          -320.0796
+        ],
+        "area_m2": 880.265,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592947,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123201,
+          5898123202,
+          5898123203,
+          5898123204,
+          5898123201
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8089474,
+            32.0764772
+          ],
+          [
+            118.8089911,
+            32.0763245
+          ],
+          [
+            118.8095116,
+            32.0764315
+          ],
+          [
+            118.8094679,
+            32.0765841
+          ],
+          [
+            118.8089474,
+            32.0764772
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            79.23142,
+            -297.92176
+          ],
+          [
+            83.35334,
+            -314.85619
+          ],
+          [
+            132.448523,
+            -302.98989
+          ],
+          [
+            128.326603,
+            -286.06655
+          ],
+          [
+            79.23142,
+            -297.92176
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          105.84,
+          -300.4586
+        ],
+        "area_m2": 880.016,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592949,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123205,
+          5898123206,
+          5898123207,
+          5898123208,
+          5898123205
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.809627,
+            32.0766091
+          ],
+          [
+            118.8096706,
+            32.0764565
+          ],
+          [
+            118.8101911,
+            32.0765634
+          ],
+          [
+            118.8101475,
+            32.0767161
+          ],
+          [
+            118.809627,
+            32.0766091
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            143.333411,
+            -283.29405
+          ],
+          [
+            147.445899,
+            -300.21739
+          ],
+          [
+            196.541082,
+            -288.36218
+          ],
+          [
+            192.428594,
+            -271.42775
+          ],
+          [
+            143.333411,
+            -283.29405
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          169.9372,
+          -285.8253
+        ],
+        "area_m2": 879.904,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592951,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123209,
+          5898123210,
+          5898123211,
+          5898123212,
+          5898123209
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8095597,
+            32.076891
+          ],
+          [
+            118.8096034,
+            32.0767384
+          ],
+          [
+            118.8101239,
+            32.0768453
+          ],
+          [
+            118.8100802,
+            32.076998
+          ],
+          [
+            118.8095597,
+            32.076891
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            136.985465,
+            -252.03134
+          ],
+          [
+            141.107386,
+            -268.95468
+          ],
+          [
+            190.202569,
+            -257.09947
+          ],
+          [
+            186.080649,
+            -240.16504
+          ],
+          [
+            136.985465,
+            -252.03134
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          163.594,
+          -254.5626
+        ],
+        "area_m2": 880.016,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592953,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123213,
+          5898123214,
+          5898123215,
+          5898123216,
+          5898123213
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8094854,
+            32.0771459
+          ],
+          [
+            118.8095291,
+            32.0769933
+          ],
+          [
+            118.8100496,
+            32.0771002
+          ],
+          [
+            118.8100059,
+            32.0772529
+          ],
+          [
+            118.8094854,
+            32.0771459
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            129.977258,
+            -223.76293
+          ],
+          [
+            134.099178,
+            -240.68627
+          ],
+          [
+            183.194361,
+            -228.83106
+          ],
+          [
+            179.072441,
+            -211.89663
+          ],
+          [
+            129.977258,
+            -223.76293
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          156.5858,
+          -226.2942
+        ],
+        "area_m2": 880.016,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592955,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:58Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123217,
+          5898123218,
+          5898123219,
+          5898123220,
+          5898123217
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8094075,
+            32.0773859
+          ],
+          [
+            118.8094512,
+            32.0772332
+          ],
+          [
+            118.8099717,
+            32.0773401
+          ],
+          [
+            118.809928,
+            32.0774928
+          ],
+          [
+            118.8094075,
+            32.0773859
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            122.629487,
+            -197.14693
+          ],
+          [
+            126.751407,
+            -214.08136
+          ],
+          [
+            175.84659,
+            -202.22615
+          ],
+          [
+            171.72467,
+            -185.29172
+          ],
+          [
+            122.629487,
+            -197.14693
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          149.238,
+          -199.6865
+        ],
+        "area_m2": 880.265,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592961,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:59Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123229,
+          5898123230,
+          5898123231,
+          5898123232,
+          5898123229
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8086437,
+            32.0775631
+          ],
+          [
+            118.8086815,
+            32.0774348
+          ],
+          [
+            118.8091386,
+            32.0775316
+          ],
+          [
+            118.8091007,
+            32.0776599
+          ],
+          [
+            118.8086437,
+            32.0775631
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            50.585489,
+            -177.49545
+          ],
+          [
+            54.150902,
+            -191.72392
+          ],
+          [
+            97.266,
+            -180.9888
+          ],
+          [
+            93.691154,
+            -166.76033
+          ],
+          [
+            50.585489,
+            -177.49545
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          73.9234,
+          -179.2421
+        ],
+        "area_m2": 651.721,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592963,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:59Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123233,
+          5898123234,
+          5898123235,
+          5898123236,
+          5898123233
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.809365,
+            32.0776234
+          ],
+          [
+            118.8094127,
+            32.0774965
+          ],
+          [
+            118.8098238,
+            32.0776075
+          ],
+          [
+            118.8097761,
+            32.0777343
+          ],
+          [
+            118.809365,
+            32.0776234
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            118.620754,
+            -170.80818
+          ],
+          [
+            123.119967,
+            -184.88139
+          ],
+          [
+            161.896201,
+            -172.57149
+          ],
+          [
+            157.396988,
+            -158.50937
+          ],
+          [
+            118.620754,
+            -170.80818
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          140.2585,
+          -171.6926
+        ],
+        "area_m2": 600.851,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 4,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_inside_named_landuse_ownership_unverified",
+        "note": "仅地理归属关联生活区，普通居民产权/校园建筑身份不确认，不自动纳入78。"
+      },
+      {
+        "osm_way_id": 624592965,
+        "osm_version": 1,
+        "osm_timestamp": "2018-09-11T02:14:59Z",
+        "osm_tags": {
+          "building": "apartments"
+        },
+        "node_ids": [
+          5898123237,
+          5898123238,
+          5898123239,
+          5898123240,
+          5898123237
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8093031,
+            32.0778732
+          ],
+          [
+            118.8093439,
+            32.0777244
+          ],
+          [
+            118.8097399,
+            32.0778023
+          ],
+          [
+            118.8096991,
+            32.0779511
+          ],
+          [
+            118.8093031,
+            32.0778732
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            112.782153,
+            -143.10536
+          ],
+          [
+            116.630536,
+            -159.60728
+          ],
+          [
+            153.982491,
+            -150.96817
+          ],
+          [
+            150.134108,
+            -134.46625
+          ],
+          [
+            112.782153,
+            -143.10536
+          ]
+        ],
+        "vertex_count_including_closure": 5,
+        "center_vertex_mean_local_xy_m": [
+          133.3823,
+          -147.0368
+        ],
+        "area_m2": 649.626,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 3,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 2,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "residential_crosses_or_partially_inside_landuse_ownership_unverified",
+        "note": "与生活区边界部分重合，需更严格产权及地理核查；不自动纳入。"
+      },
+      {
+        "osm_way_id": 1425207249,
+        "osm_version": 1,
+        "osm_timestamp": "2025-08-27T04:29:16Z",
+        "osm_tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "name": "一村餐厅"
+        },
+        "node_ids": [
+          13099762994,
+          13099762995,
+          13099762996,
+          13099762997,
+          13099762998,
+          13099762999,
+          13099763000,
+          13099763001,
+          13099762994
+        ],
+        "node_versions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ring_wgs84_lon_lat": [
+          [
+            118.8087141,
+            32.0772817
+          ],
+          [
+            118.808765,
+            32.0771282
+          ],
+          [
+            118.8088273,
+            32.0771498
+          ],
+          [
+            118.8088925,
+            32.077073
+          ],
+          [
+            118.8090114,
+            32.0771114
+          ],
+          [
+            118.8090114,
+            32.0771737
+          ],
+          [
+            118.809051,
+            32.0771785
+          ],
+          [
+            118.8090029,
+            32.0773585
+          ],
+          [
+            118.8087141,
+            32.0772817
+          ]
+        ],
+        "ring_local_xy_m": [
+          [
+            57.225836,
+            -208.70271
+          ],
+          [
+            62.026883,
+            -225.72586
+          ],
+          [
+            67.903213,
+            -223.33042
+          ],
+          [
+            74.05308,
+            -231.84754
+          ],
+          [
+            85.268099,
+            -227.58898
+          ],
+          [
+            85.268099,
+            -220.67991
+          ],
+          [
+            89.003295,
+            -220.14759
+          ],
+          [
+            84.466353,
+            -200.18559
+          ],
+          [
+            57.225836,
+            -208.70271
+          ]
+        ],
+        "vertex_count_including_closure": 9,
+        "center_vertex_mean_local_xy_m": [
+          75.6519,
+          -219.7761
+        ],
+        "area_m2": 638.805,
+        "relation_to_old_boundary_91198730": {
+          "a_vertices_strictly_inside_b": 0,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": false,
+          "intersects_including_touch": false
+        },
+        "relation_to_village_landuse": {
+          "a_vertices_strictly_inside_b": 8,
+          "b_vertices_strictly_inside_a": 0,
+          "proper_edge_crossings": 0,
+          "touching_edge_pairs": 0,
+          "positive_overlap_evidenced": true,
+          "intersects_including_touch": true
+        },
+        "classification": "confirmed_named_school_associated_restaurant",
+        "note": "2026校园活动与学校资产经营公司证实一村餐厅实际存在；没有独立实拍外立面，不先推断层数或材质。"
+      }
+    ],
+    "official_evidence": [
+      {
+        "url": "https://www.njfu.edu.cn/nltpxw/xysh/20221107/i263633.html",
+        "use": "2022 school epidemic-management notices explicitly included 南林一村 and 二村 in 新庄校区 scope; this is not ownership survey or legal boundary"
+      },
+      {
+        "url": "https://art.njfu.edu.cn/xsyd/20260512/i357848.html",
+        "use": "2026 school campus study activity departed from 一村餐厅"
+      },
+      {
+        "url": "https://zcgs.njfu.edu.cn/gsgk/ldtd/index.html",
+        "use": "official asset management corporation responsible for 一村餐厅"
+      },
+      {
+        "url": "https://gsnfu.njfu.edu.cn/xwgz/xwsy/20210329/i207352.html",
+        "use": "school degree office lists 一村 as near 小南门"
+      }
+    ],
+    "constraints": [
+      "leave all ordinary residential rings as associated area/context with unresolved school ownership and no unit names inferred",
+      "restaurant named geometry only, facade/levels pending",
+      "do not publicize private resident details or infer living arrangements"
+    ]
+  },
+  "info_building_gap": {
+    "osm_node_id": 13409930649,
+    "osm_node_version": 1,
+    "osm_node_timestamp": "2025-12-27T04:13:27Z",
+    "osm_tags": {
+      "amenity": "college",
+      "education": "college",
+      "name": "信息科学与技术学院、人工智能学院"
+    },
+    "wgs84_lon_lat": [
+      118.8057485,
+      32.0781913
+    ],
+    "local_xy_m": [
+      -222.498805,
+      -107.82807
+    ],
+    "inside_old_boundary_91198730": true,
+    "contains_building_way_count": 0,
+    "nearby_closed_ways_by_distance": [
+      {
+        "osm_way_id": 863304007,
+        "name": null,
+        "building": "train_station",
+        "layer": "-1",
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 19.745
+      },
+      {
+        "osm_way_id": 160773491,
+        "name": "南林大厦",
+        "building": "hotel",
+        "layer": null,
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 47.989
+      },
+      {
+        "osm_way_id": 160735228,
+        "name": "文科楼",
+        "building": "yes",
+        "layer": "1",
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 103.096
+      },
+      {
+        "osm_way_id": 624592915,
+        "name": null,
+        "building": "apartments",
+        "layer": null,
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 122.671
+      },
+      {
+        "osm_way_id": 339297729,
+        "name": null,
+        "building": "house",
+        "layer": null,
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 142.254
+      },
+      {
+        "osm_way_id": 624592919,
+        "name": null,
+        "building": "apartments",
+        "layer": null,
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 147.879
+      },
+      {
+        "osm_way_id": 624592921,
+        "name": null,
+        "building": "apartments",
+        "layer": null,
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 152.442
+      },
+      {
+        "osm_way_id": 91203399,
+        "name": "南京国际会议展览中心",
+        "building": "yes",
+        "layer": null,
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 168.586
+      },
+      {
+        "osm_way_id": 624592923,
+        "name": null,
+        "building": "apartments",
+        "layer": null,
+        "contains_info_college_poi": false,
+        "distance_to_polygon_edge_m": 172.604
+      }
+    ],
+    "classification": "verified_public_college_poi_exact_building_footprint_unknown",
+    "official_evidence": [
+      {
+        "url": "https://it.njfu.edu.cn/",
+        "use": "college current address at 信息楼"
+      },
+      {
+        "url": "https://it.njfu.edu.cn/c1599/index.html",
+        "use": "historical page name 教学10楼"
+      },
+      {
+        "url": "https://net.njfu.edu.cn/sjNFCk/list.htm",
+        "use": "official information building equals 科研综合楼 in Xinzhuang"
+      }
+    ],
+    "note": "point is college POI, not surveyed building centroid, entry or footprint; underground station, Hotel and 文科楼 are not this building."
+  },
+  "explicitly_excluded": [
+    {
+      "osm_way_id": 624598715,
+      "name": "林化所",
+      "reason": "Chinese Academy of Forestry separate institution, not a campus building; school source https://www.njfu.edu.cn/jxky/20250904/i343276.html describes collaboration between separate institutions"
+    }
+  ],
+  "combined_overview": [
+    {
+      "scope": "original teaching campus frozen GIS",
+      "record_count": 78,
+      "state": "unchanged; do not add new counts to old denominator"
+    },
+    {
+      "scope": "southeast independent",
+      "library_file_id": "libfile_7f4a7a32dda08191acecfc02f99d4800",
+      "records": 24,
+      "classification_counts": {
+        "confirmed_individual_school_building": 1,
+        "courtyard_reference_not_building": 2,
+        "explicit_named_qingjiao_individual": 5,
+        "named_layer_minus_one_group_do_not_model_above_ground": 1,
+        "named_overlapping_group_envelope_do_not_model_as_building": 1,
+        "nandashan_above_ground_candidate_inside_named_layer_minus_one_extent": 7,
+        "nearby_unassigned_apartment_not_confirmed_school": 2,
+        "unnamed_individual_within_qingjiao_group_candidate": 5
+      }
+    },
+    {
+      "scope": "north Xuanwu dorms independent",
+      "library_file_id": "libfile_5f03477340088191b91008907371b390",
+      "records": 5,
+      "confirmed_named_buildings": 3,
+      "group_landuse": 1,
+      "existing_east_gate_control_do_not_duplicate": 1
+    },
+    {
+      "scope": "southwest village one and info building gap",
+      "records": 24,
+      "confirmed_named_school_restaurant": 1,
+      "residential_ownership_unknown": 21,
+      "group_landuse": 1,
+      "point_only_unbound_info": 1
+    },
+    {
+      "scope": "northeast hillside 22-24",
+      "state": "official identities and real group photo but no reliable individual GIS footprint; no new ring invented"
+    }
+  ],
+  "model_state": "independent evidence only, no model, no aesthetic pass, no legal ownership change"
+}
