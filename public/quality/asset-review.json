@@ -5246,6 +5246,37 @@
         "逸夫楼玻璃楼梯R2与西潭历史石环口R2技术复开无发现，实际现状/位置均未核。"
       ],
       "limitations": "不是75栋建筑或整校园总面数，未任何审美通过，原总工程未改。"
+    },
+    "cloud_independent_reopen_76_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "candidate_versions": 76,
+      "expanded_faces_across_all_versions": 53377981,
+      "unique_evaluated_faces_across_all_versions": 4241178,
+      "additional_candidate": "oxalis_R3",
+      "new_expanded_faces": 2602118,
+      "new_unique_faces": 159060,
+      "new_flags": 0,
+      "unpacked_images": 0,
+      "fix": "红花酢浆草R1 1002、R2 936、R3 0个小于1e-10㎡面，改源几何近共线三角且连续闭蕾；独立复开实际验证，不调阈值。游泳馆R3岸砖UV同样已纠正。",
+      "limitations": "模型版本及重复LOD不能当作建筑数或整个校园面数；历史失败版本保留，最新版本仍需实际渲染、现场坐标与独立审美，0最后批准。"
+    },
+    "yifu_historical_glazed_stair_R2_20270102": {
+      "status": "changes_needed",
+      "actual_faces": 4318,
+      "objects": 73,
+      "glass": 24,
+      "closed_stair_flights": 4,
+      "tread_rays": 40,
+      "real_render": true,
+      "limitations": "2014历史窗墙局部，不是整栋，不保证真实行走或安全规范，实际当前方位和尺寸待核。"
+    },
+    "xitan_ring_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "历史照片中的石环口，未推断用途",
+      "actual_render": true,
+      "color_diagnostic": "同机位5区相对RGB差14.97→11.17；非色卡标定",
+      "limitations": "位置、用途、内纹和当前状态未知；不合并。"
     }
   }
 }
