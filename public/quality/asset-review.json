@@ -132,7 +132,7 @@
       "priority": "优先",
       "category": "建筑或场地",
       "spec_url": "/tasks/B624598673.json",
-      "status": "candidate",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "awaiting_evidence",
@@ -141,8 +141,8 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_ref": "latest_review.new_library_A_facade_r4",
-      "review_note": "2026-12-30 独立主立面 R4 已建模与重开复验，未合入；34.9m 为整馆文献最高高度，不等于A馆各处实测。仅主立面试件，地理朝向、实际窗格、侧立面、屋顶和入口标识待核。不要把局部候选当成整体通过。 1/2收到R6，四道竖口局部试配，哈希一致；不代表现场测量。",
+      "review_ref": "latest_review.library_A_R8_left_reveal_20270102",
+      "review_note": "2026-12-30 独立主立面 R4 已建模与重开复验，未合入；34.9m 为整馆文献最高高度，不等于A馆各处实测。仅主立面试件，地理朝向、实际窗格、侧立面、屋顶和入口标识待核。不要把局部候选当成整体通过。 1/2收到R6，四道竖口局部试配，哈希一致；不代表现场测量。 2027-01-02：R7/R8根据2025官方照片修摄像机左侧亮窗和顶底光缝，保留原3口，实际复开/渲染查验。",
       "photo_needs": [
         "同一位置正面全高照片，含地面及屋顶边缘",
         "入口正斜视、LIBRARY字标与幕墙分格",
@@ -683,7 +683,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298071.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -691,7 +691,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.canteen2_R2_20270102",
+      "review_note": " 2027-01-02：2023学校招租实照支持二食堂可见凸出体R2局部样件；几何、材质与真实渲染已有独立记录，实际位置/尺寸待证。"
     },
     {
       "id": "B339298072",
@@ -3329,7 +3331,33 @@
           "limitations": "未确认对应具体宿舍，不自动套入。真实楼号、尺寸与材质待现场确认。"
         }
       ],
-      "restrictions": "所有均局部候选；关联alias仅历史名称线索，非当前确认GIS footprint。无审美通过，自测不替代两位审核者。"
+      "restrictions": "所有均局部候选；关联alias仅历史名称线索，非当前确认GIS footprint。无审美通过，自测不替代两位审核者。",
+      "local_receipt": {
+        "verified": "2027-01-02 16:32 中国时间",
+        "count": 5,
+        "zip_crc_all_pass": true,
+        "blender": "5.3.1",
+        "evaluated_faces": [
+          72008,
+          18140,
+          233996,
+          201896,
+          22380
+        ],
+        "total_evaluated_faces": 548420,
+        "missing_materials": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_faces": 0,
+        "connected_image_mesh_without_uv": 0,
+        "scan_maps_packed": [
+          3,
+          3,
+          3,
+          6,
+          3
+        ],
+        "limitation": "本机复开的几何材质技术检查不代替实际审美、现场定位与两名审核。"
+      }
     },
     "latest_codex_material_uv_audit_20270102": {
       "date": "2027-01-02",
@@ -3417,6 +3445,42 @@
           "北端屋顶/连接段，公共通行处西立面"
         ]
       }
+    },
+    "library_A_R8_left_reveal_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B624598673",
+      "source": "https://lib.njfu.edu.cn/DFS/file/2025/09/26/202509260921170047elnrn.pdf#page=5",
+      "source_Codex_R6_sha256": "a119e7985827e2519162cdb7ebb5147bed05f6ad3fda6ca4c6c8b41a78d09eb3",
+      "model_sha256": "ab11306cb297ee8919d0efe08ac1443980449eca409e4976dd565b7ac428045f",
+      "R7": "官方2025图可辨左侧两道暗竖口，原左三道亮缝。保留三旧洞位置及玻璃；42闭合框、密封、遮光后板和侧向封闭部件，27/27玻璃及背板光线测试。R7实渲发现顶部亮边。",
+      "R8": "按原几何真实间距补6个闭合石质顶底回边（30/30射线）、保留原93网格几何，复开48个新增部件288面全部闭合非退化。R5/R6以后的A/B/C两机位实渲确认亮边遮闭。",
+      "limitations": "仅左侧原窗洞光学及结构修正。第三道数量、各处尺寸、现场窗型及反射未确认；仍需实际参考，不合并审美未通过。"
+    },
+    "canteen2_R2_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B339298071",
+      "model_sha256": "56e8adb0273bab6fd11ec5d1d850a0623d5d55a4578a41ad902b92a9223ba494",
+      "sources": [
+        "https://www.ejy365.com/info/ejy122865",
+        "https://pic.ejy365.com/cqjy/upload/doc/2023/11/28/mid_afbfe324a6d2445aa8babf5739470629.jpg"
+      ],
+      "exterior_study": "按真实招租建筑凸出体可见段重建4×3凹窗（下排4扇外开）、70块独立灰板、2风口、顶部栏杆，真实扫描PBR。",
+      "faces": 37574,
+      "meshes": 334,
+      "nonmanifold_R1": 16,
+      "nonmanifold_R2": 0,
+      "degenerate_R2": 0,
+      "glass_rays": 108,
+      "cladding_and_backing_hole_checks": 350,
+      "seam_checks": 17,
+      "guardrail_connections": 15,
+      "relative_color_difference_R1_R2": [
+        21.33,
+        4.39
+      ],
+      "limitations": "色差仅相对区域RGB未校准；实测位置、尺寸、材质及窗状态仍须找现场照片，非整楼外观审美通过。"
     }
   }
 }
