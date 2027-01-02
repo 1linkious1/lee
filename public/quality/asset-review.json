@@ -487,17 +487,17 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296869.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "changes_needed",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
-      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
+      "review_ref": "latest_review.dorm5_6_roof_R2_20270102",
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。 1/2 新增独立实拍卫星屋面R2。5/6依据各自可见形态，不复制矩形模板，6东侧树影截断；实际A/B局部色阶校正，外墙材质/尺寸/设备功能待实地。"
     },
     {
       "id": "B339296870",
@@ -505,15 +505,17 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296870.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "changes_needed",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 1/2 新增独立实拍卫星屋面R2。5/6依据各自可见形态，不复制矩形模板，6东侧树影截断；实际A/B局部色阶校正，外墙材质/尺寸/设备功能待实地。",
+      "review_ref": "latest_review.dorm5_6_roof_R2_20270102"
     },
     {
       "id": "B339296873",
@@ -4419,7 +4421,8 @@
         "notes": "额外审查背景计入场景；无几何/UV旗标"
       },
       "checks": "96/96石板，84/84玻璃，93/93真实缝，20/20柱标高；实际6中央、4翼窗格分段比例。候选，不整楼合并。",
-      "R3_status": "R3连续柱体取消共面叠层假球状阴影，437网格54486面，96/84/93/20实查保持，R3实际两机位完成，历史外墙仍过亮/现状待核，不合并。"
+      "R3_status": "R3连续柱体取消共面叠层假球状阴影，437网格54486面，96/84/93/20实查保持，R3实际两机位完成，历史外墙仍过亮/现状待核，不合并。",
+      "R3_review": "R3 continuous closed column with actual recess grooves eliminates overlap bubble shading; 437 meshes 54486 faces. Actual two views archive, source gray-blue band RGB114/121/130, R1 238/235/232, R2 86/96/106, R3 155/162/169 (uncalibrated optical comparison). Current exterior unverified."
     },
     "west_gate_lamp_R3_20270102": {
       "status": "changes_needed",
@@ -4516,6 +4519,66 @@
         22.73
       ],
       "review": "同机位光照及几何不变，瓦更深、下窗灰绿、墙变浅，仍缺真实风化/玻璃变化。"
+    },
+    "old_library_eave_soffit_R5_20270102": {
+      "status": "changes_needed",
+      "scope": "Historic visible gutter, elbow and eave underside ribbing; independent detail only, profile/dimensions/materials and site placement unverified.",
+      "sources": [
+        "https://www.njfu.edu.cn/uploads/image/20140627/20140627150928_50847.jpg",
+        "https://commons.wikimedia.org/wiki/File:NFU_old_library.png (TAMAAAA CC BY-SA4.0, reference only, no copied pixels)"
+      ],
+      "actual_checks": {
+        "gutter_outlet_open_rays": 24,
+        "open_pipe_lumen_rays": 24,
+        "trial_thickness_mm": 2,
+        "soffit_ribs": 78,
+        "rib_face_rays": 78,
+        "clear_gaps": 77,
+        "test_support_contacts": 78,
+        "preview_support_overlap_mm": 0.5
+      },
+      "actual_reopen_gate": "0E/0R/0I",
+      "review": "R1 top ring index error physically blocked lumen; R2 true opening, R3 added profile and sleeve trial, R4 corrected rotated lip UV errors; R5 actual 78 independent underside ribs based on 2016 photo. Real support and material need near photo; preview wall/fascia not merge assets."
+    },
+    "old_library_gable_louver_R3_20270102": {
+      "status": "changes_needed",
+      "source": "https://commons.wikimedia.org/wiki/File:NFU_old_library.png (TAMAAAA CC BY-SA4.0, 2016 reference only)",
+      "scope": "Historical triangular red gable/louver visible detail, origin-local, exact dimensions, count, material and present state unknown",
+      "geometry": {
+        "closed_meshes": 49,
+        "faces": 4630,
+        "closed_slats": 46,
+        "slat_face_hits": 46,
+        "gap_rays": 44
+      },
+      "gate": "0E/0R/0I cold re-open",
+      "review": "R1 lower red band and shine through gaps unrealistic. R2 denser louvers, dark lower border and local red/wood color. R3 only enlarges reversible dark VIEW_ONLY backing, still true open gaps. No shape inference for whole roof, no final aesthetic approval."
+    },
+    "dorm5_6_roof_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "Two distinct named student dorm roof candidates B339296869/B339296870; actual OSM and satellite roof shape, visible colors only, actual material/function/height not proven",
+      "geometry": {
+        "five": {
+          "faces": 37690,
+          "checks": 643
+        },
+        "six": {
+          "faces": 34716,
+          "checks": 409
+        }
+      },
+      "review": "Same geometry/UV through R2, independent visible patches color graded based actual imagery, 6 building's eastern tree-shadow section expressly truncated. Actual roof-edge/current exterior pending."
+    },
+    "dorm_group_2026_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.yzwb.net/news/jy/202605/t20260519_354516.html",
+      "scope": "2026报道公开可见研楼/7–8栋院落局部；未知具体栋号，不能与已建研楼/932混同或绑定GIS",
+      "geometry": {
+        "meshes": 640,
+        "faces": 54236,
+        "actual_checks": 198
+      },
+      "review": "蓝灰横缝、实体凹窗、独立AC网罩/三角托、排水管及物理材质。R1 uniform青蓝玻璃/规则雨污条纹，R2实渲改更中性反射与不规则宽斑，固定窗RGB通道差66→30，雨污邻列描述指标1.924→.909；源现场雨污和颜色仍待现场，未通过审美。"
     }
   }
 }
