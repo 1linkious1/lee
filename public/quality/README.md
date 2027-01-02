@@ -59,3 +59,11 @@ python ab_gate/check_ab_gate.py A_metrics.json B_metrics.json AB_report.json
 实际图像资源盘点：[96个现用图像数据块逐项待审清单](texture-register-v0.2.2.json)。命名静态检查只是筛选信号，不能证明节点连接正确；特别是透明贴图要查颜色和 Alpha 输出的实际接法，不能直接按名称改色彩空间。每张贴图待验收。
    
 [独立资产审美档案模板](individual-asset-review-template.json) · [现有任务与通用资产](asset-review.json)
+
+### 2027-01-02：最终发布前只读门禁
+
+[最终发布门禁说明](RELEASE_GATE_README_zh.md) · [读取审核状态脚本](check_release_readiness.py) · [六项回归测试](test_release_readiness.py)
+
+默认核对整个任务登记的每个资产，草稿仍可自由迭代；最终模式若存在未通过、未双审或缺真实渲染证据的资产，明确拒绝判定可正式发布。此工具不修改审核状态、不替代实际实拍审美或技术验证。
+
+扩展地理独立证据：[东南](southeast-extension-20270102.json) · [北侧](north-extension-20270102.json) · [西南与信息楼缺口](southwest-site-evidence-20270102.json)。均为 OSM ODbL 数据及分类审查，不自动扩大校界或确认住宅产权。
