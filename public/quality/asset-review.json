@@ -5230,6 +5230,22 @@
       "real_render": true,
       "changes": "消除径向星纹、调整石间错位与落叶接地",
       "limitations": "场地定位与真实石材未确认；背景草不作为正式植被。"
+    },
+    "cloud_independent_reopen_75_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "candidate_versions": 75,
+      "additional_versions": 4,
+      "additional_no_flags": 3,
+      "expanded_faces_across_versions": 50775863,
+      "unique_evaluated_faces_across_versions": 4082118,
+      "unpacked_images_latest": 0,
+      "findings": [
+        "泳池R3：80岸砖纹理UV及切线法线修复，复开无发现；R3尚待真实图，不用R2图冒充。",
+        "酢浆草R2：17共享网格936个极瘦长面，已定位为轮廓三角化近共线，不是微毛；需修。",
+        "逸夫楼玻璃楼梯R2与西潭历史石环口R2技术复开无发现，实际现状/位置均未核。"
+      ],
+      "limitations": "不是75栋建筑或整校园总面数，未任何审美通过，原总工程未改。"
     }
   }
 }
