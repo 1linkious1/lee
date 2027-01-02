@@ -1729,7 +1729,7 @@
             "notes": "冻结v0.2.2中选定可见建筑层，垂直射线从z=100m检测至z>2m；排除道路、地形和植被。采样比例不是实际测绘面积。"
           },
           "official_history": "https://dag.njfu.edu.cn/2022/0512/c1741a14879/page.htm",
-          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。",
+          "review_note": "校史档案馆确认林学、林机、林工历史分别为教1、教3、教4，后续加层改造；当前旧代理仅部分覆盖实际OSM闭合轮廓，需确认门牌、完整正侧背立面和楼高、屋面后独立重建，保持旧代理。 1/2已接续本机R4过程候选改局部檐口实扫描材质R5b，45,174评估面重开通过；未经实测朝向或审美认可。",
           "identity_evidence": {
             "status": "strong_building_identity_support_not_exact_georeference",
             "building": "林学楼（教1）",
@@ -3056,6 +3056,28 @@
         21.324221
       ],
       "limitations": "独立重新读取两组同机位透明原图，掩膜重合仅为本模型中景近似，不是实际光透射、校园性能或树种/尺寸/位置测绘。未合并。"
+    },
+    "teach1_R5b_portal_material_20270102": {
+      "date": "2027-01-02",
+      "task": "B339297725",
+      "status": "independent_trial_technical_recheck_passed_aesthetic_pending",
+      "source": "Codex 林学楼 R4过程候选，尚未正式交付",
+      "source_candidate_sha256": "b32ec3c1e61064a399064c685b3914e250d2c5965217bafdc8d04073397b2318",
+      "candidate_sha256": "06226b88acacddb746a172df7ca3c803ba532d8e3cc36acc307be39f17e8e3d8",
+      "original_meshes_unchanged": 456,
+      "refined_objects": 17,
+      "actual_evaluated_faces": 45174,
+      "old_recheck_failure": "R5独立重开发现4个评估退化面，因重复旧倒角撤回；R5b保留R4实际评估后网格并重新计算UV、扫描材质，复开通过。",
+      "geometry_errors": {
+        "nonmanifold": 0,
+        "open_edges": 0,
+        "inconsistent": 0,
+        "zero_area": 0
+      },
+      "material": "https://polyhaven.com/a/concrete_wall_009 CC0 1.8m 实际扫描颜色、法线、粗糙度独立；灰绿灰黄相对试配",
+      "photo": "https://linxue.njfu.edu.cn/DFS/file/2025/09/02/202509020949239508qm8t5.png",
+      "render": "Blender 5.3.1 CPU，四张720×450同机位同照明图已完成并重开核验",
+      "remaining": "历史造型、真实齿饰/花纹、往内门廊、牌匾、现场尺寸和GIS边界待证；局部材料变化不等同于整栋通过，不合并。"
     }
   }
 }
