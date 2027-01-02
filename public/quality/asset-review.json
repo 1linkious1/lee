@@ -5427,6 +5427,25 @@
       "real_render": true,
       "fix": "6纵框原穿横梁，12独立分段实体端面接触；72实际端面、252玻璃厚度、336密封实际测试；同机位实际图黑方孔消失。",
       "limitations": "R2西边试位历史副本不是R5准确坐标，仍需尺寸和现场颜色。"
+    },
+    "main_teaching_R11_full_building_private_review_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "scope": "本机实际R11独立整栋审查模型，原R7及校园工程不改。六组2020照片可见开启窗模式，真8mm玻璃，角度为试验，另外两处照片可见外机（bay7/9附近）模型候选。",
+      "new_open_sash_meshes": 24,
+      "real_opened_glass_panes": 6,
+      "old_glass_vertices_changed": 48,
+      "other_glass_vertices_retained": 7344,
+      "other_asset_mesh_signatures_preserved": 143,
+      "air_conditioner_visible_trial_count": 2,
+      "air_conditioner_new_meshes": 52,
+      "air_conditioner_new_faces": 876,
+      "actual_cold_reopen_new_meshes": 76,
+      "actual_cold_reopen_new_faces": 1020,
+      "new_flags": 0,
+      "unpacked_images": 0,
+      "actual_render": true,
+      "limitations": "未实测开启角度或AC真实型号/尺寸/管路；窗口墙面、窗轴、所有翼楼实际层高及R5入口位置仍待现场证实，审美未过。不是整校完成，不发布私有模型。"
     }
   }
 }
