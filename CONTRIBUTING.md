@@ -14,11 +14,15 @@ Blender 4.2+，米制，Z 向上，独立对象按任务编号命名。保持项
 - 从公开 v0.2.0 或兼容的 v0.2.1 ReadyView 基础工程副本开始，选择对应任务编号。一个窗口、一棵树、一段路面、材质或错误提示都可以贡献。
 - **模型**：把改动放进独立 Collection（命名 `任务ID_昵称_版本`）；在另一个空白 .blend 中使用 File → Append 导入该 Collection，并打包需要的授权贴图。也可以 File → Export → glTF 2.0，启用 Selected Objects 导出 GLB，保持尺度和世界变换，不把对象重置到原点。若涉及依赖，将必要材质/贴图一并交付。
 - 原对象被替换或需要删除时，清单写明原对象/集合、操作 add / replace / request_remove、新名称、变更原因，维护者审核决定，不能直接删除总工程对象。
-- 每次附 [差分清单](https://njfu-campus-cobuild.pages.dev/delta_manifest_template.json)、同机位前后截图、参考来源许可、公开昵称、当前基准版本、待核验事项、运行检查结果（PASS/FAIL/未运行），仅上传改动文件或任何已授权下载链接。
+- 每次附 [差分清单](https://njfu-campus-cobuild.pages.dev/delta_manifest_template.json)、同机位前后截图、参考来源许可、公开昵称、当前基准版本、待核验事项、作者自测结果（PASS/FAIL/未运行），仅上传改动文件或任何已授权下载链接。
 - [按任务生成 AI 提示词](https://njfu-campus-cobuild.pages.dev/task)；[85项机器可读任务](https://njfu-campus-cobuild.pages.dev/tasks/index.json)。把任务 JSON 交给 AI，要求先核对实拍而非臆造，不执行不可信脚本，不覆盖主工程。AI 不具备文件访问时应提示所缺材料，不得假称建模完成。
 
 
 ## 提出问题与互审
 - 发现建筑错位、缺失、材质不实或性能问题，可以直接 [提交问题](https://github.com/1linkious1/njfu-campus-digital-twin/issues/new)；不用提供模型。附任务编号、地点或截图、问题及预期结果。
 - [打开待审核投稿](https://github.com/1linkious1/njfu-campus-digital-twin/issues?q=is%3Aissue+is%3Aopen)；所有具备 GitHub 账户的参与者都可以在对应 Issue 下留下独立意见。作者不能自审；至少两名不同参与者同意后由维护者登记，不等同于自动授予合并权限。
-- 审核意见建议格式：`审核：通过／需修改`；`证据／坐标／材质／许可检查：...`；`待修改问题：...`。通过后，维护者在隔离副本运行实际检查（PASS/FAIL/未运行），记录贡献和结果，失败不覆盖主工程。
+- 审核意见建议格式：`回执键（receipt_key）：...`；`审核：通过／需修改`；`证据／坐标／材质／许可检查：...`；`待修改问题：...`。同一作品版本至少两名非作者独立审核，修改文件或基准后重新审核。维护者在隔离副本运行实际检查（PASS/FAIL/未运行），绑定候选回执键与新报告，失败不覆盖主工程。
+
+- 文件哈希、基准补丁、两票和本机检查的具体登记规则：[合并与运行检查](MERGE_PIPELINE.md)。作者自测、同行意见、维护者实际运行以及审美验收须分别记录；不会自动执行来稿或自动合并。
+
+不会计算 SHA-256 的同学仍可投稿，维护者可在接收文件时协助生成回执键，但文件校验完成之前不登记通过票数。
