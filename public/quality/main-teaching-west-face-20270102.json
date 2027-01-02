@@ -1,0 +1,257 @@
+{
+  "osm_way": 339297728,
+  "osm_version": 3,
+  "osm_timestamp": "2025-08-27T04:29:16Z",
+  "osm_source": "https://api.openstreetmap.org/api/0.6/way/339297728/full.json",
+  "license": "OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
+  "origin_lon_lat": [
+    118.8081074,
+    32.0791636
+  ],
+  "coordinate_convention": "X east/Y north/Z up, meters; same prior base local conversion, frozen original not independently available in cloud; source current public OSM",
+  "ring_lon_lat": [
+    [
+      118.8110907,
+      32.0794609
+    ],
+    [
+      118.8111369,
+      32.0792964
+    ],
+    [
+      118.8118086,
+      32.0794348
+    ],
+    [
+      118.8117501,
+      32.0795993
+    ],
+    [
+      118.811556,
+      32.0795549
+    ],
+    [
+      118.8115159,
+      32.0796828
+    ],
+    [
+      118.8115467,
+      32.0796932
+    ],
+    [
+      118.8115067,
+      32.0798368
+    ],
+    [
+      118.8117408,
+      32.0798916
+    ],
+    [
+      118.8117069,
+      32.080017
+    ],
+    [
+      118.8114697,
+      32.0799726
+    ],
+    [
+      118.8114173,
+      32.0801449
+    ],
+    [
+      118.8113803,
+      32.080137
+    ],
+    [
+      118.8113526,
+      32.0802362
+    ],
+    [
+      118.8115529,
+      32.0802806
+    ],
+    [
+      118.8115036,
+      32.0804425
+    ],
+    [
+      118.8108412,
+      32.0803093
+    ],
+    [
+      118.8108874,
+      32.0801527
+    ],
+    [
+      118.8112448,
+      32.0802154
+    ],
+    [
+      118.8112694,
+      32.0801214
+    ],
+    [
+      118.8112263,
+      32.0801083
+    ],
+    [
+      118.8113619,
+      32.0796489
+    ],
+    [
+      118.8114112,
+      32.0796619
+    ],
+    [
+      118.8114389,
+      32.0795262
+    ],
+    [
+      118.8110907,
+      32.0794609
+    ]
+  ],
+  "ring_xy_m": [
+    [
+      281.3941599834039,
+      32.97056999996926
+    ],
+    [
+      285.75188806680643,
+      14.727519999537009
+    ],
+    [
+      349.10872689109715,
+      30.076080000027616
+    ],
+    [
+      343.5908244470008,
+      48.31912999967187
+    ],
+    [
+      325.28270710938847,
+      43.395169999653405
+    ],
+    [
+      321.5003500506783,
+      57.579279999932
+    ],
+    [
+      324.40550210538646,
+      58.73264000001441
+    ],
+    [
+      320.6325773579852,
+      74.65788000015223
+    ],
+    [
+      342.7136194429988,
+      80.73520000025312
+    ],
+    [
+      339.51606572029,
+      94.64205999965571
+    ],
+    [
+      317.1426219672758,
+      89.71809999963725
+    ],
+    [
+      312.20009054787187,
+      108.82616999993431
+    ],
+    [
+      308.710135155822,
+      107.9500599999399
+    ],
+    [
+      306.09738476911457,
+      118.95134000005925
+    ],
+    [
+      324.99030544138776,
+      123.87530000007771
+    ],
+    [
+      320.34017568998456,
+      141.83000999950437
+    ],
+    [
+      257.8605418710363,
+      127.05813000023696
+    ],
+    [
+      262.2182699544389,
+      109.69118999979912
+    ],
+    [
+      295.92935257361495,
+      116.64461999989442
+    ],
+    [
+      298.24970129366216,
+      106.22002000021027
+    ],
+    [
+      294.1843748782602,
+      104.76722999978065
+    ],
+    [
+      306.97458977177615,
+      53.819770000125544
+    ],
+    [
+      311.6247195231794,
+      55.26146999963757
+    ],
+    [
+      314.23746991122727,
+      40.21233999949416
+    ],
+    [
+      281.3941599834039,
+      32.97056999996926
+    ]
+  ],
+  "source_observation": [
+    "Esri z20 tile request returned Map data not yet available; rejected. z19 actual visible satellite confirmed OSM footprint, not current on-site date/measurement.",
+    "Long narrow central west side faces paved parking courtyard with visible parked cars, consistent with 2020 official school front photo vehicles/large paved approach. Eastern center projection faces vegetated side/trees. Thus west side is stronger front candidate, NOT verified physical entrance.",
+    "Small dark rectangle in west courtyard satellite at approximate 7m outside outline is not reliably identifiable as canopy, not used to bind geometry."
+  ],
+  "candidate_face_only": {
+    "edge_node_indices_0_based": [
+      20,
+      21
+    ],
+    "edge_xy_m": [
+      [
+        294.1843748782602,
+        104.76722999978065
+      ],
+      [
+        306.97458977177615,
+        53.819770000125544
+      ]
+    ],
+    "length_m": 52.528404482134945,
+    "orientation_local_x_heading_deg": -75.907302159981,
+    "normal_outward_xy": [
+      -0.9699030553456555,
+      -0.24349140278696146
+    ],
+    "midpoint_xy_m": [
+      300.57948232501815,
+      79.2934999999531
+    ],
+    "status": "review only, not actual entrance pose",
+    "required": "Photograph front with known directions and verify actual entrance within 52.53m west face; precise canopy center, balcony, window number, heights and current state still unknown."
+  },
+  "satellite_metadata": {
+    "tile_url_template": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "zoom": 19,
+    "imagery_date": "unverified",
+    "imagery_redistribution": "No image pixels included or published."
+  },
+  "photo_reference": "https://p6.itc.cn/q_70/images03/20200722/143a6414e374496e958dd35e3575864b.jpeg",
+  "asset_guide_only": true
+}
