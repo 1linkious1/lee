@@ -5189,6 +5189,47 @@
         "soil_intersections": 0
       },
       "review": "R2真实爬枝向外扩散，原300叶/42枝/130根原位原尺寸；实际真扫描叶脉、地块内根触土，叶间碰撞/具体品种未测。"
+    },
+    "cloud_independent_reopen_71_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "candidate_versions": 71,
+      "additional_versions": 9,
+      "additional_no_flags": 7,
+      "expanded_faces_across_all_versions": 47784611,
+      "unique_evaluated_faces_across_all_versions": 3811841,
+      "unpacked_images_latest": 0,
+      "findings": [
+        "泳池岸砖80个对象用图纹理但无UV，Object坐标存在，切线法线仍需实际修复。",
+        "红花酢浆草R1有17共享网格含面积小于1e-10㎡极小面；需区分真实微小结构与折叠。"
+      ],
+      "limitations": "重复版本和LOD均计入，绝非独立楼宇或合并校园面数。仅技术复开，未完成审美验收，不改变已冻结原工程。"
+    },
+    "teach4_scroll_cornice_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "历史照片可见卷纹与双排齿独立局部试样",
+      "actual_faces": 90700,
+      "objects": 74,
+      "real_render": true,
+      "changes": "降低实体挑出，双排齿和深凹卷带分材质；128凹槽及背板，32边，50齿检测。",
+      "limitations": "照片复杂纹样、颜色、实尺寸未核，不合并。"
+    },
+    "langyue_lattice_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "2023朗月池附近历史多孔水泥格独立样件",
+      "objects": 22,
+      "actual_faces": 7606,
+      "actual_ray_checks": 218,
+      "real_render": true,
+      "limitations": "当前位置、格型曲率与细部、尺寸未确认。"
+    },
+    "four_colleges_stepping_R2_20270102": {
+      "status": "changes_needed",
+      "objects": 224,
+      "actual_faces": 9639,
+      "real_render": true,
+      "changes": "消除径向星纹、调整石间错位与落叶接地",
+      "limitations": "场地定位与真实石材未确认；背景草不作为正式植被。"
     }
   }
 }
