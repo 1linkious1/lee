@@ -4098,6 +4098,113 @@
         "min_pit_edge_clearance_mm": 65.324
       },
       "actual_visual_review": "实渲接干可见黑横环，拒收最终审美；正修局部接合与连续树皮。不声称渲染快，尚不入总工程。"
+    },
+    "north_southwest_extension_20270102": {
+      "status": "awaiting_evidence",
+      "north_json": "public/quality/north-extension-20270102.json",
+      "southwest_json": "public/quality/southwest-site-evidence-20270102.json",
+      "north_confirmed": {
+        "group_landuse": 384126652,
+        "towers": [
+          678047201,
+          678047128,
+          678047181
+        ],
+        "existing_east_gate_control": 384126640,
+        "do_not_duplicate_east_gate": true
+      },
+      "village_one": {
+        "group_landuse": 1425207248,
+        "confirmed_restaurant": 1425207249,
+        "area_m2": 638.805,
+        "residential_ownership_unconfirmed": 21
+      },
+      "information_college_point": {
+        "osm_node": 13409930649,
+        "local_xy_m": [
+          -222.498805,
+          -107.82807
+        ],
+        "contained_building_way_count": 0
+      },
+      "review": "玄武北侧三塔均在组内、旧界外；一村餐厅公开校方活动和所属公司确认，住宅产权不确认。信息楼名称点不可误绑地铁、酒店或文科。北大山22–24历史群组实拍但无可绑定GIS。原78栋不变，不直接加总、不造白模。",
+      "copyright": "© OpenStreetMap contributors, ODbL"
+    },
+    "road_tree_trial_R4_20270102": {
+      "status": "changes_needed",
+      "scope": "独立未定位道路+行道树组合，非实测或整树",
+      "actual_repairs": {
+        "R2_closed_trunk_faces": 86914,
+        "R2_ring_single_boundary_tests": "1152/1152",
+        "R2_old_seam_radius_jump_mm": 0.186,
+        "R3_soil_scan_maps": 4,
+        "R3_soil_actual_top_faces": 22500,
+        "R3_soil_total_faces": 23101,
+        "R3_soil_gate": "0E/0R/0I",
+        "root_soil_contact": "96/96",
+        "R4_branch_faces": 54836,
+        "R4_leaf_instances": 9351,
+        "R4_instance_placement_error_m": 0
+      },
+      "visual_review": "R1黑接缝经连续木干实际消除；R3替换示意土面和球状落叶，实际CC0城市土扫描位移；R4保持树根高度、自然弯曲、扫描树皮去饱和，真实同机位渲染。仍人工孤立样件，真实树形、位置待现场，不合并。"
+    },
+    "nanshan_teach9_historical_R3_20270102": {
+      "status": "changes_needed",
+      "id": "772441273",
+      "source": "https://www.sohu.com/a/334879573_99912084",
+      "source_photo": "https://5b0988e595225.cdn.sohucs.com/images/20190819/7cf6c6d65f66484ab31d39e9e8723f7b.jpeg",
+      "modern_evidence": "https://www.njfu.edu.cn/nlxw/20220927/i261673.html",
+      "scope": "2019历史内庭立面局部，2022改造完成公告，现状待拍；6+地下 vs OSM7不可直接定",
+      "geometry": {
+        "meshes": 542,
+        "faces": 53116,
+        "checks": "373/373",
+        "UV_all": true
+      },
+      "relative_color_mae_R2_to_R3": {
+        "light_frame": [
+          18.67,
+          7
+        ],
+        "light_column": [
+          17,
+          5.67
+        ],
+        "upper_red": [
+          27.67,
+          12.67
+        ],
+        "upper_glass": [
+          25.83,
+          8.5
+        ],
+        "dark_gray": [
+          25.83,
+          4
+        ],
+        "lower_red": [
+          14.83,
+          1.5
+        ],
+        "lower_glass": [
+          23.33,
+          9
+        ]
+      },
+      "review": "同机位同灯光曝光，局部相对RGB未经色卡标定，仍非现状测量或审美验收。"
+    },
+    "nandashan_balcony_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://ieceng.njfu.edu.cn/engnew/uploads/image/20201228/1609155451.jpg",
+      "scope": "校方住宿历史照片局部，具体楼号/层数/位置不定",
+      "geometry": {
+        "meshes": 563,
+        "faces": 55174,
+        "preserved_meshes": 545,
+        "side_wall_contact": "18/18",
+        "gap_occlusion": "270/270"
+      },
+      "review": "实图R1竖白漏光经R2 18墙体调整消除，旧85mm缝已修。窗扇/栏杆布局、照片分辨率低、现况未知。"
     }
   }
 }
