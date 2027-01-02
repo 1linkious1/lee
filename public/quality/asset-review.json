@@ -263,7 +263,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B1041014628.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "pending",
@@ -272,7 +272,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": "2027-01-02：OSM现行具名闭环身份确认，具体楼栋现貌和尺寸需实拍；B339298077/078是另处匿名候选，不得混同或复制模型。"
+      "review_note": "真实具名独立卫星屋顶局部R2与原GIS闭环保持，侧背立面/高度/工程材质待实测；不认整楼。",
+      "review_ref": "latest_review.dorm1_2_roofs_R2_20270102"
     },
     {
       "id": "B1041014629",
@@ -280,7 +281,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B1041014629.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "pending",
@@ -289,7 +290,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": "2027-01-02：OSM现行具名闭环身份确认，具体楼栋现貌和尺寸需实拍；B339298077/078是另处匿名候选，不得混同或复制模型。"
+      "review_note": "真实具名独立卫星屋顶局部R2与原GIS闭环保持，侧背立面/高度/工程材质待实测；不认整楼。",
+      "review_ref": "latest_review.dorm1_2_roofs_R2_20270102"
     },
     {
       "id": "B1078235624",
@@ -4627,6 +4629,82 @@
         "flags": 0
       },
       "review": "R2实墙与过梁封原假露天缝180/180，真实门洞200/200仍开，实际红字尺寸改正，灰石墙材质提高纹理；玻璃无OIDN颗粒，低噪光学另试，不使用人物/公告真实内容。"
+    },
+    "zihu_creek_stone_bank_R4_20270102": {
+      "status": "changes_needed",
+      "sources": [
+        "https://k.sina.com.cn/article_6449133002_18065f5ca00100hu58.html",
+        "https://jsnews.jschina.com.cn/nj/a/202012/t20201208_2684714.shtml"
+      ],
+      "scope": "2019老食堂前历史实拍可见斜砌石岸、窄压顶、二月兰植被；独立原点试样，不确认河段当前状况、坐标、石材、尺寸或水位。",
+      "actual_geometry": {
+        "stones": 394,
+        "faces": 202180,
+        "stone_support_rays": 394,
+        "original_vertices_pinned": 13002,
+        "bottom_outer_ring_pins": 6304,
+        "pinned_error_mm": 0,
+        "off_center_ray_count": 1576,
+        "off_center_nonzero": 1568,
+        "max_crown_change_mm": 3.091529
+      },
+      "scan": "真实2K Poly Haven CC0 rock_boulder_dry displacement md5 bea116eb30df0faed0748c69d57b460d，非校园石材实测。",
+      "gate": "R4 0E/0R/0I (Blender 4.3.2)",
+      "review": "R1石块偏方，R2从216到394块改善斜长形及色；R3置换未保住支撑顶点，拒绝；R4从R2重新细分、实际扫描驱动并固定原顶点，通过实际支撑与冠部差值检查。实渲仍较照片规整，岸顶、环境水为VIEW_ONLY，不称最终审美。"
+    },
+    "dorm1_2_roofs_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "两栋具名真实OSM闭环各12顶点 B1041014628、B1041014629；卫星实见三段不同错台、真实扫描材质局部校色，匿名B339298077/78不绑定。",
+      "geometry": {
+        "one": {
+          "faces": 20908,
+          "source_xy_max_error_m": 6.2e-7
+        },
+        "two": {
+          "faces": 21006,
+          "source_xy_max_error_m": 7.8e-7
+        }
+      },
+      "review": "R2材质校色保持原有几何与UV，10张实际渲染图；屋顶设备功能、侧立面、尺寸与现状仍需补拍；不认整楼。"
+    },
+    "library_A_right_plinth_R2_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.toshiba-airconditioning.com.cn/dongzhi/case/detail?case_id=60374372c8894504c82a1e26",
+      "scope": "厂家完工外观实际右侧底层，四组真实深凹窄窗与灰石板，不修改原上部R4。",
+      "geometry": {
+        "meshes": 351,
+        "faces": 17658,
+        "opening_checks": 504,
+        "slab_supports": 117,
+        "groove_checks": 29,
+        "glass_checks": 180,
+        "gasket_contacts": 80
+      },
+      "review": "R2横浅缝宽15→22mm、凹12→4mm、竖6→4mm为试验；实际同机位明暗关系更近照片但接缝偏均一、玻璃环境缺证。真实材料、尺寸、定位、当前状态待核。"
+    },
+    "campus_swing_R2b_20270102": {
+      "status": "changes_needed",
+      "source": "https://www.yzwb.net/news/jy/202605/t20260519_354516.html",
+      "scope": "2026宿舍院公开照片木秋千局部，不确定具体位置/隐藏连接/实际尺寸及承重安全。",
+      "geometry": {
+        "meshes": 97,
+        "faces": 13602,
+        "checks": 182,
+        "backrest_open_gaps": 9
+      },
+      "review": "R1偏灰紫，R2b暖棕真实扫描色，独立靠背板间隙增大；前腿相对像素143/102/77→122/75/36，照片127/88/35，不能作物理色标。无整院审美通过。"
+    },
+    "rose_fence_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "2018新操场历史花墙实拍局部，实际植物位置、品种、花期和当前状态待证。",
+      "geometry": {
+        "entities": 1190,
+        "high_expanded_faces": 753052,
+        "LOD_expanded_faces": 248868,
+        "leaf_geometry_count": 2430,
+        "flower_or_bud": 87
+      },
+      "review": "真实高/中距实渲；右区域相对绿覆盖39.97→46.41%，粉2.63→5.35%，LOD植被体量差小，减66.952%面；叶色有退步、重复枝叶及真实花量仍未核，未入围网或总工程。"
     }
   }
 }
