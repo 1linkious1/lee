@@ -390,7 +390,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B160735228.json",
-      "status": "pending",
+      "status": "changes_needed",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -398,7 +398,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 2027-01-02：文科楼R2南部实际卫星屋面独立样件，10暗带几何接触已核；外墙和用途、尺寸仍未知。",
+      "review_ref": "latest_review.culture_roof_R2_20270102"
     },
     {
       "id": "B160773491",
@@ -550,7 +552,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296897.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -558,7 +560,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 2027-01-02：新庄一食堂与二食堂为独立建筑；照片不足以确认为外墙，仅取证和六项补照方向。",
+      "review_ref": "latest_review.canteen1_and_northclass_evidence_20270102"
     },
     {
       "id": "B339297503",
@@ -855,7 +859,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298083.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -863,7 +867,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": " 2027-01-02：原GIS位置结合官方示意图和后勤2026公告，高置信为北大山教室建筑群；非山体，不将运动会未知低楼充当本楼实拍。",
+      "review_ref": "latest_review.canteen1_and_northclass_evidence_20270102"
     },
     {
       "id": "B339298387",
@@ -3348,6 +3354,69 @@
       "empty_material_objects": 0,
       "unpacked_linked_file_images": 0,
       "limitations": "仅检测直接或常见节点链依赖UV的图像，在最多约512面/对象采样；17项所用纹理坐标链无法自动确定，仍需人工检查，非全面纹理或审美通过。玻璃/金属/程序材质不要求独立图像槽，白模不能因为拥有Principled就被验收。"
+    },
+    "culture_roof_R2_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B160735228",
+      "model_sha256": "8156408982498b90531b93818b68b710da1b9a41e6ac240ae080e0db9ef528f1",
+      "sources": [
+        "OSM Way160735228 2025版",
+        "Esri World Imagery z18 rows106384–106386 cols217582–217584，卫星拍摄时间未核实",
+        "学校校史中原汽配市场改造"
+      ],
+      "candidate_scope": "单独南部屋面，根据卫星大形重建长切角浅灰绿屋面及10条5×2暗带；不假设暗带用途。",
+      "faces": 12654,
+      "mesh_material_uv_pass": 13,
+      "roof_thickness_rays": 482,
+      "strip_contact_rays": 90,
+      "real_seam_contacts": 201,
+      "packed_2k_maps": 6,
+      "defects": 0,
+      "limitations": "卫星投影52×89m仅粗略估算，暗带用途/实际高度/周边屋顶与外立面待现场；未绑定整栋，不宣称审美通过。"
+    },
+    "canteen1_and_northclass_evidence_20270102": {
+      "date": "2027-01-02",
+      "status": "awaiting_evidence",
+      "canteen1": {
+        "building": "B339296897",
+        "gis_area_m2": 1988.318,
+        "centroid": [
+          6.7745,
+          331.45839
+        ],
+        "sources": [
+          "https://houqin.njfu.edu.cn/2026/0120/c712a68938/page.htm",
+          "https://jsggzy.jszwfw.gov.cn/jyxx/003006/003006001/20250806/N0117FCZZ252274.html",
+          "https://www.sohu.com/a/361516339_750655"
+        ],
+        "result": "老食堂、一食堂可区分二食堂；前广场柳树铺地有校方活动照，背景楼未确认；未建虚构楼。",
+        "photo_needs": [
+          "门牌与整个正立面",
+          "四角斜视、侧立面",
+          "窗口、墙脚/排水、入口近照、尺寸参考"
+        ]
+      },
+      "north": {
+        "building": "B339298083",
+        "name_confirmed": "北大山教室建筑群",
+        "area_m2": 4087.186,
+        "centroid": [
+          466.12,
+          281.048
+        ],
+        "sources": [
+          "https://houqin.njfu.edu.cn/2026/0120/c712a68938/page.htm",
+          "https://www.njfu.edu.cn/map/",
+          "https://mapcarta.com/W339298083"
+        ],
+        "result": "官方示意图、后勤北大山教室公告及新操场西缘GIS吻合；运动会低楼背景未能确切定位，已排除作为目标材料图；未知楼层与具体材料，未建虚构楼。",
+        "photo_needs": [
+          "新操场西侧沿目标东立面南北45°",
+          "朝阳路北侧拍南端入口及楼名",
+          "北端屋顶/连接段，公共通行处西立面"
+        ]
+      }
     }
   }
 }
