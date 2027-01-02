@@ -263,15 +263,16 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B1041014628.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
-        "evidence_and_position": "pending",
+        "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "2027-01-02：OSM现行具名闭环身份确认，具体楼栋现貌和尺寸需实拍；B339298077/078是另处匿名候选，不得混同或复制模型。"
     },
     {
       "id": "B1041014629",
@@ -279,15 +280,16 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B1041014629.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
-        "evidence_and_position": "pending",
+        "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "2027-01-02：OSM现行具名闭环身份确认，具体楼栋现貌和尺寸需实拍；B339298077/078是另处匿名候选，不得混同或复制模型。"
     },
     {
       "id": "B1078235624",
@@ -739,17 +741,17 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298073.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "changes_needed",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
       "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
-      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。 1/2 实际卫星证据独立重建R2屋面，28054面，121厚度、63区域、63支承通过。东端相对浅色，3处暗带及短西条，卫片视差未移动GIS。R2同机位真实图调整边缘污迹，不假定暗带用途或真实高度；未整楼、外立面待补。"
     },
     {
       "id": "B339298074",
@@ -775,17 +777,17 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298075.json",
-      "status": "awaiting_evidence",
+      "status": "changes_needed",
       "checks": {
-        "evidence_and_position": "pending",
-        "geometry_and_scale": "pending",
-        "material_and_weathering": "pending",
+        "evidence_and_position": "awaiting_evidence",
+        "geometry_and_scale": "changes_needed",
+        "material_and_weathering": "changes_needed",
         "lighting_and_contact": "pending",
-        "aesthetic_review": "pending",
+        "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
       "review_ref": "latest_review.dorm_5_10_12_and_graduate_evidence_20270102",
-      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。"
+      "review_note": " 2027-01-02：GIS楼号已核但外立面实拍依据未独立绑定，必须补照，不统一模板。 1/2 实际卫星证据独立重建R2屋面，24288面，121厚度、72区域、72支承通过。东端相对浅色，4处暗带及长西条，卫片视差未移动GIS。R2同机位真实图调整边缘污迹，不假定暗带用途或真实高度；未整楼、外立面待补。"
     },
     {
       "id": "B339298076",
@@ -811,15 +813,16 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298077.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
-        "evidence_and_position": "pending",
+        "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "2027-01-02：保持匿名。现行OSM明确学生公寓1栋1041014628、2栋1041014629位在完全不同的地理位置，不可因历史候选照片将077/078误称1/2栋；原有GIS保留，等待明确楼号和实拍。"
     },
     {
       "id": "B339298078",
@@ -827,15 +830,16 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298078.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
-        "evidence_and_position": "pending",
+        "evidence_and_position": "awaiting_evidence",
         "geometry_and_scale": "pending",
         "material_and_weathering": "pending",
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_note": "2027-01-02：保持匿名。现行OSM明确学生公寓1栋1041014628、2栋1041014629位在完全不同的地理位置，不可因历史候选照片将077/078误称1/2栋；原有GIS保留，等待明确楼号和实拍。"
     },
     {
       "id": "B339298079",
@@ -4433,6 +4437,48 @@
         "checks": "48石面/48嵌入/198砂浆/55栏杆"
       },
       "review": "R1实图独立层次但石多边形过规整、缝深偏黑、压顶过厚，R2纠正。2018不同光照参考不能当现场色卡。"
+    },
+    "dorm10_12_roofs_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "独立卫星实拍屋顶10栋/12栋，不同闭环分别验证；影像视差保留GIS，不假定楼层/设备功能/整栋侧立面",
+      "actual_checks": {
+        "B339298073": {
+          "faces": 28054,
+          "checks": 247
+        },
+        "B339298075": {
+          "faces": 24288,
+          "checks": 265
+        }
+      },
+      "review": "两版几何与UV签名保持，R2真实屋面边缘色差及分区修正，实际两视。需要现状实拍，不是整栋通过。"
+    },
+    "west_gate_orange_lamp_R3B_20270102": {
+      "status": "changes_needed",
+      "source": "https://waiyuan.njfu.edu.cn/DFS/file/2025/12/12/20251212162713376ppskqy.jpg",
+      "scope": "2025西门金色分叉灯公开照片局部。实际灯罩芯、功率、亮度试验VIEW_ONLY。",
+      "review": "R2→R3源457网格完全保存。真实日夜渲染，5可见半透明灯罩、独立内芯光源；R3A中心热点/杆身暗，R3B中心-外环显示亮度差56.14→7.00/255、杆中ROI1.35→11.12/255，无显示通道≥254，仍不代表现场实测或审美验收。"
+    },
+    "road_tree_trial_R9_20270102": {
+      "status": "changes_needed",
+      "scope": "非具体地点的高细节实景试装和实际近景，未测树种/位置；环境HDRI和两面外围地板为VIEW_ONLY，最终资产不带。",
+      "geometry": {
+        "wood_faces_unchanged": 86914,
+        "root_shape_vertices_adjusted": 28032,
+        "paint_mask_vertices_adjusted": 18048,
+        "root_ground_contacts": "96/96"
+      },
+      "cold_reopen": {
+        "asset_visible_mesh_objects": 9800,
+        "unique_meshes": 82,
+        "unique_faces": 211940,
+        "expanded_faces": 1098540,
+        "flags": 0,
+        "soil_grass_contacts": "401/401",
+        "bench_paver_hits": "18/18",
+        "root_collisions": 0
+      },
+      "review": "R7实图HDRI巨大枝条背景不真实，R8下压相机只拍真实三维资产近景，R9根形收窄、白漆下缘磨损更近自然。仍缺实测树种和实际位置，未入总工程。"
     }
   }
 }
