@@ -294,7 +294,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B1078235624.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -302,7 +302,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：实验楼原GIS在老图书馆北偏东、教5西北；与逸夫及生物楼不同。原通用模板28561面、24材质槽仍无现场外观确认。"
     },
     {
       "id": "B1205709533",
@@ -442,7 +444,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296867.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -450,7 +452,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：3栋真实官方一楼公共花园相片有暖灰墙与青绿玻璃，但校区未确认，独立GIS和4栋最小距离21.318m，不共用轮廓。"
     },
     {
       "id": "B339296868",
@@ -458,7 +462,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339296868.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -466,7 +470,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：4栋与3栋独立轮廓，地理确认，缺直接楼号外观实照。"
     },
     {
       "id": "B339296869",
@@ -718,8 +724,8 @@
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
       },
-      "review_note": " 2027-01-02：超市R3 2026公开招租可见门面，真实扫描、实渲，字体接缝及反射待修。",
-      "review_ref": "latest_review.third_cloud_receipts_20270102"
+      "review_note": " 2027-01-02：超市R3 2026公开招租可见门面，真实扫描、实渲，字体接缝及反射待修。 R5已经独立技术门槛无硬错误，仍完整实景审美待证。",
+      "review_ref": "latest_review.supermarket_R5_sign_topology_20270102"
     },
     {
       "id": "B339298073",
@@ -745,7 +751,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298074.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -753,7 +759,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：与10栋B339298073共边仅7.23m，2024手绘图支持双错位体块，东北关联翼候选，不改正式名为11栋。"
     },
     {
       "id": "B339298075",
@@ -779,7 +787,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298076.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -787,7 +795,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：与12栋B339298075仅共享一个顶点，东北邻翼候选，不能断定同楼，不能把12栋6层赋予它。"
     },
     {
       "id": "B339298077",
@@ -845,7 +855,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298080.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -853,7 +863,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：2025-06-16卫星屋面与原GIS重合，老操场东南长条暗棕屋面，约1188.82㎡GIS面积，真实外立面/楼名无证。"
     },
     {
       "id": "B339298082",
@@ -861,7 +873,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B339298082.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -869,7 +881,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：同一影像可核逸夫楼北独立红棕矩形屋面，约1088.87㎡GIS面积，楼名、层数不推断。"
     },
     {
       "id": "B339298083",
@@ -1353,7 +1367,7 @@
       "priority": "待补",
       "category": "建筑或场地",
       "spec_url": "/tasks/B384126641.json",
-      "status": "pending",
+      "status": "awaiting_evidence",
       "checks": {
         "evidence_and_position": "pending",
         "geometry_and_scale": "pending",
@@ -1361,7 +1375,9 @@
         "lighting_and_contact": "pending",
         "aesthetic_review": "pending",
         "integration_and_performance": "pending"
-      }
+      },
+      "review_ref": "latest_review.north_dorm_wings_and_labs_20270102",
+      "review_note": " 2027-01-02：园林实验室GIS/学院信息及东门附近园林实训区域吻合；具体外墙实拍尚缺，原9面体块+150平窗，不能当已完成。"
     },
     {
       "id": "B384126643",
@@ -3716,6 +3732,97 @@
         "B339296881"
       ],
       "result": "5、10和12栋确实有楼号/GIS；12栋OSM=6层需实拍，5/10无直接楼号+立面图。研楼2024活动实拍可证高层实际局部；A/B两轮廓独立，A可能主体B可能裙楼是地理假设，未正式绑定，勿重复套用高层样件。"
+    },
+    "asset_gate_validation_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "script": "public/quality/validate_blender_asset.py",
+      "documentation": "public/quality/VALIDATOR_README_zh.md",
+      "version": "1.1.0",
+      "blender_versions": [
+        "4.3.2",
+        "5.3.1"
+      ],
+      "fixture_good": {
+        "error": 0,
+        "review": 0,
+        "info": 0
+      },
+      "fixture_bad": {
+        "error": 14,
+        "review": 11,
+        "info": 1
+      },
+      "main_teaching_R6": {
+        "error": 23,
+        "review": 1,
+        "reason": "IMAGE_UV_LAYER_MISSING"
+      },
+      "main_teaching_R7": {
+        "error": 0,
+        "review": 1,
+        "reason": "QA neutral ground intentionally open plane"
+      },
+      "supermarket_R5": {
+        "error": 0,
+        "review": 0,
+        "info": 0
+      },
+      "limit": "技术门槛自动阻止材料缺失/UV退化与不便携贴图等硬错，低面体块与未知节点单列人工审查；所有报告实景与审美=NOT_EVALUATED，严禁直接以技术通过冒充还原楼。"
+    },
+    "supermarket_R5_sign_topology_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "building": "B339298072",
+      "source_sha256": "940d66b510b54fe6e041d53029ecacfc03488cd71026679cd46a669dfd6d61b6",
+      "model_sha256": "d86880797daf57a1fcd604ec39db2bffbf9e513426dd5d21c6f1f99638db3fd4",
+      "fix": "本机R3独立复开发现字形几何12个零面积共线面；R4溶解原12共线边，BMesh浮点再验看似0但入库脚本检测2个仍共线，R5双精度精确修复，字形原顶点不位移、其他267网格不改，技术门槛0错误0REVIEW。",
+      "limitation": "只修历史标识拓扑；现状屋面、真实店面及最终美术待审。"
+    },
+    "north_dorm_wings_and_labs_20270102": {
+      "date": "2027-01-02",
+      "status": "awaiting_evidence",
+      "items": [
+        {
+          "id": "B339298074",
+          "observation": "与10栋B339298073共边仅7.23m，2024手绘图支持双错位体块，东北关联翼候选，不改正式名为11栋。"
+        },
+        {
+          "id": "B339298076",
+          "observation": "与12栋B339298075仅共享一个顶点，东北邻翼候选，不能断定同楼，不能把12栋6层赋予它。"
+        },
+        {
+          "id": "B339298080",
+          "observation": "2025-06-16卫星屋面与原GIS重合，老操场东南长条暗棕屋面，约1188.82㎡GIS面积，真实外立面/楼名无证。"
+        },
+        {
+          "id": "B339298082",
+          "observation": "同一影像可核逸夫楼北独立红棕矩形屋面，约1088.87㎡GIS面积，楼名、层数不推断。"
+        },
+        {
+          "id": "B384126641",
+          "observation": "园林实验室GIS/学院信息及东门附近园林实训区域吻合；具体外墙实拍尚缺，原9面体块+150平窗，不能当已完成。"
+        },
+        {
+          "id": "B1078235624",
+          "observation": "实验楼原GIS在老图书馆北偏东、教5西北；与逸夫及生物楼不同。原通用模板28561面、24材质槽仍无现场外观确认。"
+        },
+        {
+          "id": "B339296867",
+          "observation": "3栋真实官方一楼公共花园相片有暖灰墙与青绿玻璃，但校区未确认，独立GIS和4栋最小距离21.318m，不共用轮廓。"
+        },
+        {
+          "id": "B339296868",
+          "observation": "4栋与3栋独立轮廓，地理确认，缺直接楼号外观实照。"
+        }
+      ],
+      "sources": [
+        "https://www.njfu.edu.cn/DFS/file/2024/06/26/20240626002415116v2q14e.jpg",
+        "Esri World Imagery 2025-06-16 WV02/Vantor: 0.5m source, SRC_ACC=8.47m",
+        "https://yuanlin.njfu.edu.cn/gk/bgdh/index.html",
+        "https://art.njfu.edu.cn/xsyd/20250428/i338459.html"
+      ],
+      "restriction": "原坐标/ID保留，不采用卫星作为精确测绘，不能赋任意楼号、不做无证完整白模。"
     }
   }
 }
