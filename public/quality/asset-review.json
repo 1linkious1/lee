@@ -5446,6 +5446,53 @@
       "unpacked_images": 0,
       "actual_render": true,
       "limitations": "未实测开启角度或AC真实型号/尺寸/管路；窗口墙面、窗轴、所有翼楼实际层高及R5入口位置仍待现场证实，审美未过。不是整校完成，不发布私有模型。"
+    },
+    "night_93_candidate_reopen_20270102": {
+      "status": "changes_needed",
+      "date": "2027-01-02",
+      "cumulative_candidate_versions": 93,
+      "previous_cloud_versions": 83,
+      "new_cloud_versions": 9,
+      "new_cloud_no_flags": 9,
+      "local_R11_full_reopen": 1,
+      "local_R11_visible_faces": 666257,
+      "local_R11_findings": "仅VIEW_ONLY地面为故意开放面，所有实体无非流形/极小面/缺材质/图纹理缺UV，未拆原工程",
+      "new_cloud_expanded_faces": 861984,
+      "expanded_faces_across_repeated_review_versions": 55405836,
+      "unpacked_images_new": 0,
+      "limitations": "重复版本与GIS试样不等于楼栋或整校面数，最终审美未通过。"
+    },
+    "main_teaching_shallow_entry_2022_R3_20270102": {
+      "status": "changes_needed",
+      "official_source": "https://yz.njfu.edu.cn/kdgz/20221222/i266471.html",
+      "actual_photo": "https://yz.njfu.edu.cn/DFS/wordimp/gt8/kdgz/i266471/image6.jpeg",
+      "scope": "2022实照可见3排上窗+底层浅檐，非2020主楼六层校训门廊；五跨度独立片段未知全翼和地理。",
+      "actual_R1_meshes": 345,
+      "actual_R1_faces": 21408,
+      "true_upper_and_ground_openings": 18,
+      "true_opening_rays": 162,
+      "physical_glass_panes_8mm": 114,
+      "closed_tiles": 1418,
+      "actual_R2_shallow_panels": 90,
+      "R2_actual_glass_panel_BVH_intersection_pairs": 0,
+      "R3_actual_column_foot_support_before": 0,
+      "R3_actual_column_foot_support_after": 16,
+      "R3_support_max_error_mm": 0.0001239776611372534,
+      "R3_step_nose_actual_overlap_checks": 5,
+      "source_R1_render": true,
+      "R2_R3_real_render_status": "已开始真实同机位和指定局部渲染，待结果",
+      "limitations": "现状、确切朝向、尺寸、柱与梯设计未验证，不能自动放进主工程。"
+    },
+    "main_teaching_wing_height_photo_2019_2022_20270102": {
+      "status": "changes_needed",
+      "source": [
+        "https://www.sohu.com/a/334879573_99912084",
+        "https://5b0988e595225.cdn.sohucs.com/images/20190819/825a529d3f084a10b7151dec508619f2.jpeg",
+        "https://yz.njfu.edu.cn/kdgz/20221222/i266471.html",
+        "https://www.sohu.com/a/282256803_349989"
+      ],
+      "observation": "2019经管院实拍实际画面两翼比中部低，四排可见窗与中部六排对照；2022另一浅檐入口实拍三排上窗+首层；2018校史文章描述中部六层。原R7全周统一18m顶高度只是旧试验，不能当实测。",
+      "next": "先在独立审查副本按原GIS两翼做层数比例试验，保持既有中部R11精修和真实坐标不变，校核可见两翼与相邻转接，不改原工程。背部真实高度和入口方位仍需证据。"
     }
   }
 }
