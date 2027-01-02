@@ -1173,7 +1173,15 @@
     "agent_instructions": "AGENTS.md",
     "prompt_generator": "task.html",
     "delta_manifest": "delta_manifest_template.json",
-    "base_version": "v0.2.0"
+    "base_version": "v0.2.0",
+    "task_coordinate_baseline": "v0.2.0",
+    "recommended_full_release": "v0.2.1",
+    "optional_incremental_version": "v0.2.2",
+    "patch_index": "patches/index.json",
+    "asset_review": "quality/asset-review.json",
+    "render_recipe": "rendering/README.md",
+    "render_repro_check": "rendering/REPRO_CHECK.json",
+    "version_policy": "base_version remains the original task-coordinate baseline. Read patch_index for release order. Record actual opened .blend fingerprint and applied patch versions/hashes. Candidates and technical checks do not imply aesthetic approval or integration."
   },
   "rendering": {
     "guide": "https://github.com/1linkious1/njfu-campus-digital-twin/blob/main/public/rendering/README.md",
