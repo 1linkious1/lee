@@ -4060,6 +4060,44 @@
         "R2_geometry_unchanged": true
       },
       "review": "R2保留原几何UV与变换，实际渲染加入檐底水迹/台阶磨损；后部遮阴仅VIEW_ONLY，空间未实测，未合并。"
+    },
+    "southeast_extension_20270102": {
+      "status": "awaiting_evidence",
+      "review_json": "public/quality/southeast-extension-20270102.json",
+      "current_osm_snapshot": "2027-01-02T09:37:32.620214+00:00",
+      "source": "OSM API plus original frozen source summary audit; 24/24 area and vertex count matches, not exact frozen coordinate match",
+      "total_reviewed_closed_rings": 24,
+      "all_outside_old_boundary": true,
+      "identified_teaching_building": 772441273,
+      "qingjiao_individual_named": 5,
+      "qingjiao_group_candidate": 5,
+      "nandashan_ground_candidates": 7,
+      "nearby_unassigned": 2,
+      "group_or_underground_not_buildings": 2,
+      "courtyard_not_buildings": 2,
+      "limitations": "教九楼2019实拍，2022校方改造，当前层数需核。青教公寓名称与片区确认，具体单栋外观缺实拍；南大山官方历史照片只局部。候选扩展不能替代合法边界、不计入原78栋或整校完成，不添加虚构白模，不盲扩主工程。",
+      "copyright": "© OpenStreetMap contributors, Open Database License (ODbL), https://www.openstreetmap.org/copyright"
+    },
+    "road_tree_trial_R1_20270102": {
+      "status": "changes_needed",
+      "scope": "独立路缘+树根+R3冠枝LOD1接触试验；非校园GIS、不宣称具体树种",
+      "road": "原5.3.1模型无法由4.3.2读取，使用原脚本和8源图哈希在云恢复独立路段，原文件不改。隐藏3块试验铺砖以适配树根。",
+      "crown": {
+        "high_expanded_faces": 2861994,
+        "LOD1_expanded_faces": 935688,
+        "reduction_percent": 67.306,
+        "leaf_instances": 9351,
+        "alpha_silhouette_IoU_pct": 99.5605,
+        "render_high_sec": 42.88,
+        "render_lod_sec": 42.39
+      },
+      "actual_contact": {
+        "ring_pairs": "96/96",
+        "root_ground_rays": "96/96",
+        "max_radius_difference_mm": 21.1436,
+        "min_pit_edge_clearance_mm": 65.324
+      },
+      "actual_visual_review": "实渲接干可见黑横环，拒收最终审美；正修局部接合与连续树皮。不声称渲染快，尚不入总工程。"
     }
   }
 }
