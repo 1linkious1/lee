@@ -4254,6 +4254,41 @@
       "source": "https://www.mdpi.com/1999-4907/10/7/537",
       "observed_aerial": "https://mdpi-res.com/forests/forests-10-00537/article_deploy/html/images/forests-10-00537-g002-550.jpg",
       "review": "2018航空实拍与2025卫星狭长屋面和OSM吻合；无可靠当前门头地面图，不能套西门样式。既有控制不移动、不重复。"
+    },
+    "road_tree_trial_R6_20270102": {
+      "status": "changes_needed",
+      "scope": "未定位路树、铺装、真扫描土和石凳/低矮地被组合；原总工程不改",
+      "bench_source": "2026林化楼实际公开照片右侧灰石凳，另一支撑遮挡仅试验",
+      "bench_support_samples": 18,
+      "groundcover": {
+        "source_instances": 944,
+        "kept_blades": 384,
+        "kept_litter": 17,
+        "hidden_outside_or_root_collision": 543,
+        "new_soil_contacts": 401,
+        "maximum_anchor_error_mm": 0.000007105
+      },
+      "review": "实渲见真实支座、树根、土面、稀疏草和落叶。草种/季节/现场尺寸和座凳位置不确认，不能将小样当实际地理布局。"
+    },
+    "student_center_R7_optics_20270102": {
+      "status": "changes_needed",
+      "id": "B1205715835",
+      "source": "https://www.ejy365.com/info/ejy294512",
+      "scope": "2025真实快递门面局部。保留R5 200网格顶点/面/变换，独立室内VIEW_ONLY，不入资产合并。",
+      "technical_gate": "0E/0R/0I（Blender4.3.2冷重开）",
+      "review": "R5实图玻璃背衬近似灰白平面，R6保留实际厚玻璃、改薄Fresnel光学近似、增加可逆内景预览以显实体深度。R7独立真实天空光学反射预览，保留原色彩及结构，真实渲染上玻璃仍需现场反射证据、内部布局未知，门面未审美通过。"
+    },
+    "campus_hospital_evidence_20270102": {
+      "status": "awaiting_evidence",
+      "osm_point": 6348688896,
+      "source": "https://yiyuan.njfu.edu.cn/mzbjj/index.html",
+      "clinic_photo": "https://www.njsech.com/attached/image/20211117/20211117153509_7196.png",
+      "scope": "官方历史简介主楼南坡一二层门诊楼+两平房、A/B/C身份；2024导览、OSM标记及卫星屋顶相对位置一致，逐栋闭环缺。2021医院合作揭牌入口实照暖浅桃杏墙/灰褐门套/上部玻璃，可见局部；活动人群和临时红毯不复制。不可把邻近教学楼/图书馆或隔路建筑错误归医院。"
+    },
+    "historical_campus_museum_evidence_20270102": {
+      "status": "awaiting_evidence",
+      "source": "https://dag.njfu.edu.cn/1711/list.htm",
+      "scope": "校史馆在徐平炬生物技术大楼10F，非独立建筑；树木标本馆教学主楼5F；林史陈列馆新图书馆会议中心。钟楼未获实际建筑证据，不建虚构塔；体育教研部OSM点在既有羽毛馆内，官方办公地点可能更新，不能生成额外体块。"
     }
   }
 }
