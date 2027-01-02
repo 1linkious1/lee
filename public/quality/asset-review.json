@@ -5566,6 +5566,55 @@
       "latest_three_hard_flags": 0,
       "new_strict_gate": "逐个闭合连通组件真实世界坐标有向体积，不只看非流形；R16 37,645/37,645正体积，开口/负方向/近零均0。",
       "limitations": "重复版本并不等于独立资产或楼栋数量；未合并或最终审美通过。"
+    },
+    "night_111_candidate_reopen_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "previous_versions": 98,
+      "new_cloud_exact_zip_versions": 13,
+      "cumulative_candidate_versions": 111,
+      "actual_new_expanded_faces": 2025859,
+      "actual_new_unique_evaluated_faces": 1219715,
+      "actual_new_hard_flags": 0,
+      "unpacked_images": 0,
+      "actual_world_positive_closed_components_including_context": 26211,
+      "negative_open_nearzero_winding_errors": 0,
+      "independent_models": [
+        "研究生楼R5",
+        "生物楼左翼R4",
+        "体育馆E2 R4",
+        "体育馆看台R4",
+        "主馆顶棚R1",
+        "新馆B外缘R6",
+        "B屋面R3",
+        "逸夫中庭R2",
+        "逸夫内右翼R2",
+        "旧留学生入口R2",
+        "教二R5",
+        "南林大厦R12",
+        "主楼2022浅檐R3"
+      ],
+      "limitations": "仅实际独立候选复开技术门槛，不等于111独立建筑、现场实测、最终审美或合并；新看台R4修实际近景发现的支架穿壳，真实复渲待结果。"
+    },
+    "teach5_historical_pond_facade_R1_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "source": "https://commons.wikimedia.org/wiki/File:5th_classroom_building_in_NJFU.jpg",
+      "source_author": "purewind",
+      "source_date": "2011-01-24",
+      "source_license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "scope": "历史水池侧横向长窗立面五个清楚跨度，8排重复带加可见上下各一带，不重复2025正门中央玻璃塔与阶梯附楼。原图透视校正支持横窗、遮阳板、栏杆及墙面分层。",
+      "real_openings": 90,
+      "actual_opening_rays": 540,
+      "physical_separate_glass_panes": 400,
+      "actual_glass_first_hits": 400,
+      "actual_8mm_thickness_hits": 400,
+      "actual_sunshade_support_rays": 40,
+      "actual_rail_sill_support_rays": 225,
+      "actual_pipe_support_rays": 9,
+      "actual_faces": 10050,
+      "render_status": "R1实际日光渲染正在进行",
+      "limitations": "旧照片不保证现貌。5.35m和3.30m为比例试样，不是实测。不是整个12层楼或确定朝向、未合并、不公开原参考照片像素。"
     }
   }
 }
