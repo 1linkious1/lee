@@ -5615,6 +5615,80 @@
       "actual_faces": 10050,
       "render_status": "R1实际日光渲染正在进行",
       "limitations": "旧照片不保证现貌。5.35m和3.30m为比例试样，不是实测。不是整个12层楼或确定朝向、未合并、不公开原参考照片像素。"
+    },
+    "night_120_candidate_reopen_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "previous_versions": 111,
+      "additional_exact_agent_ZIP_versions": 6,
+      "additional_root_direct_versions": 3,
+      "cumulative_candidate_versions": 120,
+      "actual_new_agent_expanded_faces": 1241754,
+      "actual_new_agent_unique_evaluated_faces": 435610,
+      "actual_new_agent_world_positive_components": 6202,
+      "actual_agent_negative_open_nearzero_winding_flags": 0,
+      "actual_agent_hard_flags": 0,
+      "actual_unpacked_images": 0,
+      "root_direct_versions": [
+        [
+          "教五临水R1",
+          10596,
+          1746
+        ],
+        [
+          "教五临水R2",
+          26928,
+          3346
+        ],
+        [
+          "主楼浅檐R5",
+          21996,
+          1860
+        ]
+      ],
+      "root_direct_hard_flags": 0,
+      "limitations": "版本包括同资产重复迭代和审图背景，不等于120楼栋或整校面数，不最终审美、不合并。"
+    },
+    "teach5_historical_pond_facade_R2_20270102": {
+      "status": "changes_needed",
+      "scope": "2011临西潭横窗清楚可见局部5跨10带；源图作者purewind CC BY-SA4.0，仅参考，非现实完整楼、未测。",
+      "actual_R1_full_real_Cycles": "1000×1120，40采样，633s，实际审图偏暗、窗侧漏光，现继续R3光学验证。",
+      "actual_R2_gaskets": 1600,
+      "actual_gasket_front_glass_and_frame_rays_each": 1600,
+      "actual_rail_tubes": 325,
+      "actual_rail_sill_support": 225,
+      "actual_rail_cross_section": 100,
+      "actual_beveled_faces": 3186,
+      "cold_visible_faces": 26928,
+      "positive_world_closed_components": 3346,
+      "hard_flags": 0,
+      "unpacked_images": 0,
+      "source_GIS_building": "https://www.openstreetmap.org/way/335163185",
+      "source_GIS_pond": "https://www.openstreetmap.org/way/384126647",
+      "candidate_edge10_m": 48.674,
+      "pond_centroid_outward_distance_m": 18.484,
+      "actual_satellite_tiles_checked": 9,
+      "GIS_note": "西潭与教五楼凹形建物相邻，E10临潭长边为几何候选；卫星屋顶视差、原照片位置、现况与真实跨度未知。无自动定位或合并。"
+    },
+    "main_teaching_2022_shallow_R5_linear_review_20270102": {
+      "status": "changes_needed",
+      "scope": "2022真实浅檐局部（非2020四柱门廊），阴影情况的相对色材和真实线性渲染试验。几何UV完整不变。",
+      "actual_full_Cycles": "1000×770，48采样，CPU1 647.18秒",
+      "actual_EXR_channels": 70,
+      "actual_linear_depth": "32-bit float OpenEXR multilayer",
+      "actual_16bit_AgX_PNG": true,
+      "actual_HDR_OIDN_used": "Combined RGB、真实Denoising Albedo、Denoising Normal，原线性EXR保留",
+      "relative_photo_RGB_MAE": {
+        "R2": 78.17,
+        "R4": 10.25,
+        "R5": 5.79,
+        "non_calibrated": true
+      },
+      "visible_faces": 21996,
+      "world_positive_components": 1860,
+      "hard_flags": 0,
+      "unpacked_images": 0,
+      "limitations": "光学场景近似，玻璃噪点与真实反射仍不足，精确现场位置待证，不审美通过。"
     }
   }
 }
