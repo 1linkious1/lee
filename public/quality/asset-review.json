@@ -5525,6 +5525,47 @@
       "unpacked_images": 0,
       "deliberate_open_view_only_context": 1,
       "limitations": "重复候选版本不是楼栋数，不计为整校质量合格；原工程未修改。"
+    },
+    "main_teaching_R13_R16_court_eave_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "source": "https://www.sohu.com/a/334879573_99912084",
+      "scope": "真实历史临庭院大型混凝土板与中央暖色砖檐可见，原R12保留；数值仅候选试样，不作现场尺度或现在状态保证。",
+      "actual_closed_paving_panels": 260,
+      "actual_seam_rays": 487,
+      "actual_panel_surface_bottom_support_rays": 780,
+      "R13_rejected_reason": "三个新建闭合网格实际有向体积为负；R14重算法线，520真实上下表面方向射线全过。",
+      "R14_cold_flags": 0,
+      "real_clay_eave_components": 2192,
+      "actual_tile_front_hits": 2192,
+      "actual_tile_back_support_hits": 2192,
+      "actual_roof_support_rays": 32,
+      "actual_eave_joint_rays": 276,
+      "R16_source_mesh_geometry_UV_preserved": 265,
+      "R16_visible_meshes": 233,
+      "R16_visible_faces": 638142,
+      "R16_closed_components_world_positive": 37645,
+      "R16_negative_open_nearzero_components": 0,
+      "R16_cold_flags": 0,
+      "R16_unpacked_images": 0,
+      "actual_same_camera_render": true,
+      "relative_color_diagnostic": {
+        "metric": "未校准实拍屋檐/墙中值RGB比相对MAE",
+        "R15": 0.126558,
+        "R16": 0.096928
+      },
+      "limitations": "实拍参考不等于物理色度或测绘。庭院接缝、屋檐高度砖规格和两翼材质待现场；本机审查副本未合并，审美未通过。"
+    },
+    "night_98_candidate_reopen_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "previous_versions": 94,
+      "cumulative_candidate_versions": 98,
+      "additional_local_versions": 4,
+      "rejected_intermediate_R13": 1,
+      "latest_three_hard_flags": 0,
+      "new_strict_gate": "逐个闭合连通组件真实世界坐标有向体积，不只看非流形；R16 37,645/37,645正体积，开口/负方向/近零均0。",
+      "limitations": "重复版本并不等于独立资产或楼栋数量；未合并或最终审美通过。"
     }
   }
 }
