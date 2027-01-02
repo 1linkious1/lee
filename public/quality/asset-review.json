@@ -80,7 +80,7 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "2026-12-29 教学主楼独立 R5，R3 原始参考的两个几何件与冻结 v0.2.2 顶点/面逐项一致；地图边20长52.528m。真实正面与航拍照片观察中央屋顶房体、厚压顶、实体下凹窗格。利用旧6.3审查估计屋顶位置，重建924片独立8mm玻璃（三段立面），实体框、密封、深1.3m试验内腔、窗台；真实CC0混凝土扫描三张4K及HDR，实拍深灰屋面另材质。实际新旧10张16位PNG复核SHA，重开188/188首击真实玻璃，屋顶9/9原屋面支撑抽样，新几何零面积/退化UV均0；45301候选基面。窗口、中央屋顶房体和覆面细节未实测；未重建翼楼仍是源代理，实际立面光泽、内窗、入口、朝向与后面待现场证实。不是整栋审美通过，不合并或公开候选。",
+      "review_note": "2026-12-29 教学主楼独立 R5，R3 原始参考的两个几何件与冻结 v0.2.2 顶点/面逐项一致；地图边20长52.528m。真实正面与航拍照片观察中央屋顶房体、厚压顶、实体下凹窗格。利用旧6.3审查估计屋顶位置，重建924片独立8mm玻璃（三段立面），实体框、密封、深1.3m试验内腔、窗台；真实CC0混凝土扫描三张4K及HDR，实拍深灰屋面另材质。实际新旧10张16位PNG复核SHA，重开188/188首击真实玻璃，屋顶9/9原屋面支撑抽样，新几何零面积/退化UV均0；45301候选基面。窗口、中央屋顶房体和覆面细节未实测；未重建翼楼仍是源代理，实际立面光泽、内窗、入口、朝向与后面待现场证实。不是整栋审美通过，不合并或公开候选。 2027-01-02 R6替换旧翼墙555假窗；R7审查纠正缺失UV的材质问题，复开3330/3330实际玻璃射线通过。独立全窗几何候选，其他立面实测与审美仍需核验。",
       "current_evidence_caution": {
         "source": "https://gsnfu.njfu.edu.cn/DFS/file/2025/04/07/20250407171502390mzi9ac.pdf#page=2",
         "detail": "2025-04-04至05-10学校公告计划主楼安装外机支架、管线及空调，不能从公告推定施工完成或安装位置。",
@@ -88,7 +88,8 @@
           "2025改造后能辨别方向的公开外立面实拍",
           "玻璃、窗框、外机及支架（仅公众可见外观）"
         ]
-      }
+      },
+      "review_ref": "latest_review.main_teaching_R7_facade_20270102"
     },
     {
       "id": "B339298081",
@@ -105,7 +106,8 @@
         "aesthetic_review": "changes_needed",
         "integration_and_performance": "pending"
       },
-      "review_note": "2026-12-29：独立中央入口与幕墙样件R3，原冻结源SHA复核不变，基于现有GIS弧段和真实低分辨率正面照片，调整原整段通长玻璃为约24.8m试样凸弧幕墙、三层密排横百叶、厚实楼层带、真实玻璃、四根独立圆柱、翼墙独立矿物面板/凹窗、红方饰和双屋顶小体量；试样尺寸和凸出非现场测绘。真实16张1440×1000 16-bit PNG逐SHA核验；R3重开92,037基面，3张4K CC0矿物扫描贴图packed，21/21采样射线先触实际玻璃，新独立构件零面积和退化UV为0。低清照片不足以确定开窗细节、真实石种、左侧遮挡及地面和背面；仍需正侧实景、近照和尺寸、独立审美与整合性能审查。未合并或公开试件。"
+      "review_note": "2026-12-29：独立中央入口与幕墙样件R3，原冻结源SHA复核不变，基于现有GIS弧段和真实低分辨率正面照片，调整原整段通长玻璃为约24.8m试样凸弧幕墙、三层密排横百叶、厚实楼层带、真实玻璃、四根独立圆柱、翼墙独立矿物面板/凹窗、红方饰和双屋顶小体量；试样尺寸和凸出非现场测绘。真实16张1440×1000 16-bit PNG逐SHA核验；R3重开92,037基面，3张4K CC0矿物扫描贴图packed，21/21采样射线先触实际玻璃，新独立构件零面积和退化UV为0。低清照片不足以确定开窗细节、真实石种、左侧遮挡及地面和背面；仍需正侧实景、近照和尺寸、独立审美与整合性能审查。未合并或公开试件。 2027-01-02另一独立中央幕墙R3：真实连贯格栅饰面、局部实景四类射线通过，尚非全楼。",
+      "review_ref": "latest_review.parallel_facade_candidates_20270102"
     },
     {
       "id": "B384126646",
@@ -3221,6 +3223,107 @@
         ]
       },
       "interpretation": "同名两两共享完整边，主要顶点位于共享边两侧，可能同栋相邻翼，非重复轮廓；不删，不在共享边重复铺室外外墙。真实身份、层高、交接关系待现场。"
+    },
+    "main_teaching_R7_facade_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "model_sha256": "242a5d28f155b4ce68927ccce86c0e8d652512377749c60086b15a975497c0f5",
+      "prior_R6_sha256": "a6bbfc645cfe1cc8e68ec3d1c69bffd2e3d7297b8a3f55169fe935c37699a3bd",
+      "building": "B339297728",
+      "retained_existing_meshes": 25,
+      "source_wall_faces": 21,
+      "old_flat_windows_rebuilt": 555,
+      "closed_glass_panes": 3330,
+      "independent_reopen_first_hit": 3330,
+      "new_meshes": 29,
+      "new_faces": 170600,
+      "topology_bad": 0,
+      "material_review": "R6近景原材质缺UV变平，明确判不通过。R7为29个新网格补米制UV且零退化UV面，墙/窗台恢复颜色、粗糙度、法线真实扫描与可控风化；54个原R6网格顶点和面逐项不变；独立复开3330片玻璃首击通过。",
+      "source_reference": "https://www.bilibili.com/opus/908233146147799042",
+      "render": "本机Blender5.3.1/CPU，原R5/R6/R7同机位720×450各两张真实渲染；R7修复后可见墙面纹理、窗框、窗台。",
+      "limitations": "当前实景仅支撑部分外观，555个窗格由原代理位置导出而非测量；翼楼玻璃过于均匀、其它立面与现场尺寸/门窗/朝向仍待审查；未合入冻结总工程、未社区审美通过。"
+    },
+    "parallel_facade_candidates_20270102": {
+      "date": "2027-01-02",
+      "status": "candidate",
+      "scope": "五路独立云端可编辑局部候选，每项有实际渲染、重新打开技术验证与保留原工程。不是五栋完整楼。",
+      "items": [
+        {
+          "key": "Teach3 林机楼入口纹样 R3",
+          "associated_alias": 339297726,
+          "model_sha256": "f6532da80caac9f69784b40148b1d59dfda821ce169adc356d299918c1f30f9f",
+          "close_geometry_faces": 188372,
+          "nonmanifold": 0,
+          "degenerate": 0,
+          "packed_scan_images": 6,
+          "comparison_relative_rgb_mean_error": [
+            18.63,
+            22.46,
+            6.88
+          ],
+          "reference": [
+            "https://eng.njfu.edu.cn/DFS/file/2020/05/12/20200512164218277kd49fd.jpg"
+          ],
+          "limitations": "R3独立样件，非精确色彩测量；纹样深度与现场尺寸、反射和位置待核。"
+        },
+        {
+          "key": "Teach4 林工楼檐口 R6",
+          "associated_alias": 339297724,
+          "model_sha256": "2dc538d2f79a1aa6c14945543383cd53c4db631f0a3775a1bad64e3ae83b8244",
+          "faces": 233996,
+          "meshes": 88,
+          "ray_pass": 490,
+          "packed_maps": 3,
+          "reference": [
+            "https://www.meipian.cn/4piko9hx",
+            "https://iam.njupt.edu.cn/2024/1230/c10534a277410/page.htm"
+          ],
+          "limitations": "14个实体浮雕与67齿饰，尺寸试样，真实纹样待高清实拍。"
+        },
+        {
+          "key": "生物楼中央窗带 R6",
+          "associated_alias": 339297727,
+          "model_sha256": "8ea73413cbbc0555b4aeaddc7e097e20e80f1177947aadf262db0ddca715e6a8",
+          "evaluated_faces": 72008,
+          "actual_sample_meshes": 727,
+          "glass_rays": 395,
+          "seam_rays": 20,
+          "packed_maps": 3,
+          "reference": [
+            "https://dag.njfu.edu.cn/_upload/article/images/9a/f3/7b937c684322bc83e29c46247748/2bc35cbe-87a9-4b2d-86f0-080c2b531cf9.jpg",
+            "https://www.njfu.edu.cn/nltpxw/lswh/20210517/i220187.html"
+          ],
+          "limitations": "四层中央可见部分，剩余小窗角与尺寸、玻璃反射待校准。"
+        },
+        {
+          "key": "逸夫楼中央局部 R3",
+          "building": "B339298081",
+          "model_sha256": "8b472d4ffe2fc1f3a14683ab984004943f2dbf839f2215d6fc46c95ba2605ad7",
+          "evaluated_faces": 22380,
+          "meshes": 374,
+          "ray_pass": 442,
+          "packed_maps": 3,
+          "reference": [
+            "https://www.bilibili.com/opus/908233146147799042"
+          ],
+          "limitations": "14连续弧形百叶、112饰面、实际深窗。日光偏亮、反射有噪点，现场尺寸/朝向未证。"
+        },
+        {
+          "key": "高层阳台立面 R3",
+          "building": "unassigned",
+          "evaluated_faces": 18140,
+          "meshes": 230,
+          "rays": 146,
+          "contact_checks": 72,
+          "packed_maps": 3,
+          "reference": [
+            "https://lib.njfu.edu.cn/DFS/file/2019/03/20/20190320140255226mxi5n9.pdf#page=22",
+            "https://html.rhhz.net/linyekexue/html/2014-2-99.htm"
+          ],
+          "limitations": "未确认对应具体宿舍，不自动套入。真实楼号、尺寸与材质待现场确认。"
+        }
+      ],
+      "restrictions": "所有均局部候选；关联alias仅历史名称线索，非当前确认GIS footprint。无审美通过，自测不替代两位审核者。"
     }
   }
 }
