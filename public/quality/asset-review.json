@@ -5689,6 +5689,117 @@
       "hard_flags": 0,
       "unpacked_images": 0,
       "limitations": "光学场景近似，玻璃噪点与真实反射仍不足，精确现场位置待证，不审美通过。"
+    },
+    "night_127_candidate_reopen_20270102": {
+      "date": "2027-01-02",
+      "status": "changes_needed",
+      "previous_versions": 120,
+      "new_exact_agent_ZIP_versions": 3,
+      "new_root_direct_versions": 4,
+      "cumulative_candidate_versions": 127,
+      "actual_new_agent_expanded_faces": 186544,
+      "actual_new_agent_positive_world_components": 2583,
+      "actual_agent_open_negative_nearzero_winding": 0,
+      "actual_agent_hard_flags": 0,
+      "actual_unpacked": 0,
+      "root_direct_versions": [
+        [
+          "教五临水R3",
+          29628,
+          3796
+        ],
+        [
+          "教五临水R4",
+          29688,
+          3806
+        ],
+        [
+          "教五临水R5",
+          29688,
+          3806
+        ],
+        [
+          "教五临水R6",
+          29694,
+          3807
+        ]
+      ],
+      "root_cold_standard_flags": 0,
+      "actual_R4_BVH_collision_pairs": 128,
+      "actual_R5_BVH_collision_pairs": 0,
+      "limitations": "模型版本含重复和中间失败图，不等于独立楼栋、整校模型面数或最终审美。源工程未合并。"
+    },
+    "teach5_historical_pond_facade_R3_R6_20270102": {
+      "status": "changes_needed",
+      "source": "https://commons.wikimedia.org/wiki/File:5th_classroom_building_in_NJFU.jpg",
+      "source_author": "purewind",
+      "source_license": "CC BY-SA 4.0",
+      "scope": "R3真实光学背面修复、R4宽墩与下窗真实结构纠正、R5窗台物理避碰、R6连续反射独立实验，旧源文件保留。",
+      "actual_camera_rays": 6000,
+      "old_background_leaks": 1372,
+      "actual_returns_hit": 1372,
+      "R3_native_render_region": "390×336，40采样，80.05秒 CPU1，同R1原1000×1120像素",
+      "relative_RGB_role_MAE_R1": 35.6111,
+      "relative_RGB_role_MAE_R3": 15.5556,
+      "R4_lower_40_glass_panes_shifted": true,
+      "R4_collision_overlap_pairs": 128,
+      "R5_collision_overlap_pairs": 0,
+      "actual_R5_lower_sill_support_rays": 15,
+      "actual_R5_lower_region_render": true,
+      "R5_world_positive_components": 3806,
+      "R6_optical_reflector": "VIEW_ONLY 一片连续反射面，真射线左150/200右30/200；实际局部玻璃略改善但仍灰暗/同质，建议R5实体作为后续底稿、R6不作真实校景。",
+      "independent_review": "两位独立视觉审查均认可R3漏光和墙色进步，但玻璃反射、竖墩比例、现况与精确尺度未通过；E10只是候选。",
+      "limitations": "历史五跨局部，未最终审美/现场定位、未合并；不公开第三方照片像素。"
+    },
+    "historical_dorm932_R10_20270102": {
+      "status": "changes_needed",
+      "scope": "历史2018低清源照可辨四排、入口及服务立面，不推测顶部与现况",
+      "asset_meshes": 816,
+      "actual_faces": 65426,
+      "actual_positive_connected_components": 816,
+      "source_14_point_relative_pixel_mean_before": 9.83,
+      "source_relative_pixel_mean_after": 3.03,
+      "R10_actual_line_support_rays": 60,
+      "actual_full_and_native_region_render": true,
+      "limitations": "历史相对像素拟合非测绘；候选朝向不唯一，实际玻璃噪点及光照、尺寸/未见楼层待证，不合并。"
+    },
+    "gym_mainhall_seat_R5_20270102": {
+      "status": "changes_needed",
+      "scope": "主馆历史蓝座区独立样件，实际R2近景发现支撑穿蓝壳，R4重做192曲鞍/支柱并双向2880实射通过、真渲黑块消失；R5连续落地平台局部与压帽材质小样",
+      "actual_R4_R5_positive_components": 1048,
+      "actual_native_test_render": true,
+      "limitations": "R5整改是独立截断模型，不证明真实承载或现场规格，源照片未测，颜色未最终审美。"
+    },
+    "yifu_outer_R10_20270102": {
+      "status": "changes_needed",
+      "scope": "逸夫历史外向上端弧面和顶格架，独立于中庭内弧",
+      "actual_faces": 94048,
+      "positive_components": 456,
+      "actual_checks": 1844,
+      "relative_RGB_noncalibrated_MAE": [
+        25.2,
+        14.96,
+        10.56
+      ],
+      "actual_same_pixel_on_off_render": true,
+      "optional_cover": "真实实际光学审美失败，建议默认OFF隐藏；已保留实体格架，不当真实现况",
+      "limitations": "历史照片与地理关系限制，未经现场定位，不合并。"
+    },
+    "teach2_R5_actual_LINEAR_20270102": {
+      "status": "changes_needed",
+      "scope": "教二靠路端真实局部非完整楼；实际四个视角（两个原生局部）",
+      "actual_asset_meshes": 731,
+      "actual_faces": 41175,
+      "positive_components": 739,
+      "actual_raw_16bit_png_count": 4,
+      "actual_HDR_derivative_png_count": 4,
+      "actual_EXR_raw_and_derivative_count": 8,
+      "actual_AC_native_region_resolution": [
+        384,
+        608
+      ],
+      "actual_AC_samples": 96,
+      "limitations": "保留RAW线性源，真实厂家和反光环境未知，不声称最终审美或准确位置。"
     }
   }
 }
